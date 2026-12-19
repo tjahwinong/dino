@@ -1,0 +1,47 @@
+# Jelajah Dino — Ensiklopedia Dinosaurus Interaktif
+
+Web app berbahasa Indonesia (React + TypeScript + Tailwind CSS) untuk anak usia 9+ tahun, orang tua, dan guru.
+Tanpa akun, tanpa iklan, tanpa pelacakan; favorit hanya disimpan di local storage perangkat.
+
+## Menjalankan
+
+```bash
+npm install
+npm run dev      # pengembangan
+npm run build    # build produksi -> dist/index.html (single-file) + dist/assets/*
+```
+
+Catatan: aplikasi memuat gambar/audio dari jalur relatif `assets/dinosaurs/<id>.webp` dan `assets/audio/<id>.mp3`
+(berasal dari `public/assets/...`). Sajikan seluruh folder `dist/` agar gambar terlihat. Bila hanya `index.html` yang disajikan,
+aplikasi tetap berjalan dan menampilkan placeholder "Gambar belum tersedia".
+
+## Struktur
+
+- `src/data/types.ts` — tipe data
+- `src/data/dinos-*.ts` — katalog dinosaurus per periode; `non-dinosaurus.ts` — hewan prasejarah lain (kategori terpisah)
+- `src/data/catalog.ts` — menggabungkan katalog dan membuang ID duplikat
+- `src/data/manifest.json` — **manifest aset terpusat** (jalur, alt text, transkrip, sumber, lisensi, atribusi, status, penanda perlu-diganti)
+- `src/pages/*` — Beranda, Ensiklopedia, Detail, Garis Waktu, Kuis, Favorit, Kredit
+- `scripts/fetch-assets.mjs` — riset gambar (Wikimedia Commons) + verifikasi (PBDB, NHM, Wikipedia)
+- `scripts/build-manifest.mjs` — membuat manifest, placeholder kosong, dan `ASET_YANG_PERLU_DIGANTI.md`
+
+## Menambah dinosaurus
+
+1. Tambahkan objek baru di salah satu berkas `src/data/dinos-*.ts` (lihat tipe `DinoRaw`). `id` harus huruf kecil dan tanda hubung, mis. `"nama-baru"`.
+   Isi hanya fakta yang didukung sumber; bila ragu, isi bidang `ragu` dan gunakan kata "perkiraan".
+2. Jalankan `node scripts/fetch-assets.mjs` (hanya entri baru yang diproses; ia mencari gambar berlisensi terbuka) lalu
+   `node scripts/build-manifest.mjs` (memperbarui manifest dan membuat berkas kosong `public/assets/.../<id>.webp|mp3` bila aset tidak ada).
+3. `npm run build`.
+
+## Mengganti gambar atau audio
+
+1. Letakkan berkas dengan nama persis `public/assets/dinosaurs/<id>.webp` atau `public/assets/audio/<id>.mp3`
+   (timpa berkas kosong yang sudah disiapkan).
+2. Perbarui entri `id` itu di `src/data/manifest.json`: `status: "tersedia"`, `needsReplacement: false`, serta isi `source`
+   (pembuat, halaman sumber, lisensi, tautan lisensi), `alt` (teks alternatif), dan untuk audio `transcript` dan `label`
+   (mis. "Rekonstruksi suara — bukan rekaman asli"). Aplikasi memeriksa berkas saat dimuat: berkas kosong/rusak otomatis memakai placeholder.
+3. Jangan memakai aset berlisensi NonCommercial/NoDerivatives atau yang lisensinya tidak jelas.
+
+## Daftar aset yang perlu diganti
+
+Lihat `ASET_YANG_PERLU_DIGANTI.md` (dibuat otomatis).

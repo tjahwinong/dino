@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-50: #f0f8f2;
+  --color-forest-100: #dff0e4;
+  --color-forest-200: #bfe0c9;
+  --color-forest-400: #5fa57b;
+  --color-forest-500: #3f8a5f;
+  --color-forest-600: #2f6f4b;
+  --color-forest-700: #265a3d;
+  --color-forest-800: #1f4932;
+  --color-forest-900: #163523;
+  --color-cream-50: #fffaf0;
+  --color-cream-100: #fbf2de;
+  --color-cream-200: #f3e4c3;
+  --color-cream-300: #e8d1a2;
+  --color-earth-100: #ead9c5;
+  --color-earth-200: #d6bfa5;
+  --color-earth-500: #8a6546;
+  --color-earth-600: #6f4f36;
+  --color-earth-700: #573d2a;
+  --color-earth-800: #45311f;
+  --color-earth-900: #33241a;
+  --color-sun-100: #fde5c6;
+  --color-sun-400: #f59a3c;
+  --color-sun-500: #e8730f;
+  --color-sun-600: #b94e0a;
+  --color-sun-700: #964008;
+  --font-sans: "Nunito", ui-rounded, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--color-cream-50);
+  color: var(--color-earth-900);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  line-height: 1.2;
+}
+:focus-visible {
+  outline: 3px solid var(--color-sun-500);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.paper {
+  background-image: radial-gradient(rgba(138, 101, 70, 0.06) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-floaty { animation: floaty 6s ease-in-out infinite; }
+.animate-rise { animation: rise 0.45s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-floaty, .animate-rise { animation: none; }
+  * { transition-duration: 0.01ms !important; }
+}
+
+input[type="range"] { accent-color: var(--color-sun-600); }
