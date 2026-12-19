@@ -40,7 +40,7 @@ async function getJson(url, tries = 5) {
       const r = await fetch(url, { headers: { "User-Agent": UA } });
       if (r.status === 429 || r.status >= 500) { await sleep(2000 * (i + 1)); continue; }
       return await r.json();
-    } catch (e) { await sleep(1500 * (i + 1)); }
+    } catch { await sleep(1500 * (i + 1)); }
   }
   return null;
 }

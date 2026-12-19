@@ -7,6 +7,10 @@ dist/
 # cache hasil skrip riset
 scripts/out/
 
+# output playwright
+playwright-report/
+test-results/
+
 # logs & env lokal
 *.log
 .env*
