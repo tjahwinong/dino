@@ -14,6 +14,7 @@ for (const f of fs.readdirSync("src/data").filter((f) => /^(dinos-.*|non-dinosau
     if (m) { cur = { id: m[1], nama: m[2], ilmiah: m[3], wiki: (line.match(/wiki: "([^"]+)"/) || [])[1], non: f.startsWith("non") }; list.push(cur); }
     const y = line.match(/mya: \[(\d+), (\d+)\]/); if (y && cur) cur.mya = [+y[1], +y[2]];
     const u = line.match(/ukuran: "([^"]+)"/); if (u && cur) cur.ukuran = u[1];
+    const r = line.match(/^\s*ragu: "([^"]*)"/); if (r && cur) cur.ragu = r[1];
   }
 }
 
@@ -71,14 +72,18 @@ for (const d of list) {
   const ex = (f.extract || "");
   const wl = [...ex.matchAll(/(\d+(?:\.\d+)?)(?:\s*(?:to|–|-|and)\s*(\d+(?:\.\d+)?))?\s*(?:m\b|metres|meters)/g)].slice(0, 3).map((m) => m[0]).join(" | ");
   const wm = [...ex.matchAll(/(\d+(?:\.\d+)?)(?:\s*(?:to|–|-)\s*(\d+(?:\.\d+)?))?\s*million years ago/g)].slice(0, 2).map((m) => m[0]).join(" | ");
-  let flag = "";
+  let flag = "", note = "";
   if (f.pbdb && d.mya) {
     const { fea, lla } = f.pbdb;
-    if (d.mya[0] > fea + 2 || d.mya[1] < lla - 2) flag += ` PBDB-rentang[${lla}..${fea}]`;
+    if (d.mya[0] > fea + 2 || d.mya[1] < lla - 2) {
+      const msg = ` PBDB-rentang[${lla}..${fea}]`;
+      if (/PBDB/i.test(d.ragu || "")) note += `${msg} (selisih dijelaskan di ragu)`;
+      else flag += msg;
+    }
   }
   if (!d.non && !f.pbdb) flag += " TIDAK-DI-PBDB-DINOSAURIA";
   if (!f.wikiOk) flag += " WIKI-TIDAK-ADA";
-  verify.push(`${d.id} | mya ${d.mya} | ukuran "${d.ukuran}" | wiki: ${wm} || ${wl} ${flag ? "  <<" + flag : ""}`);
+  verify.push(`${d.id} | mya ${d.mya} | ukuran "${d.ukuran}" | wiki: ${wm} || ${wl} ${flag ? "  <<" + flag : ""}${note ? "  catatan:" + note : ""}`);
 }
 
 fs.writeFileSync("scripts/out/verify.txt", verify.join("\n"));

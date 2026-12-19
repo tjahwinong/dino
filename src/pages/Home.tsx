@@ -99,7 +99,7 @@ export function Home({ setFilters }: { setFilters: (f: Filters) => void }) {
             const info = PERIODE_INFO[p];
             const n = dinosaurs.filter((d) => d.periode === p).length;
             return (
-              <Link key={p} to="/garis-waktu" onClick={() => sessionStorage.setItem("periode-pilihan", p)} className={`rounded-3xl bg-gradient-to-br ${info.warna} border-2 border-earth-100 p-5 no-underline shadow-sm transition hover:-translate-y-1 hover:shadow-md`}>
+              <Link key={p} to="/garis-waktu" onClick={() => { try { sessionStorage.setItem("periode-pilihan", p); } catch { /* penyimpanan diblokir: abaikan */ } }} className={`rounded-3xl bg-gradient-to-br ${info.warna} border-2 border-earth-100 p-5 no-underline shadow-sm transition hover:-translate-y-1 hover:shadow-md`}>
                 <span aria-hidden="true" className="text-4xl">{info.emoji}</span>
                 <h4 className="mt-1 font-serif text-2xl font-bold text-forest-900">{info.nama}</h4>
                 <p className="text-sm font-bold text-earth-700">{info.rentang}</p>

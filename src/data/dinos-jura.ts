@@ -136,11 +136,12 @@ export const juraDinos: DinoRaw[] = [
   },
   {
     id: "monolophosaurus", nama: "Monolophosaurus", ilmiah: "Monolophosaurus jiangi", lafal: "MON-oh-LOF-oh-SOR-us", arti: "“kadal berjambul tunggal”",
-    periode: "jura", mya: [170, 160], wilayah: ["Asia"], lokasi: "Xinjiang, Tiongkok",
+    periode: "jura", mya: [166, 161], wilayah: ["Asia"], lokasi: "Xinjiang, Tiongkok",
     makan: "Karnivor", ukuran: "Panjang ±5 m (perkiraan)", kelompok: "Theropoda",
     ciri: "Punya jambul tunggal di sepanjang atas moncongnya.",
     hidup: "Pemburu berukuran sedang di dataran Asia Jura Tengah.",
     fakta: "Jambulnya berongga di dalam, tetapi fungsi pastinya belum diketahui.",
+    ragu: "Perkiraan umur berbeda antar sumber: PBDB sekitar 165–161 juta tahun lalu; NHM 180–159 juta tahun lalu.",
     cerita: "Monolophosaurus menggoyang kepala, menampakkan jambulnya yang tegak — pesan untuk calon pasangan.",
   },
   {
@@ -266,11 +267,12 @@ export const juraDinos: DinoRaw[] = [
   },
   {
     id: "tuojiangosaurus", nama: "Tuojiangosaurus", ilmiah: "Tuojiangosaurus multispinus", lafal: "TWO-jee-ANG-oh-SOR-us", arti: "“kadal dari Sungai Tuo”",
-    periode: "jura", mya: [162, 155], wilayah: ["Asia"], lokasi: "Sichuan, Tiongkok",
+    periode: "jura", mya: [164, 157], wilayah: ["Asia"], lokasi: "Sichuan, Tiongkok",
     makan: "Herbivor", ukuran: "Panjang ±7 m (perkiraan)", kelompok: "Stegosauria",
     ciri: "Lempeng tinggi berbentuk daun di punggung dan duri di ekornya.",
     hidup: "Pemakan tumbuhan rendah, bertahan dari pemangsa dengan duri ekor.",
     fakta: "Salah satu stegosaurus paling lengkap yang ditemukan di Tiongkok.",
+    ragu: "Perkiraan umur berbeda antar sumber: PBDB 168,2–161,5 juta tahun lalu; NHM 157–154; Wikipedia hanya menyebut Oxfordian–Kimmeridgian.",
     cerita: "Tuojiangosaurus menyeberangi sungai dengan tenang, lempeng-lempengnya berkilau ditimpa matahari.",
   },
   {

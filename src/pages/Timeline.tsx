@@ -11,9 +11,13 @@ const PAGE = 12;
 const TOTAL = PERIODE_INFO.trias.mulai - PERIODE_INFO.kapur.akhir; // 186 juta tahun
 
 function initial(): Periode {
-  const s = sessionStorage.getItem("periode-pilihan");
-  sessionStorage.removeItem("periode-pilihan");
-  return s === "trias" || s === "jura" || s === "kapur" ? s : "jura";
+  try {
+    const s = sessionStorage.getItem("periode-pilihan");
+    sessionStorage.removeItem("periode-pilihan");
+    return s === "trias" || s === "jura" || s === "kapur" ? s : "jura";
+  } catch {
+    return "jura";
+  }
 }
 
 export function Timeline({ setFilters }: { setFilters: (f: Filters) => void }) {

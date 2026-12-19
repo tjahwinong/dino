@@ -3,6 +3,10 @@
 Tanggal audit: 2026-12-19
 Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`, konfigurasi build/lint/test, `README.md`).
 
+> **Status tindak lanjut (2026-12-19):** Temuan 1–3 sudah diperbaiki pada Fase 1 (rincian dan hasil
+> pemeriksaan di `PLAN.md`); temuan 4–11 belum dikerjakan. Isi laporan di bawah dipertahankan
+> sebagai catatan audit awal.
+
 ## Ringkasan
 
 Aplikasi web statis React (React 19 + TypeScript + Vite 7 + Tailwind CSS 4, build single-file).
@@ -48,6 +52,8 @@ state bersama antar-pengguna.
   dan abaikan kegagalan tulis (sekitar 6 baris, tanpa berkas baru).
 - **Jika dilewati:** Sebagian pengguna yang peduli privasi di perangkat sekolah melihat halaman
   kosong saat membuka Garis Waktu.
+- **Status (2026-12-19):** Selesai — `Timeline.tsx` dan `Home.tsx` memakai `try/catch`; dua test
+  Playwright terkait lolos.
 
 ### 2. Kuis bisa menandai jawaban benar sebagai salah
 
@@ -60,6 +66,8 @@ state bersama antar-pengguna.
 - **Perbaikan:** Saat memilih pengecoh, buang entri dengan arti yang sama:
   `dArti.filter(x => x.id !== d.id && x.arti !== d.arti)`. Satu kondisi.
 - **Jika dilewati:** Sebagian kecil kuis menampilkan tombol kembar dan salah menilai jawaban benar.
+- **Status (2026-12-19):** Selesai — pengecoh disaring berdasarkan `id` dan `arti` unik; test
+  `buildRound` kasus bentrok arti lolos.
 
 ### 3. 16 rentang waktu bertentangan dengan pemeriksaan database proyek sendiri
 
@@ -78,6 +86,9 @@ state bersama antar-pengguna.
   Jalankan ulang `build-manifest` dan pastikan tidak ada lagi tanda `<<` di `verify.txt`.
 - **Jika dilewati:** Anak membaca angka yang bertentangan dengan database yang dikutip aplikasi, dan
   laporan verifikasi terus menandai entri tersebut.
+- **Status (2026-12-19):** Selesai — 16 entri diperiksa dan diperbarui; `verify.txt` tanpa `<<`.
+  Tujuh selisih PBDB yang masih ada dijelaskan di `ragu` dan dicatat sebagai `catatan:`; sumber
+  Wikipedia Minmi dibetulkan ke `Minmi paravertebra`.
 
 ---
 

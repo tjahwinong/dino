@@ -44,7 +44,29 @@ test("garis waktu bisa berpindah periode", async ({ page }) => {
   await page.goto("/#/garis-waktu");
   await expect(page.getByRole("heading", { name: /^Periode/ })).toBeVisible();
   await page.getByRole("button", { name: /Trias/ }).click();
-  await expect(page.getByRole("heading", { name: /^.*Periode Trias/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Periode Trias", exact: true })).toBeVisible();
+});
+
+test("kartu periode di beranda membuka garis waktu pada periode terpilih", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("link", { name: /^Trias/ }).click();
+  await expect(page).toHaveURL(/#\/garis-waktu/);
+  await expect(page.getByRole("heading", { name: "Periode Trias", exact: true })).toBeVisible();
+});
+
+test("garis waktu tetap tampil saat sessionStorage diblokir", async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(window, "sessionStorage", {
+      get() {
+        throw new DOMException("blocked", "SecurityError");
+      },
+    });
+  });
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("/#/garis-waktu");
+  await expect(page.getByRole("heading", { name: "Periode Jura", exact: true })).toBeVisible();
+  expect(errors).toEqual([]);
 });
 
 test("kuis berjalan 10 soal sampai hasil akhir", async ({ page }) => {
@@ -60,4 +82,19 @@ test("kuis berjalan 10 soal sampai hasil akhir", async ({ page }) => {
 
   await expect(page.getByRole("heading", { name: "Kuis selesai!" })).toBeVisible();
   await expect(page.getByText(/\d+ \/ 10/)).toBeVisible();
+});
+
+test("kuis tidak menampilkan opsi arti nama yang kembar", async ({ page }) => {
+  await page.goto("/#/kuis");
+  const rounds = await page.evaluate(async () => {
+    Math.random = () => 0.19;
+    const modPath = "/src/pages/Quiz.tsx";
+    const mod = (await import(modPath)) as { buildRound: () => { teks: string; opsi: string[]; benar: number }[] };
+    return mod.buildRound();
+  });
+  const arti = rounds.filter((q) => q.teks.startsWith("Apa arti nama"));
+  expect(arti).toHaveLength(1);
+  expect(arti[0].teks).toContain("Kentrosaurus");
+  expect(new Set(arti[0].opsi).size).toBe(arti[0].opsi.length);
+  expect(arti[0].opsi[arti[0].benar]).toBe("“kadal berduri”");
 });

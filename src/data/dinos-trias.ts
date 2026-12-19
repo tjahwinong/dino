@@ -80,12 +80,12 @@ export const triasDinos: DinoRaw[] = [
   },
   {
     id: "mussaurus", nama: "Mussaurus", ilmiah: "Mussaurus patagonicus", lafal: "moo-SOR-us", arti: "“kadal tikus”, karena fosil bayinya yang sangat kecil",
-    periode: "jura", mya: [201, 190], wilayah: ["Amerika Selatan"], lokasi: "Patagonia, Argentina",
+    periode: "jura", mya: [199, 193], wilayah: ["Amerika Selatan"], lokasi: "Patagonia, Argentina",
     makan: "Herbivor", ukuran: "Dewasa ±3–8 m (perkiraan; berbeda antarpenelitian)", kelompok: "Sauropodomorpha",
     ciri: "Leher panjang dan kepala kecil. Anak-anaknya hanya sebesar tikus besar saat menetas dari telur.",
     hidup: "Tumbuh dengan cepat dari bayi mungil menjadi dewasa yang jauh lebih besar.",
     fakta: "Nama “kadal tikus” berasal dari kerangka bayi yang hanya beberapa belas sentimeter panjangnya.",
-    ragu: "Ukuran dewasa dan rentang waktu hidupnya adalah perkiraan, dan bisa berbeda antarpenelitian.",
+    ragu: "Ukuran dewasa dan rentang waktu hidupnya adalah perkiraan (PBDB sekitar 199,5–192,9 juta tahun lalu), dan bisa berbeda antarpenelitian.",
     cerita: "Mussaurus kecil menetas dan berkedip. Dunia terlihat besar sekali — dan ia pun bertekad tumbuh sebesar-besarnya.",
   },
   {

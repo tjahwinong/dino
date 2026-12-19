@@ -36,7 +36,7 @@ function pick<T>(arr: T[], n: number): T[] {
   return shuffle(arr).slice(0, n);
 }
 
-function buildRound(total = 10): Q[] {
+export function buildRound(total = 10): Q[] {
   const qs: Q[] = [];
   // 4 pertanyaan tetap
   for (const c of pick(CURATED, 4)) {
@@ -66,7 +66,7 @@ function buildRound(total = 10): Q[] {
   // Arti nama
   const dArti = dinosaurs.filter((x) => /^“[^”,]{3,28}”$/.test(x.arti));
   for (const d of pick(dArti, total - qs.length)) {
-    const lain = pick(dArti.filter((x) => x.id !== d.id), 3).map((x) => x.arti);
+    const lain = pick(dArti.filter((x) => x.id !== d.id && x.arti !== d.arti), 3).map((x) => x.arti);
     const opsi = shuffle([d.arti, ...lain]);
     qs.push({ teks: `Apa arti nama ${d.nama}?`, opsi, benar: opsi.indexOf(d.arti), penjelasan: `Nama ${d.nama} berarti ${d.arti}.`, dino: d.id });
   }

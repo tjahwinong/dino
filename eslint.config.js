@@ -14,7 +14,7 @@ export default tseslint.config(
     rules: {
       "react-refresh/only-export-components": [
         "warn",
-        { allowConstantExport: true, allowExportNames: ["useFavorites", "useRoute", "navigate", "defaultFilters"] },
+        { allowConstantExport: true, allowExportNames: ["useFavorites", "useRoute", "navigate", "defaultFilters", "buildRound"] },
       ],
     },
   },

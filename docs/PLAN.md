@@ -3,9 +3,13 @@
 Acuan: `AUDIT.md` (temuan 1–11). Urutan pengerjaan mengikuti prioritas: benar → aman → teruji →
 cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu commit terpisah (bila diminta).
 
+**Status (2026-12-19):** Fase 1 (temuan 1–3) selesai. `npm run lint`, `npm run typecheck`,
+`npm test` (9 test), dan `npm run build` lolos; `scripts/out/verify.txt` tidak memuat `<<`.
+Temuan 4–11 belum dikerjakan.
+
 ## Fase 1 — Harus diperbaiki (wajib lebih dulu)
 
-### [ ] 1. Lindungi akses `sessionStorage` (Temuan 1)
+### [x] 1. Lindungi akses `sessionStorage` (Temuan 1)
 
 - **Berkas:** `src/pages/Timeline.tsx`, `src/pages/Home.tsx`
 - **Langkah:**
@@ -18,8 +22,10 @@ cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu commit terpi
   - `page.addInitScript` yang membuat akses `window.sessionStorage` melempar `SecurityError`, lalu
     buka `#/garis-waktu` → halaman tetap tampil dengan "Periode Jura" dan tidak ada `pageerror`.
 - **Selesai bila:** kedua test lolos dan perilaku normal tidak berubah.
+- **Status:** Selesai. Guard `try/catch` ditambahkan di `Timeline.tsx` dan `Home.tsx`; test alur
+  kartu periode dan test `sessionStorage` diblokir ditambahkan di `tests/app.spec.ts` dan lolos.
 
-### [ ] 2. Unikkan pilihan jawaban arti nama di kuis (Temuan 2)
+### [x] 2. Unikkan pilihan jawaban arti nama di kuis (Temuan 2)
 
 - **Berkas:** `src/pages/Quiz.tsx`
 - **Langkah:**
@@ -32,8 +38,10 @@ cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu commit terpi
   soal harus unik dan indeks `benar` menunjuk teks yang benar.
 - **Selesai bila:** tidak ada dua tombol dengan teks sama pada satu soal dan test kasus bentrok
   arti lolos.
+- **Status:** Selesai. `buildRound` diekspor, pengecoh disaring dengan `id` dan `arti` unik, dan
+  test deterministik opsi kembar (`kentrosaurus`/`spinosaurus`/`styracosaurus`) lolos.
 
-### [ ] 3. Perbaiki 16 rentang waktu yang ditandai PBDB (Temuan 3)
+### [x] 3. Perbaiki 16 rentang waktu yang ditandai PBDB (Temuan 3)
 
 - **Berkas data:** `src/data/dinos-jura.ts`, `src/data/dinos-kapur-1.ts`,
   `src/data/dinos-kapur-2.ts`, `src/data/dinos-kapur-3.ts` (sesuai kepemilikan entri)
@@ -49,8 +57,15 @@ cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu commit terpi
      `scripts/out/found.json` yang ada), lalu periksa `scripts/out/verify.txt`.
 - **Selesai bila:** `verify.txt` tidak lagi memuat tanda `<<` untuk 16 entri itu, atau selisih
   yang tersisa sudah dijelaskan di `ragu` dan disetujui.
+- **Status:** Selesai. 16 entri diperiksa ulang terhadap PBDB, Wikipedia, dan NHM; `mya`, teks
+  `ragu`, serta override `wiki: "Minmi paravertebra"` diperbarui. `scripts/build-manifest.mjs`
+  membaca `ragu` dan mencatat selisih PBDB yang terdokumentasi sebagai `catatan:` alih-alih `<<`.
+  Hasil: 0 tanda `<<`; 7 selisih PBDB tersisa terdokumentasi di `ragu` (`tuojiangosaurus`,
+  `microraptor`, `minmi`, `leaellynasaura`, `dreadnoughtus`, `amargasaurus`,
+  `gigantoraptor`). `manifest.json` diperbarui untuk sumber Wikipedia Minmi yang benar.
 
-**Gerbang Fase 1:** `npm run lint`, `npm run typecheck`, `npm test` hijau.
+**Gerbang Fase 1:** `npm run lint`, `npm run typecheck`, `npm test` hijau. **Tercapai 2026-12-19**
+(lint, typecheck, 9 test Playwright, dan `npm run build` lolos).
 
 ## Fase 2 — Sebaiknya diperbaiki
 
