@@ -1,0 +1,186 @@
+# Laporan Audit Repositori — Jelajah Dino
+
+Tanggal audit: 2026-12-19
+Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`, konfigurasi build/lint/test, `README.md`).
+
+## Ringkasan
+
+Aplikasi web statis React (React 19 + TypeScript + Vite 7 + Tailwind CSS 4, build single-file).
+Isi: ensiklopedia 117 entri (112 dinosaurus + 5 hewan prasejarah lain), beranda, filter/pencarian,
+detail, garis waktu, kuis 10 soal, favorit di `localStorage`, dan halaman kredit. Tanpa server,
+tanpa akun, tanpa pelacakan.
+
+**Asumsi beban:** banyak pengunjung anonim yang saling terpisah, masing-masing memakai browsernya
+sendiri (perangkat rumah/sekolah); satu pengelola menjalankan skrip riset sesekali. Tidak ada
+state bersama antar-pengguna.
+
+**Pemeriksaan yang dijalankan (semua lolos sebelum audit ini ditulis):**
+
+- `npm run lint`
+- `npm run typecheck`
+- `npm run build` — `dist/index.html` 559.837 byte (126.141 byte gzip) + aset
+- `npm test` — 6 test Playwright (Chromium)
+- `npm audit` — 0 kerentanan
+- Pemeriksaan konsistensi data via Node: 117 entri ↔ 117 manifest, 0 ID duplikat, 0 field enum
+  tidak valid, 0 rentang waktu terbalik, 0 hash gambar duplikat, semua lisensi gambar termasuk
+  kategori terbuka (Public Domain, CC0, CC BY, CC BY-SA).
+- Uji manual Playwright sementara (tidak dikomit): kartu periode di Beranda → Garis Waktu memilih
+  periode yang benar; simulasi `sessionStorage` diblokir.
+
+**Kesimpulan:** inti aplikasi sehat; tidak ada lubang keamanan atau masalah skala. Perbaiki temuan
+1, 2, dan 3 lebih dulu.
+
+**Peluang ramping:** -10 baris kode dan -2 dependency.
+
+---
+
+## Harus diperbaiki
+
+### 1. Halaman Garis Waktu kosong saat browser memblokir penyimpanan
+
+- **Lokasi:** `src/pages/Timeline.tsx:13-17`, `src/pages/Home.tsx:102`
+- **Apa ini:** Garis Waktu menyimpan periode yang dipilih di `sessionStorage` (penyimpanan browser
+  per tab).
+- **Masalah:** Bila penyimpanan diblokir (mis. browser sekolah yang dikunci, iframe, sebagian mode
+  privasi), `sessionStorage.getItem` melempar error saat render. Hasil uji Playwright: seluruh
+  halaman jadi kosong dengan error `denied`. Kartu periode di Beranda juga menulis tanpa penjagaan.
+- **Perbaikan:** Baca/hapus/tulis lewat blok `try/catch`; jika gagal, pakai nilai cadangan `"jura"`
+  dan abaikan kegagalan tulis (sekitar 6 baris, tanpa berkas baru).
+- **Jika dilewati:** Sebagian pengguna yang peduli privasi di perangkat sekolah melihat halaman
+  kosong saat membuka Garis Waktu.
+
+### 2. Kuis bisa menandai jawaban benar sebagai salah
+
+- **Lokasi:** `src/pages/Quiz.tsx:67-71`, `src/data/dinos-jura.ts:250`,
+  `src/data/dinos-kapur-1.ts:34,186`
+- **Apa ini:** Soal "Apa arti nama …?" membentuk tiga pengecoh dari arti nama dinosaurus lain.
+- **Masalah:** Tiga dinosaurus memakai arti `"kadal berduri"` dan dua memakai `"mendekati kadal"`.
+  Jika pengecoh punya teks sama dengan jawaban benar, dua tombol menampilkan kata yang sama.
+  Indeks benar dicari dengan `indexOf`, sehingga menekan salinan kedua dihukumi salah.
+- **Perbaikan:** Saat memilih pengecoh, buang entri dengan arti yang sama:
+  `dArti.filter(x => x.id !== d.id && x.arti !== d.arti)`. Satu kondisi.
+- **Jika dilewati:** Sebagian kecil kuis menampilkan tombol kembar dan salah menilai jawaban benar.
+
+### 3. 16 rentang waktu bertentangan dengan pemeriksaan database proyek sendiri
+
+- **Lokasi:** `scripts/out/verify.txt:15,45,66`; data antara lain
+  `src/data/dinos-jura.ts:138`, `src/data/dinos-kapur-1.ts:63`,
+  `src/data/dinos-kapur-2.ts:69`
+- **Apa ini:** Setiap dinosaurus punya rentang usia (`mya`) yang tampil di kartu dan halaman detail.
+  Skrip riset membandingkannya dengan Paleobiology Database (PBDB).
+- **Masalah:** 16 entri selisih lebih dari 2 juta tahun dari rentang PBDB. Contoh: Monolophosaurus
+  ditulis 170–160 padahal PBDB 165,3–161,5; Argentinosaurus 110–94 vs 110,1–106,3; Utahraptor
+  139–130 vs 137,05–132,6. Daftar lengkap (16): `monolophosaurus`, `tuojiangosaurus`,
+  `giganotosaurus`, `argentinosaurus`, `utahraptor`, `microraptor`, `minmi`, `muttaburrasaurus`,
+  `leaellynasaura`, `patagotitan`, `dreadnoughtus`, `amargasaurus`, `ouranosaurus`,
+  `gigantoraptor`, `suchomimus`, `mussaurus`.
+- **Perbaikan:** Periksa tiap entri ke PBDB dan sumber rujukannya, lalu perbaiki `mya` di berkas data.
+  Jalankan ulang `build-manifest` dan pastikan tidak ada lagi tanda `<<` di `verify.txt`.
+- **Jika dilewati:** Anak membaca angka yang bertentangan dengan database yang dikutip aplikasi, dan
+  laporan verifikasi terus menandai entri tersebut.
+
+---
+
+## Sebaiknya diperbaiki
+
+### 4. Skrip perawatan diam-diam melewatkan entri bila format teks berubah
+
+- **Lokasi:** `scripts/build-manifest.mjs:10-16`, `scripts/fetch-assets.mjs:22-32`
+- **Apa ini:** Kedua skrip membaca berkas data TypeScript baris per baris dengan regex.
+- **Masalah:** Skrip mewajibkan `id`, `nama`, dan `ilmiah` dalam satu baris, dan `wiki` hanya
+  terbaca bila berada di baris yang sama. Jika kontributor menulis entri baru beberapa baris atau
+  menaruh `wiki` terpisah, entri dianggap tidak ada: gambar tidak diambil, manifest tidak dibuat,
+  tanpa peringatan.
+- **Perbaikan:** Pisahkan berkas menjadi blok per entri pada batas `id:` lalu baca field per blok,
+  atau jadikan katalog sumber JSON. Tambahkan satu test untuk parser dengan contoh multi-baris.
+- **Jika dilewati:** Dinosaurus baru bisa ditambahkan dengan benar di kode tetapi tidak pernah
+  mendapat aset atau sumber.
+
+### 5. Pengambil gambar butuh ImageMagick, gagal diam-diam, dan tidak mencoba ulang
+
+- **Lokasi:** `scripts/fetch-assets.mjs:83,120-123`
+- **Apa ini:** Skrip mengunduh gambar lalu mengonversinya dengan perintah luar `convert`.
+- **Masalah:** Jika ImageMagick tidak terpasang, setiap kandidat melempar error yang ditelan, lalu
+  entri disimpan sebagai `done` tanpa gambar. Jalankan ulang tidak menolong karena entri dilewati
+  (`done && wikiOk`). README tidak menyebut ImageMagick.
+- **Perbaikan:** Cek `convert -version` sekali di awal dan berhenti dengan pesan jelas. Jangan tandai
+  entri selesai bila tidak ada gambar karena alat bermasalah. Tulis kebutuhannya di README.
+- **Jika dilewati:** Pengelola baru melihat `no-img` tanpa sebab dan tidak bisa mengambil ulang
+  kecuali tahu harus menghapus berkas cache.
+
+### 6. Skrip rebuild tidak memberi petunjuk saat cache hilang
+
+- **Lokasi:** `scripts/build-manifest.mjs:6`
+- **Apa ini:** Skrip membaca `scripts/out/found.json` di baris pertama.
+- **Masalah:** `scripts/out/` diabaikan Git. Di clone baru, menjalankan
+  `node scripts/build-manifest.mjs` seperti saran README gagal dengan `ENOENT`.
+- **Perbaikan:** Periksa keberadaan berkas di awal dan cetak satu baris: jalankan
+  `fetch-assets.mjs` dulu. Atau simpan `found.json` kecil di repo bila itu catatan riset.
+- **Jika dilewati:** Kontributor baru mendapat error mentah saat mengikuti README.
+
+### 7. Test belum memeriksa penilaian kuis; logika filter belum dites
+
+- **Lokasi:** `tests/app.spec.ts:50-62`
+- **Apa ini:** Test kuis menekan jawaban pertama 10 kali lalu hanya mengecek halaman hasil muncul.
+- **Masalah:** Pengecekan skor menerima `0 / 10`, jadi bila penentuan jawaban benar rusak total,
+  test tetap lolos. Ganti tab "Bukan dinosaurus", filter dropdown, reset, dan parser data juga
+  belum dites.
+- **Perbaikan:** Di test kuis, hitung jawaban yang ditandai benar dari umpan balik lalu samakan
+  dengan skor akhir. Tambah satu test ganti kategori + filter.
+- **Jika dilewati:** Regresi pada kuis dan filter lolos tanpa ketahuan.
+
+### 8. README belum memuat tooling baru dan kebutuhan skrip
+
+- **Lokasi:** `README.md:6-12`
+- **Apa ini:** README hanya mencantumkan `dev`, `build`, `preview`.
+- **Masalah:** `npm run lint`, `npm run typecheck`, `npm test`, `npx playwright install chromium`,
+  dan kebutuhan ImageMagick tidak terdokumentasi. Clone baru yang menjalankan `npm test` gagal
+  karena browser belum terpasang.
+- **Perbaikan:** Tambahkan perintah dan kebutuhan itu di bagian "Menjalankan".
+- **Jika dilewati:** Onboarding mengandalkan tebakan.
+
+### 9. Helper, dua paket, dan satu ekspor tidak terpakai
+
+- **Lokasi:** `src/utils/cn.ts:1-6`, `package.json:12-13`, `src/lib/router.tsx:22-24`
+- **Apa ini:** `cn()` menggabungkan kelas CSS dengan `clsx` dan `tailwind-merge`; `navigate()`
+  mengubah rute hash.
+- **Masalah:** Tidak ada berkas yang mengimpor `cn`, `clsx`, atau `tailwind-merge`; tidak ada yang
+  memanggil `navigate`. Pencarian dilakukan di seluruh repositori termasuk test dan konfigurasi.
+- **Perbaikan:** Hapus `src/utils/cn.ts`, hapus `clsx` dan `tailwind-merge` dari `package.json`,
+  hapus `navigate` beserta namanya di daftar allow ESLint.
+- **Jika dilewati:** Pembaca dan proses instalasi membawa kode yang tidak pernah jalan.
+
+---
+
+## Baik untuk nanti
+
+### 10. Tautan "Dinosaurus lain" bisa menuju bukan dinosaurus
+
+- **Lokasi:** `src/pages/Detail.tsx:9,159-166`
+- **Apa ini:** Tombol sebelumnya/berikutnya di bawah halaman detail menelusuri seluruh 117 entri.
+- **Masalah:** Daftar mencakup 5 hewan bukan dinosaurus, jadi tautan berikutnya setelah Dilophosaurus
+  adalah Dimetrodon dengan label "Dinosaurus lain". Contoh: buka `#/dino/dilophosaurus`.
+- **Perbaikan:** Susun daftar sebelumnya/berikutnya sesuai kategori entri aktif, atau ganti label
+  menjadi "Entri lain".
+- **Jika dilewati:** Tautan bertentangan dengan peringatan aplikasi sendiri.
+
+### 11. Manifest membawa field yang tidak pernah dibaca UI
+
+- **Lokasi:** `src/data/manifest.json`, `src/lib/manifest.ts:12-44`
+- **Apa ini:** Manifest menambah sekitar 30 KB teks ke bundel HTML tunggal (berkas 235 KB, 22 KB
+  gzip) dan di-inline untuk setiap pengunjung.
+- **Masalah:** Field `id`, `nama`, `verifikasi`, `credit` gambar, `description` gambar, dan `modified`
+  tidak dibaca aplikasi. Menghapusnya memangkas sekitar 30 KB mentah / 3,7 KB gzip.
+- **Perbaikan:** Berhenti menulis field itu di `scripts/build-manifest.mjs` dan hapus dari
+  antarmuka TypeScript. Simpan hanya di laporan audit bila perlu.
+- **Jika dilewati:** Setiap halaman mem-parse dan mengunduh data yang tidak ditampilkan. Dampak kecil.
+
+---
+
+## Tidak diperiksa
+
+- Kebenaran ilmiah tiap fakta, nama, lafal, dan ukuran terhadap sumber luar.
+- Kesesuaian subjek gambar dengan nama hewan, dan verifikasi lisensi langsung ke Wikimedia Commons.
+- Peramban Firefox/WebKit, hosting di subpath, dan jaringan lambat.
+- `package-lock.json` baris per baris.
+- Pemutaran audio asli: seluruh 117 berkas audio masih placeholder kosong (sesuai desain).

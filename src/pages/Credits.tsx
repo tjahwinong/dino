@@ -92,7 +92,7 @@ export function Credits() {
 
       <section className="mt-6 rounded-3xl border-2 border-sun-400 bg-sun-100 p-6">
         <h2 className="text-2xl font-bold text-sun-700">Aset yang perlu diganti</h2>
-        <p className="mt-2">Gambar belum tersedia untuk <strong>{noImg.length}</strong> entri, dan audio belum tersedia untuk <strong>{noAudio}</strong> entri. Aplikasi menampilkan placeholder yang jelas berlabel untuk aset tersebut. Daftar lengkap ada di berkas <code>ASET_YANG_PERLU_DIGANTI.md</code>.</p>
+        <p className="mt-2">Gambar belum tersedia untuk <strong>{noImg.length}</strong> entri, dan audio belum tersedia untuk <strong>{noAudio}</strong> entri. Aplikasi menampilkan placeholder yang jelas berlabel untuk aset tersebut. Daftar lengkap ada di berkas <code>docs/ASET_YANG_PERLU_DIGANTI.md</code>.</p>
         {noImg.length > 0 && (
           <details className="mt-3">
             <summary className="cursor-pointer font-bold">Lihat gambar yang belum tersedia ({noImg.length})</summary>

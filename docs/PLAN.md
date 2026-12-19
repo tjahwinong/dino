@@ -1,0 +1,168 @@
+# Rencana Perbaikan — Hasil Audit
+
+Acuan: `AUDIT.md` (temuan 1–11). Urutan pengerjaan mengikuti prioritas: benar → aman → teruji →
+cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu commit terpisah (bila diminta).
+
+## Fase 1 — Harus diperbaiki (wajib lebih dulu)
+
+### [ ] 1. Lindungi akses `sessionStorage` (Temuan 1)
+
+- **Berkas:** `src/pages/Timeline.tsx`, `src/pages/Home.tsx`
+- **Langkah:**
+  1. Di `Timeline.tsx`, bungkus `sessionStorage.getItem` dan `removeItem` di `initial()` dengan
+     `try/catch`; jika error, kembalikan `"jura"`.
+  2. Di `Home.tsx`, bungkus `sessionStorage.setItem(...)` pada `onClick` kartu periode dengan
+     `try/catch` kosong (navigasi tetap jalan).
+- **Uji:** Tambah test Playwright:
+  - uji alur Beranda → klik kartu "Trias" → Garis Waktu menampilkan "Periode Trias";
+  - `page.addInitScript` yang membuat akses `window.sessionStorage` melempar `SecurityError`, lalu
+    buka `#/garis-waktu` → halaman tetap tampil dengan "Periode Jura" dan tidak ada `pageerror`.
+- **Selesai bila:** kedua test lolos dan perilaku normal tidak berubah.
+
+### [ ] 2. Unikkan pilihan jawaban arti nama di kuis (Temuan 2)
+
+- **Berkas:** `src/pages/Quiz.tsx`
+- **Langkah:**
+  1. Ubah pemilihan pengecoh menjadi
+     `dArti.filter((x) => x.id !== d.id && x.arti !== d.arti)`.
+  2. Tambahkan pengaman kecil: bila teks opsi kembar karena sebab lain, buang duplikat sebelum
+     diacak (atau cukup pastikan tiga pengecoh unik dengan `Set`).
+- **Uji:** Ekspor `buildRound` (atau pindahkan ke `src/lib/quiz.ts` bila lebih rapi) lalu tambah
+  test yang memaksa kasus `kentrosaurus`/`spinosaurus`/`styracosaurus`: semua teks opsi dalam satu
+  soal harus unik dan indeks `benar` menunjuk teks yang benar.
+- **Selesai bila:** tidak ada dua tombol dengan teks sama pada satu soal dan test kasus bentrok
+  arti lolos.
+
+### [ ] 3. Perbaiki 16 rentang waktu yang ditandai PBDB (Temuan 3)
+
+- **Berkas data:** `src/data/dinos-jura.ts`, `src/data/dinos-kapur-1.ts`,
+  `src/data/dinos-kapur-2.ts`, `src/data/dinos-kapur-3.ts` (sesuai kepemilikan entri)
+- **Entri:** `monolophosaurus`, `tuojiangosaurus`, `giganotosaurus`, `argentinosaurus`,
+  `utahraptor`, `microraptor`, `minmi`, `muttaburrasaurus`, `leaellynasaura`, `patagotitan`,
+  `dreadnoughtus`, `amargasaurus`, `ouranosaurus`, `gigantoraptor`, `suchomimus`, `mussaurus`.
+- **Langkah:**
+  1. Untuk tiap entri, cek halaman PBDB dan artikel Wikipedia yang tercantum di manifest/sumber.
+  2. Perbarui `mya` di data. Bila sumber ilmiah memang berbeda dari PBDB, catat perbedaannya di
+     `ragu` agar jujur ke pembaca; jangan hanya menghapus tanda.
+  3. Perbarui teks yang menyebut angka tahun bila ada (`fakta`, `hidup`).
+  4. Jalankan `node scripts/build-manifest.mjs` (setelah Fase 2 nomor 6 atau dengan cache lokal
+     `scripts/out/found.json` yang ada), lalu periksa `scripts/out/verify.txt`.
+- **Selesai bila:** `verify.txt` tidak lagi memuat tanda `<<` untuk 16 entri itu, atau selisih
+  yang tersisa sudah dijelaskan di `ragu` dan disetujui.
+
+**Gerbang Fase 1:** `npm run lint`, `npm run typecheck`, `npm test` hijau.
+
+## Fase 2 — Sebaiknya diperbaiki
+
+### [ ] 4. Parser data yang tahan format (Temuan 4)
+
+- **Berkas:** `scripts/build-manifest.mjs`, `scripts/fetch-assets.mjs`, (baru)
+  `scripts/lib/parse-data.mjs` dan `scripts/parse-data.test.mjs`
+- **Langkah:**
+  1. Pindahkan pembacaan daftar ke satu fungsi bersama `parseEntries(text)` yang memecah teks per
+     objek (batas `id:`) lalu mengambil `id`, `nama`, `ilmiah`, `wiki`, `mya`, `ukuran` dengan
+     regex lintas baris.
+  2. Pakai fungsi itu di kedua skrip.
+  3. Tambah test Node (`node --test`) dengan sampel multi-baris dan `wiki` di baris terpisah.
+  4. Tambah skrip `npm run test:scripts` (atau gabungkan ke `test`).
+- **Selesai bila:** test parser lolos dan keluaran manifest saat ini tidak berubah (117 entri).
+
+### [ ] 5. Cek ImageMagick di awal dan jangan tandai `done` palsu (Temuan 5)
+
+- **Berkas:** `scripts/fetch-assets.mjs`, `README.md`
+- **Langkah:**
+  1. Sebelum memproses entri, jalankan `execFileSync("convert", ["-version"])` dalam `try/catch`;
+     bila gagal, cetak pesan "ImageMagick (`convert`) tidak ditemukan" lalu `process.exit(1)`.
+  2. Hanya set `rec.done = true` jika gambar berhasil diunduh, entri memang tidak punya kandidat
+     valid, atau alasan kegagalan bukan masalah alat. Minimal: bila `rec.image === null` karena
+     error `convert`, jangan tandai `done`.
+  3. Tulis kebutuhan ImageMagick di README.
+- **Selesai bila:** simulasi tanpa `convert` (mis. ubah sementara `PATH`) berhenti dengan pesan
+  jelas dan tidak menulis `done` untuk entri yang gagal.
+
+### [ ] 6. Petunjuk jelas saat `found.json` tidak ada (Temuan 6)
+
+- **Berkas:** `scripts/build-manifest.mjs`
+- **Langkah:** Di awal, cek `fs.existsSync("scripts/out/found.json")`; bila tidak ada, cetak
+  "Jalankan `node scripts/fetch-assets.mjs` dulu." lalu `process.exit(1)`.
+- **Selesai bila:** menjalankan skrip tanpa `scripts/out/` memberi pesan tersebut, bukan `ENOENT`.
+
+### [ ] 7. Lengkapi test kuis dan filter (Temuan 7)
+
+- **Berkas:** `tests/app.spec.ts`
+- **Langkah:**
+  1. Di test kuis, saat menjawab tiap soal, baca apakah umpan balik menyatakan benar/salah
+     (mis. ada "Jawaban yang benar:"), hitung jawaban benar, lalu samakan dengan skor akhir.
+  2. Tambah test: buka Ensiklopedia → klik tab "Bukan dinosaurus" → jumlah dan kartu berubah;
+     pilih filter Makanan/Periode → hasil menyusut; klik "Hapus semua filter" → pulih.
+  3. (Dari item 4) test parser dijalankan bersama test.
+- **Selesai bila:** semua test lolos; merusak penentuan jawaban benar atau filter membuat test gagal.
+
+### [ ] 8. Perbarui README (Temuan 8)
+
+- **Berkas:** `README.md`
+- **Langkah:** Di bagian "Menjalankan", tambahkan `npm run lint`, `npm run typecheck`, `npm test`
+  (dan `npx playwright install chromium` sekali), `npm run test:scripts` bila dibuat, serta
+  kebutuhan Node (fetch/ESM) dan ImageMagick untuk `fetch-assets.mjs`. Sebut kendala format entri
+  yang diwajibkan skrip bila item 4 belum selesai.
+- **Selesai bila:** orang baru bisa menjalankan lint, typecheck, build, dan test hanya dari README.
+
+### [ ] 9. Hapus kode dan dependensi mati (Temuan 9)
+
+- **Berkas:** `src/utils/cn.ts` (hapus), `package.json`, `package-lock.json`,
+  `src/lib/router.tsx`, `eslint.config.js`
+- **Langkah:**
+  1. Hapus `src/utils/cn.ts`.
+  2. `npm uninstall clsx tailwind-merge`.
+  3. Hapus `export function navigate` di `src/lib/router.tsx` dan entri `"navigate"` dari
+     `allowExportNames` di `eslint.config.js`.
+- **Selesai bila:** `npm run lint`, `npm run typecheck`, `npm run build`, `npm test` tetap hijau dan
+  `npm ls` tidak lagi memuat `clsx`/`tailwind-merge`.
+
+**Gerbang Fase 2:** semua perintah hijau dan manifest/aset tidak berubah tanpa disengaja.
+
+## Fase 3 — Baik untuk nanti
+
+### [ ] 10. Navigasi sebelumnya/berikutnya sesuai kategori (Temuan 10)
+
+- **Berkas:** `src/pages/Detail.tsx`
+- **Langkah:** Pilih daftar pembanding berdasarkan `d.kategori` (dinosaurs untuk dinosaurus,
+  non-dinos untuk hewan lain), atau ganti label "Dinosaurus lain" menjadi "Entri lain".
+  Cara paling ramping: ganti label; cara yang lebih benar: filter per kategori.
+- **Uji:** di test detail, buka `#/dino/dilophosaurus` dan pastikan tautan berikutnya bukan
+  Dimetrodon (bila memilih filter kategori).
+- **Selesai bila:** label dan tujuan tautan tidak bertentangan.
+
+### [ ] 11. Pangkas field manifest yang tidak dipakai (Temuan 11)
+
+- **Berkas:** `scripts/build-manifest.mjs`, `src/lib/manifest.ts`, `src/data/manifest.json`
+- **Langkah:**
+  1. Hapus penulisan `id`, `nama`, `verifikasi` per item, `credit`/`description` pada `image.source`,
+     dan field `modified` bila tidak dipakai UI. Field tetap dibaca dari `found.json` untuk
+     membentuk `alt`/laporan.
+  2. Sesuaikan `ManifestItem`/`ImageSource`/`AudioAsset` di `src/lib/manifest.ts` dan fallback
+     `getAssets`.
+  3. Jalankan ulang `build-manifest` (butuh `found.json`), lalu bandingkan ukuran
+     `src/data/manifest.json` dan `dist/index.html`.
+- **Selesai bila:** aplikasi, kredit, halaman detail, dan `ASET_YANG_PERLU_DIGANTI.md` tetap benar;
+  ukuran bundel turun sekitar 30 KB mentah / 3,7 KB gzip.
+
+**Gerbang Fase 3:** semua perintah hijau; ukuran sebelum/sesudah dicatat di komit.
+
+## Pemeriksaan akhir (setelah semua fase)
+
+- [ ] `npm run lint`
+- [ ] `npm run typecheck`
+- [ ] `npm run test:scripts` (bila ada)
+- [ ] `npm test` — termasuk test baru: storage diblokir, alur periode Beranda→Garis Waktu,
+      keunikan opsi kuis, penilaian skor, filter/kategori, navigasi detail
+- [ ] `npm run build` — catat ukuran `dist/index.html` sebelum/sesudah
+- [ ] `npm audit` — 0 kerentanan
+- [ ] `node scripts/build-manifest.mjs` — cek 0 perubahan tak terduga dan `verify.txt` tanpa `<<`
+- [ ] `git status` bersih setelah commit
+
+## Di luar rencana ini
+
+- Verifikasi ulang kebenaran seluruh fakta, lafal, ukuran, dan subjek gambar ke sumber luar.
+- Pengujian Firefox/WebKit dan hosting subpath.
+- Audio asli (semua placeholder kosong tetap dipertahankan sampai aset berlisensi tersedia).

@@ -1,4 +1,4 @@
-// Membuat src/data/manifest.json, berkas placeholder kosong, laporan verifikasi, dan ASET_YANG_PERLU_DIGANTI.md
+// Membuat src/data/manifest.json, berkas placeholder kosong, laporan verifikasi, dan docs/ASET_YANG_PERLU_DIGANTI.md
 // Jalankan setelah scripts/fetch-assets.mjs: node scripts/build-manifest.mjs
 import fs from "node:fs";
 import path from "node:path";
@@ -120,5 +120,6 @@ const md = [
   ...missingAudio.map((d) => `- [ ] \`${d.id}\` → \`public/assets/audio/${d.id}.mp3\``),
   "",
 ].join("\n");
-fs.writeFileSync("ASET_YANG_PERLU_DIGANTI.md", md);
+fs.mkdirSync("docs", { recursive: true });
+fs.writeFileSync("docs/ASET_YANG_PERLU_DIGANTI.md", md);
 console.log(`Manifest: ${list.length} entri; gambar ok ${ok}; gambar hilang ${missingImg.length}; audio ok ${list.length - missingAudio.length}`);

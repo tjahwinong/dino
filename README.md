@@ -23,7 +23,8 @@ aplikasi tetap berjalan dan menampilkan placeholder "Gambar belum tersedia".
 - `src/data/manifest.json` — **manifest aset terpusat** (jalur, alt text, transkrip, sumber, lisensi, atribusi, status, penanda perlu-diganti)
 - `src/pages/*` — Beranda, Ensiklopedia, Detail, Garis Waktu, Kuis, Favorit, Kredit
 - `scripts/fetch-assets.mjs` — riset gambar (Wikimedia Commons) + verifikasi (PBDB, NHM, Wikipedia)
-- `scripts/build-manifest.mjs` — membuat manifest, placeholder kosong, dan `ASET_YANG_PERLU_DIGANTI.md`
+- `scripts/build-manifest.mjs` — membuat manifest, placeholder kosong, dan `docs/ASET_YANG_PERLU_DIGANTI.md`
+- `docs/` — laporan audit, rencana perbaikan, dan daftar aset yang perlu diganti
 
 ## Menambah dinosaurus
 
@@ -44,4 +45,4 @@ aplikasi tetap berjalan dan menampilkan placeholder "Gambar belum tersedia".
 
 ## Daftar aset yang perlu diganti
 
-Lihat `ASET_YANG_PERLU_DIGANTI.md` (dibuat otomatis).
+Lihat `docs/ASET_YANG_PERLU_DIGANTI.md` (dibuat otomatis).
