@@ -3,9 +3,10 @@
 Tanggal audit: 2026-12-19
 Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`, konfigurasi build/lint/test, `README.md`).
 
-> **Status tindak lanjut (2026-12-19):** Temuan 1–3 sudah diperbaiki pada Fase 1 (rincian dan hasil
-> pemeriksaan di `PLAN.md`); temuan 4–11 belum dikerjakan. Isi laporan di bawah dipertahankan
-> sebagai catatan audit awal.
+> **Status tindak lanjut (2026-12-19):** Temuan 1–3 sudah diperbaiki pada Fase 1 (commit
+> `7d68785`; rincian dan hasil pemeriksaan di `PLAN.md`); temuan 4–11 belum dikerjakan. Isi laporan
+> di bawah dipertahankan sebagai catatan audit awal. Ringkasan lanjutan untuk sesi baru ada di
+> `AGENTS.md`.
 
 ## Ringkasan
 

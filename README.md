@@ -25,6 +25,7 @@ aplikasi tetap berjalan dan menampilkan placeholder "Gambar belum tersedia".
 - `scripts/fetch-assets.mjs` — riset gambar (Wikimedia Commons) + verifikasi (PBDB, NHM, Wikipedia)
 - `scripts/build-manifest.mjs` — membuat manifest, placeholder kosong, dan `docs/ASET_YANG_PERLU_DIGANTI.md`
 - `docs/` — laporan audit, rencana perbaikan, dan daftar aset yang perlu diganti
+- `AGENTS.md` — ringkasan status terkini, perintah pemeriksaan, dan hal penting untuk melanjutkan sesi
 
 ## Menambah dinosaurus
 

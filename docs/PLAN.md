@@ -3,9 +3,10 @@
 Acuan: `AUDIT.md` (temuan 1–11). Urutan pengerjaan mengikuti prioritas: benar → aman → teruji →
 cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu commit terpisah (bila diminta).
 
-**Status (2026-12-19):** Fase 1 (temuan 1–3) selesai. `npm run lint`, `npm run typecheck`,
-`npm test` (9 test), dan `npm run build` lolos; `scripts/out/verify.txt` tidak memuat `<<`.
-Temuan 4–11 belum dikerjakan.
+**Status (2026-12-19):** Fase 1 (temuan 1–3) selesai di commit `7d68785`. `npm run lint`,
+`npm run typecheck`, `npm test` (9 test), dan `npm run build` lolos; `scripts/out/verify.txt`
+tidak memuat `<<` (7 selisih PBDB dijelaskan sebagai `catatan:`). Temuan 4–11 belum dikerjakan.
+Ringkasan lanjutan untuk sesi baru ada di `AGENTS.md`.
 
 ## Fase 1 — Harus diperbaiki (wajib lebih dulu)
 
@@ -68,6 +69,9 @@ Temuan 4–11 belum dikerjakan.
 (lint, typecheck, 9 test Playwright, dan `npm run build` lolos).
 
 ## Fase 2 — Sebaiknya diperbaiki
+
+**Berikutnya:** mulai dari item 4. Lihat `AGENTS.md` untuk status, perintah, dan jebakan teknis
+terkini.
 
 ### [ ] 4. Parser data yang tahan format (Temuan 4)
 
