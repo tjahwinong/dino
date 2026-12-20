@@ -69,19 +69,51 @@ test("garis waktu tetap tampil saat sessionStorage diblokir", async ({ page }) =
   expect(errors).toEqual([]);
 });
 
-test("kuis berjalan 10 soal sampai hasil akhir", async ({ page }) => {
+test("kuis berjalan 10 soal sampai hasil akhir dan skor sesuai umpan balik", async ({ page }) => {
   await page.goto("/#/kuis");
   await page.getByRole("button", { name: "Mulai kuis" }).click();
 
+  let benar = 0;
   for (let i = 0; i < 10; i++) {
     const options = page.locator('[role="group"][aria-labelledby="soal"] button');
     await expect(options.first()).toBeEnabled();
     await options.first().click();
-    await page.getByRole("button", { name: i === 9 ? "Lihat hasil" : "Pertanyaan berikutnya" }).click();
+    const next = page.getByRole("button", { name: i === 9 ? "Lihat hasil" : "Pertanyaan berikutnya" });
+    await expect(next).toBeVisible();
+    if ((await page.getByText("Jawaban yang benar:").count()) === 0) benar++;
+    await next.click();
   }
 
   await expect(page.getByRole("heading", { name: "Kuis selesai!" })).toBeVisible();
-  await expect(page.getByText(/\d+ \/ 10/)).toBeVisible();
+  await expect(page.getByText(`${benar} / 10`)).toBeVisible();
+});
+
+test("ensiklopedia: kategori bukan dinosaurus, filter, dan hapus filter", async ({ page }) => {
+  await page.goto("/#/ensiklopedia");
+  const status = page.getByRole("status");
+  await expect(status).toContainText("Menampilkan 112 dari 112 dinosaurus");
+
+  await page.getByRole("button", { name: "Bukan dinosaurus" }).click();
+  await expect(status).toContainText("Menampilkan 5 dari 5 hewan prasejarah lain");
+  await expect(page.getByText("Mengapa mereka tidak termasuk dinosaurus?")).toBeVisible();
+  await expect(page.getByRole("link", { name: "Lihat detail Pteranodon" })).toBeVisible();
+
+  await page.getByRole("button", { name: "Dinosaurus", exact: true }).click();
+  await expect(status).toContainText("Menampilkan 112 dari 112 dinosaurus");
+
+  const jumlah = async () => Number((await status.textContent())?.match(/Menampilkan (\d+) dari/)?.[1] ?? NaN);
+
+  await page.getByRole("combobox", { name: /^Makanan/ }).selectOption("Karnivor");
+  await expect.poll(jumlah).toBeLessThan(112);
+  const setelahMakanan = await jumlah();
+  expect(setelahMakanan).toBeGreaterThan(0);
+
+  await page.getByRole("combobox", { name: /^Periode/ }).selectOption("jura");
+  await expect.poll(jumlah).toBeLessThan(setelahMakanan);
+  expect(await jumlah()).toBeGreaterThan(0);
+
+  await page.getByRole("button", { name: "Hapus semua filter" }).click();
+  await expect(status).toContainText("Menampilkan 112 dari 112 dinosaurus");
 });
 
 test("kuis tidak menampilkan opsi arti nama yang kembar", async ({ page }) => {

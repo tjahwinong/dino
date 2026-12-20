@@ -3,10 +3,10 @@
 Tanggal audit: 2026-12-19
 Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`, konfigurasi build/lint/test, `README.md`).
 
-> **Status tindak lanjut (2026-12-19):** Temuan 1–3 sudah diperbaiki pada Fase 1 (commit
-> `7d68785`; rincian dan hasil pemeriksaan di `PLAN.md`); temuan 4–11 belum dikerjakan. Isi laporan
-> di bawah dipertahankan sebagai catatan audit awal. Ringkasan lanjutan untuk sesi baru ada di
-> `AGENTS.md`.
+> **Status tindak lanjut (2026-12-20):** Temuan 1–3 sudah diperbaiki pada Fase 1 (commit
+> `7d68785`); temuan 4–9 selesai pada Fase 2 (working tree belum di-commit). Rincian dan hasil
+> pemeriksaan ada di `PLAN.md`; temuan 10–11 belum dikerjakan. Isi laporan di bawah dipertahankan
+> sebagai catatan audit awal. Ringkasan lanjutan untuk sesi baru ada di `AGENTS.md`.
 
 ## Ringkasan
 
@@ -107,6 +107,8 @@ state bersama antar-pengguna.
   atau jadikan katalog sumber JSON. Tambahkan satu test untuk parser dengan contoh multi-baris.
 - **Jika dilewati:** Dinosaurus baru bisa ditambahkan dengan benar di kode tetapi tidak pernah
   mendapat aset atau sumber.
+- **Status (2026-12-20):** Selesai — parser bersama `scripts/lib/parse-data.mjs` dipakai kedua
+  skrip, membaca entri multi-baris dan `wiki` di baris terpisah; test `node --test` 3 test lolos.
 
 ### 5. Pengambil gambar butuh ImageMagick, gagal diam-diam, dan tidak mencoba ulang
 
@@ -119,6 +121,8 @@ state bersama antar-pengguna.
   entri selesai bila tidak ada gambar karena alat bermasalah. Tulis kebutuhannya di README.
 - **Jika dilewati:** Pengelola baru melihat `no-img` tanpa sebab dan tidak bisa mengambil ulang
   kecuali tahu harus menghapus berkas cache.
+- **Status (2026-12-20):** Selesai — `convert -version` dicek di awal dan berhenti dengan pesan
+  jelas; kegagalan konversi tidak menandai entri `done`; kebutuhan ImageMagick ada di README.
 
 ### 6. Skrip rebuild tidak memberi petunjuk saat cache hilang
 
@@ -129,6 +133,8 @@ state bersama antar-pengguna.
 - **Perbaikan:** Periksa keberadaan berkas di awal dan cetak satu baris: jalankan
   `fetch-assets.mjs` dulu. Atau simpan `found.json` kecil di repo bila itu catatan riset.
 - **Jika dilewati:** Kontributor baru mendapat error mentah saat mengikuti README.
+- **Status (2026-12-20):** Selesai — `build-manifest.mjs` mencetak petunjuk `fetch-assets.mjs`
+  lalu keluar kode 1 saat `scripts/out/found.json` tidak ada.
 
 ### 7. Test belum memeriksa penilaian kuis; logika filter belum dites
 
@@ -140,6 +146,8 @@ state bersama antar-pengguna.
 - **Perbaikan:** Di test kuis, hitung jawaban yang ditandai benar dari umpan balik lalu samakan
   dengan skor akhir. Tambah satu test ganti kategori + filter.
 - **Jika dilewati:** Regresi pada kuis dan filter lolos tanpa ketahuan.
+- **Status (2026-12-20):** Selesai — test kuis mencocokkan hitungan umpan balik dengan skor akhir;
+  test kategori "Bukan dinosaurus", filter, dan reset ditambahkan; test parser ikut dijalankan.
 
 ### 8. README belum memuat tooling baru dan kebutuhan skrip
 
@@ -150,6 +158,8 @@ state bersama antar-pengguna.
   karena browser belum terpasang.
 - **Perbaikan:** Tambahkan perintah dan kebutuhan itu di bagian "Menjalankan".
 - **Jika dilewati:** Onboarding mengandalkan tebakan.
+- **Status (2026-12-20):** Selesai — README memuat Node, lint, typecheck, test, test:scripts,
+  Playwright Chromium, build, preview, dan kebutuhan ImageMagick.
 
 ### 9. Helper, dua paket, dan satu ekspor tidak terpakai
 
@@ -161,6 +171,8 @@ state bersama antar-pengguna.
 - **Perbaikan:** Hapus `src/utils/cn.ts`, hapus `clsx` dan `tailwind-merge` dari `package.json`,
   hapus `navigate` beserta namanya di daftar allow ESLint.
 - **Jika dilewati:** Pembaca dan proses instalasi membawa kode yang tidak pernah jalan.
+- **Status (2026-12-20):** Selesai — `src/utils/cn.ts`, `navigate`, `clsx`, dan `tailwind-merge`
+  dihapus; `npm ls` tidak lagi memuat keduanya.
 
 ---
 

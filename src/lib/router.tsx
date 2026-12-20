@@ -19,10 +19,6 @@ export function useRoute(): string[] {
   return path.split("/").filter(Boolean);
 }
 
-export function navigate(to: string) {
-  window.location.hash = to;
-}
-
 interface LinkProps extends Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href"> {
   to: string;
   children: ReactNode;

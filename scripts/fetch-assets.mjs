@@ -7,6 +7,14 @@
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
+import { parseEntries } from "./lib/parse-data.mjs";
+
+try {
+  execFileSync("convert", ["-version"], { stdio: "ignore" });
+} catch {
+  console.error("ImageMagick (`convert`) tidak ditemukan. Pasang ImageMagick dan pastikan perintah `convert` ada di PATH.");
+  process.exit(1);
+}
 
 const UA = "DinoEnsiklopediaID/1.0 (proyek edukasi; riset aset berlisensi terbuka)";
 const OUT = "scripts/out";
@@ -20,16 +28,7 @@ const found = fs.existsSync(RESULT) ? JSON.parse(fs.readFileSync(RESULT, "utf8")
 const files = fs.readdirSync("src/data").filter((f) => /^(dinos-.*|non-dinosaurus)\.ts$/.test(f));
 const list = [];
 for (const f of files) {
-  let cur = null;
-  for (const line of fs.readFileSync(path.join("src/data", f), "utf8").split("\n")) {
-    const m = line.match(/^\s*id: "([^"]+)", nama: "([^"]+)", ilmiah: "([^"]+)"/);
-    if (m) {
-      cur = { id: m[1], nama: m[2], ilmiah: m[3], wiki: (line.match(/wiki: "([^"]+)"/) || [])[1], non: f.startsWith("non") };
-      list.push(cur);
-    }
-    const y = line.match(/mya: \[(\d+), (\d+)\]/);
-    if (y && cur) cur.mya = [+y[1], +y[2]];
-  }
+  list.push(...parseEntries(fs.readFileSync(path.join("src/data", f), "utf8"), { non: f.startsWith("non") }));
 }
 console.log("Total entri:", list.length, "| unik:", new Set(list.map((d) => d.id)).size);
 
@@ -86,6 +85,7 @@ async function processOne(d) {
   const page = w && Object.values(w.query?.pages || {})[0];
   if (!w) { console.log("GAGAL API", d.id); return; }
   const rec = { wikiTitle: page?.title || title, wikiOk: page && !page.missing, extract: (page?.extract || "").slice(0, 900), image: null, tried: 0 };
+  let convertError = null;
   const genusLc = d.nama.toLowerCase().split(" ")[0];
   if (page && !page.missing) {
     const cands = [];
@@ -119,7 +119,10 @@ async function processOne(d) {
         const dest = `public/assets/dinosaurs/${d.id}.webp`;
         try {
           execFileSync("convert", [tmp + "[0]", "-background", "none", "-resize", "800x800>", "-strip", "-quality", "78", dest]);
-        } catch { continue; } finally { fs.rmSync(tmp, { force: true }); }
+        } catch (err) {
+          convertError = err;
+          break;
+        } finally { fs.rmSync(tmp, { force: true }); }
         if (!fs.existsSync(dest) || fs.statSync(dest).size < 1500) { fs.rmSync(dest, { force: true }); continue; }
         rec.image = {
           file: p.title,
@@ -140,10 +143,11 @@ async function processOne(d) {
   const genus = d.ilmiah.split(" ")[0];
   rec.pbdb = pbdb[genus] || null;
   rec.nhm = d.non ? false : await nhmExists(genus.toLowerCase());
-  rec.done = true;
+  rec.done = !convertError;
+  if (convertError) console.error(`Konversi gambar gagal untuk ${d.id}: ${convertError.message}`);
   found[d.id] = rec;
   fs.writeFileSync(RESULT, JSON.stringify(found, null, 1));
-  console.log(d.id.padEnd(24), rec.image ? "IMG " + rec.image.license : "no-img".padEnd(10), rec.wikiOk ? "" : "WIKI?", rec.pbdb ? "pbdb" : d.non ? "" : "NO-PBDB", rec.nhm ? "nhm" : "");
+  console.log(d.id.padEnd(24), rec.image ? "IMG " + rec.image.license : convertError ? "GAGAL-CONVERT" : "no-img".padEnd(10), rec.wikiOk ? "" : "WIKI?", rec.pbdb ? "pbdb" : d.non ? "" : "NO-PBDB", rec.nhm ? "nhm" : "");
 }
 
 // 3 pekerja paralel

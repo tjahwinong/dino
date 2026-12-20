@@ -5,15 +5,27 @@ Tanpa akun, tanpa iklan, tanpa pelacakan; favorit hanya disimpan di local storag
 
 ## Menjalankan
 
+Butuh Node.js yang mendukung `fetch` dan ESM (dikembangkan dengan Node 24).
+
 ```bash
 npm install
-npm run dev      # pengembangan
-npm run build    # build produksi -> dist/index.html (single-file) + dist/assets/*
+npm run dev            # pengembangan
+npm run lint           # ESLint
+npm run typecheck      # tsc --noEmit
+npm run test:scripts   # test parser data (node --test)
+npm test               # test parser + Playwright; butuh `npx playwright install chromium` sekali
+npm run build          # build produksi -> dist/index.html (single-file) + dist/assets/*
+npm run preview        # menyajikan hasil build
 ```
 
 Catatan: aplikasi memuat gambar/audio dari jalur relatif `assets/dinosaurs/<id>.webp` dan `assets/audio/<id>.mp3`
 (berasal dari `public/assets/...`). Sajikan seluruh folder `dist/` agar gambar terlihat. Bila hanya `index.html` yang disajikan,
 aplikasi tetap berjalan dan menampilkan placeholder "Gambar belum tersedia".
+
+Skrip riset aset (`node scripts/fetch-assets.mjs`) butuh koneksi jaringan dan perintah `convert` dari
+[ImageMagick](https://imagemagick.org/) di `PATH` untuk mengonversi gambar ke WebP. Di Windows, pastikan
+ImageMagick terpasang karena `convert.exe` bawaan sistem bukan alat yang dipakai. Skrip akan berhenti dengan
+pesan jelas bila `convert` tidak ditemukan.
 
 ## Struktur
 

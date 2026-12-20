@@ -3,23 +3,38 @@
 Dokumen ini untuk melanjutkan pekerjaan di sesi baru. Bahasa aplikasi, data, komentar, dan
 dokumentasi proyek adalah **Indonesia**.
 
-## Status per 2026-12-19
+## Status per 2026-12-20
 
-- Commit terakhir: `7d68785` — "Selesaikan Fase 1: perbaiki storage, opsi kuis, dan 16 rentang waktu".
+- Commit terakhir: `f0df97e` — "Lengkapi dokumentasi lanjutan untuk sesi baru" (setelah `7d68785`,
+  yang menyelesaikan Fase 1). Perubahan Fase 2 masih di working tree (belum di-commit).
 - **Fase 1 (Temuan 1–3) selesai** dan sudah di-commit:
   - `sessionStorage` di `Timeline.tsx`/`Home.tsx` sudah dijaga `try/catch`.
   - `buildRound` di `Quiz.tsx` diekspor; pengecoh arti nama disaring unik berdasarkan `id` dan `arti`.
   - 16 rentang `mya` sudah diperbarui; `Minmi` memakai `wiki: "Minmi paravertebra"`.
   - `scripts/build-manifest.mjs` membaca field `ragu` dan melaporkan selisih PBDB yang sudah
     dijelaskan di `ragu` sebagai `catatan:` (bukan tanda `<<`).
-- **Fase 2 (Temuan 4–9) belum dikerjakan.** Mulai dari item 4 (parser data bersama).
-- **Fase 3 (Temuan 10–11) belum dikerjakan.**
-- Pemeriksaan terakhir lolos: `npm run lint`, `npm run typecheck`, `npm test` (9 test Playwright
-  Chromium), `npm run build` (561,47 kB / 126,80 kB gzip).
+- **Fase 2 (Temuan 4–9) selesai** (belum di-commit):
+  - `scripts/lib/parse-data.mjs` (`parseEntries`) dipakai bersama oleh `build-manifest.mjs` dan
+    `fetch-assets.mjs`; parser tahan entri multi-baris dan `wiki` di baris terpisah. Test di
+    `scripts/parse-data.test.mjs` (`npm run test:scripts`, 3 test) dan ikut dijalankan `npm test`.
+  - `fetch-assets.mjs` mengecek `convert -version` di awal dan keluar jelas bila tidak ada; bila
+    konversi gagal, entri tidak ditandai `done` dan dicatat `GAGAL-CONVERT`.
+  - `build-manifest.mjs` memberi petunjuk menjalankan `fetch-assets.mjs` bila
+    `scripts/out/found.json` tidak ada.
+  - Test kuis mencocokkan jumlah jawaban benar dari umpan balik dengan skor akhir; test kategori
+    "Bukan dinosaurus", filter, dan hapus filter ditambahkan (total 10 test Playwright).
+  - README memuat perintah `lint`, `typecheck`, `test:scripts`, `test` + Playwright, `build`,
+    `preview`, kebutuhan Node, dan ImageMagick.
+  - `src/utils/cn.ts`, `navigate`, `clsx`, dan `tailwind-merge` sudah dihapus.
+- **Fase 3 (Temuan 10–11) belum dikerjakan.** Mulai dari item 10 (`src/pages/Detail.tsx`).
+- Pemeriksaan terakhir lolos: `npm run lint`, `npm run typecheck`, `npm run test:scripts` (3 test),
+  `npm test` (3 test parser + 10 test Playwright Chromium), `npm run build`
+  (561,47 kB / 126,80 kB gzip), `npm audit` (0 kerentanan).
 - `scripts/out/verify.txt`: 117 entri, 0 tanda `<<`, 7 `catatan:` PBDB yang terdokumentasi di
   `ragu` (`tuojiangosaurus`, `microraptor`, `minmi`, `leaellynasaura`, `dreadnoughtus`,
   `amargasaurus`, `gigantoraptor`).
 - `src/data/manifest.json`: 117 entri; 111 gambar tersedia, 6 placeholder; audio masih placeholder.
+  Setelah menjalankan ulang `build-manifest.mjs`, isinya identik kecuali tanggal `dibuat`.
 
 ## Peta dokumen
 
@@ -37,29 +52,32 @@ npm install
 npm run dev
 npm run lint
 npm run typecheck
-npm test                 # Playwright; butuh `npx playwright install chromium` sekali
+npm run test:scripts     # test parser data (node --test)
+npm test                 # test parser + Playwright; butuh `npx playwright install chromium` sekali
 npm run build            # dist/index.html single-file + dist/assets/*
 node scripts/build-manifest.mjs
 node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + ImageMagick
 ```
 
-- `npm test` menjalankan dev server Vite di port `4173` (lihat `playwright.config.ts`).
+- `npm test` menjalankan `test:scripts` lalu dev server Vite di port `4173` untuk Playwright (lihat
+  `playwright.config.ts`).
 - Node yang dipakai saat pengembangan: v24.11.1 (butuh `fetch` dan ESM).
-- `fetch-assets.mjs` membutuhkan perintah `convert` ImageMagick. Di lingkungan Windows ini,
-  `convert` di PATH justru menunjuk `C:\WINDOWS\system32\convert.exe` (alat sistem Windows, bukan
-  ImageMagick), jadi jangan andalkan `fetch-assets.mjs` sampai item 5 ditangani.
+- `fetch-assets.mjs` membutuhkan perintah `convert` ImageMagick dan sekarang mengeceknya di awal.
+  Di lingkungan Windows ini, `convert` di PATH justru menunjuk `C:\WINDOWS\system32\convert.exe`
+  (alat sistem Windows, bukan ImageMagick), jadi `fetch-assets.mjs` akan berhenti dengan pesan
+  "ImageMagick (`convert`) tidak ditemukan" sampai ImageMagick betulan terpasang di PATH.
 
 ## Hal penting dan jebakan
 
 - `scripts/out/` diabaikan Git (`found.json`, `pbdb.json`, `verify.txt`). Cache ini ada di mesin
-  pengembangan saat ini, tetapi tidak akan ada di clone baru. `build-manifest.mjs` akan gagal
-  `ENOENT` tanpa `scripts/out/found.json` sampai item 6 selesai atau `fetch-assets.mjs` dijalankan.
+  pengembangan saat ini, tetapi tidak akan ada di clone baru. Tanpa `scripts/out/found.json`,
+  `build-manifest.mjs` sekarang berhenti dengan petunjuk menjalankan `fetch-assets.mjs` dulu.
 - `build-manifest.mjs` menulis berkas yang dilacak Git: `src/data/manifest.json` dan
   `docs/ASET_YANG_PERLU_DIGANTI.md` (serta placeholder di `public/assets/`). Setelah menjalankannya,
   selalu periksa `git diff` agar perubahan tak terduga ketahuan.
-- Parser di `build-manifest.mjs`/`fetch-assets.mjs` masih membaca baris per baris. `id`, `nama`,
-  `ilmiah`, dan override `wiki` harus berada di baris `id`; `mya` dan `ragu` masing-masing satu
-  baris. Item 4 akan menggantinya dengan `scripts/lib/parse-data.mjs` + test `node --test`.
+- Parser data ada di `scripts/lib/parse-data.mjs` dan dipakai kedua skrip. Entri dipisah pada batas
+  `id:`; field `nama`, `ilmiah`, `wiki`, `mya`, `ukuran`, dan `ragu` boleh ditulis di baris
+  terpisah. Tambah test di `scripts/parse-data.test.mjs` bila mengubah aturan parser.
 - Jangan menghapus atau mengosongkan `ragu` hanya untuk menghilangkan `<<`. Jika selisih PBDB nyata,
   jelaskan perbedaannya di `ragu` (sebut "PBDB") agar tercatat sebagai `catatan:`.
 - Keputusan Fase 1 yang perlu dipertahankan: `argentinosaurus` memakai `mya: [110, 106]` karena
@@ -67,17 +85,17 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
   perkiraan lama 96–92 dan NHM sekitar 90 juta tahun lalu sudah dicatat di `ragu`. `suchomimus`
   memakai `[121, 100]` mengikuti rentang PBDB dengan catatan Wikipedia sekitar 112 juta tahun lalu.
   `minmi` wajib memakai `wiki: "Minmi paravertebra"` (bukan `"Minmi"` yang halaman musisi).
-- `src/utils/cn.ts`, `navigate` di `src/lib/router.tsx`, serta dependency `clsx` dan
-  `tailwind-merge` masih ada dan baru dihapus pada item 9.
+- Kode dan dependensi mati (`src/utils/cn.ts`, `navigate`, `clsx`, `tailwind-merge`) sudah
+  dihapus pada Fase 2; jangan memasukkannya lagi.
 - Jangan commit perubahan kecuali diminta secara eksplisit.
 
 ## Alur untuk sesi berikutnya
 
-1. Baca `docs/PLAN.md` bagian Fase 2 dan mulai dari item 4.
+1. Baca `docs/PLAN.md` bagian Fase 3 dan mulai dari item 10.
 2. Kerjakan satu item, perbarui checkbox dan baris status di `docs/PLAN.md` serta status di
    `docs/AUDIT.md` bila relevan.
-3. Jalankan pemeriksaan yang relevan (minimal `npm run lint`, `npm run typecheck`, `npm test`,
-   `npm run build`; tambahkan `node --test`/`npm run test:scripts` setelah item 4).
+3. Jalankan pemeriksaan yang relevan (minimal `npm run lint`, `npm run typecheck`,
+   `npm run test:scripts`, `npm test`, `npm run build`).
 4. Bila mengubah `mya`/data atau `build-manifest.mjs`, jalankan `node scripts/build-manifest.mjs`
    dan pastikan `scripts/out/verify.txt` tidak memuat `<<` yang tidak dijelaskan.
 5. Commit hanya bila diminta.

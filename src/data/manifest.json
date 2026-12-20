@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "dibuat": "2026-12-19",
+ "dibuat": "2026-12-20",
  "catatan": "Manifest aset terpusat. Ganti berkas di public/assets/dinosaurs/<id>.webp atau public/assets/audio/<id>.mp3 dengan nama yang sama, lalu perbarui entri ini (status, sumber, lisensi, atribusi).",
  "umum": [
   {

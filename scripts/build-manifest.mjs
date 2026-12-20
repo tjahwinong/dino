@@ -2,20 +2,18 @@
 // Jalankan setelah scripts/fetch-assets.mjs: node scripts/build-manifest.mjs
 import fs from "node:fs";
 import path from "node:path";
+import { parseEntries } from "./lib/parse-data.mjs";
 
+if (!fs.existsSync("scripts/out/found.json")) {
+  console.error("scripts/out/found.json tidak ditemukan. Jalankan `node scripts/fetch-assets.mjs` dulu.");
+  process.exit(1);
+}
 const found = JSON.parse(fs.readFileSync("scripts/out/found.json", "utf8"));
 const audioFound = fs.existsSync("scripts/audio-found.json") ? JSON.parse(fs.readFileSync("scripts/audio-found.json", "utf8")) : {};
 
 const list = [];
 for (const f of fs.readdirSync("src/data").filter((f) => /^(dinos-.*|non-dinosaurus)\.ts$/.test(f))) {
-  let cur = null;
-  for (const line of fs.readFileSync(path.join("src/data", f), "utf8").split("\n")) {
-    const m = line.match(/^\s*id: "([^"]+)", nama: "([^"]+)", ilmiah: "([^"]+)"/);
-    if (m) { cur = { id: m[1], nama: m[2], ilmiah: m[3], wiki: (line.match(/wiki: "([^"]+)"/) || [])[1], non: f.startsWith("non") }; list.push(cur); }
-    const y = line.match(/mya: \[(\d+), (\d+)\]/); if (y && cur) cur.mya = [+y[1], +y[2]];
-    const u = line.match(/ukuran: "([^"]+)"/); if (u && cur) cur.ukuran = u[1];
-    const r = line.match(/^\s*ragu: "([^"]*)"/); if (r && cur) cur.ragu = r[1];
-  }
+  list.push(...parseEntries(fs.readFileSync(path.join("src/data", f), "utf8"), { non: f.startsWith("non") }));
 }
 
 const MIN_IMG = 1500;

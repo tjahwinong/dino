@@ -3,10 +3,12 @@
 Acuan: `AUDIT.md` (temuan 1–11). Urutan pengerjaan mengikuti prioritas: benar → aman → teruji →
 cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu commit terpisah (bila diminta).
 
-**Status (2026-12-19):** Fase 1 (temuan 1–3) selesai di commit `7d68785`. `npm run lint`,
-`npm run typecheck`, `npm test` (9 test), dan `npm run build` lolos; `scripts/out/verify.txt`
-tidak memuat `<<` (7 selisih PBDB dijelaskan sebagai `catatan:`). Temuan 4–11 belum dikerjakan.
-Ringkasan lanjutan untuk sesi baru ada di `AGENTS.md`.
+**Status (2026-12-20):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
+selesai di working tree (belum di-commit). `npm run lint`, `npm run typecheck`,
+`npm run test:scripts` (3 test), `npm test` (10 test Playwright), dan `npm run build`
+(561,47 kB / 126,80 kB gzip) lolos; `scripts/out/verify.txt` tidak memuat `<<` (7 selisih PBDB
+dijelaskan sebagai `catatan:`) dan manifest tetap 117 entri tanpa perubahan selain tanggal.
+Temuan 10–11 (Fase 3) belum dikerjakan. Ringkasan lanjutan untuk sesi baru ada di `AGENTS.md`.
 
 ## Fase 1 — Harus diperbaiki (wajib lebih dulu)
 
@@ -73,7 +75,7 @@ Ringkasan lanjutan untuk sesi baru ada di `AGENTS.md`.
 **Berikutnya:** mulai dari item 4. Lihat `AGENTS.md` untuk status, perintah, dan jebakan teknis
 terkini.
 
-### [ ] 4. Parser data yang tahan format (Temuan 4)
+### [x] 4. Parser data yang tahan format (Temuan 4)
 
 - **Berkas:** `scripts/build-manifest.mjs`, `scripts/fetch-assets.mjs`, (baru)
   `scripts/lib/parse-data.mjs` dan `scripts/parse-data.test.mjs`
@@ -85,8 +87,13 @@ terkini.
   3. Tambah test Node (`node --test`) dengan sampel multi-baris dan `wiki` di baris terpisah.
   4. Tambah skrip `npm run test:scripts` (atau gabungkan ke `test`).
 - **Selesai bila:** test parser lolos dan keluaran manifest saat ini tidak berubah (117 entri).
+- **Status:** Selesai. `scripts/lib/parse-data.mjs` mengekspor `parseEntries` dan dipakai
+  `build-manifest.mjs` serta `fetch-assets.mjs`; parser memecah teks per `id:` dan membaca field
+  lintas baris (termasuk `wiki`, `mya` multi-baris, `ukuran`, `ragu`). `scripts/parse-data.test.mjs`
+  (3 test, termasuk pemeriksaan 117 entri data nyata) lolos lewat `npm run test:scripts` dan ikut
+  dijalankan `npm test`. Keluaran manifest/laporan identik selain tanggal `dibuat`.
 
-### [ ] 5. Cek ImageMagick di awal dan jangan tandai `done` palsu (Temuan 5)
+### [x] 5. Cek ImageMagick di awal dan jangan tandai `done` palsu (Temuan 5)
 
 - **Berkas:** `scripts/fetch-assets.mjs`, `README.md`
 - **Langkah:**
@@ -98,15 +105,23 @@ terkini.
   3. Tulis kebutuhan ImageMagick di README.
 - **Selesai bila:** simulasi tanpa `convert` (mis. ubah sementara `PATH`) berhenti dengan pesan
   jelas dan tidak menulis `done` untuk entri yang gagal.
+- **Status:** Selesai. `fetch-assets.mjs` menjalankan `convert -version` dalam `try/catch` di awal
+  dan keluar kode 1 dengan pesan "ImageMagick (`convert`) tidak ditemukan" (diuji dengan `PATH`
+  tanpa `convert`). Bila `convert` gagal saat memproses entri, `rec.done` tidak di-set `true`,
+  entri dicatat `GAGAL-CONVERT`, dan alasan kegagalannya dicetak. Kebutuhan ImageMagick ditulis di
+  `README.md`.
 
-### [ ] 6. Petunjuk jelas saat `found.json` tidak ada (Temuan 6)
+### [x] 6. Petunjuk jelas saat `found.json` tidak ada (Temuan 6)
 
 - **Berkas:** `scripts/build-manifest.mjs`
 - **Langkah:** Di awal, cek `fs.existsSync("scripts/out/found.json")`; bila tidak ada, cetak
   "Jalankan `node scripts/fetch-assets.mjs` dulu." lalu `process.exit(1)`.
 - **Selesai bila:** menjalankan skrip tanpa `scripts/out/` memberi pesan tersebut, bukan `ENOENT`.
+- **Status:** Selesai. `build-manifest.mjs` memeriksa `scripts/out/found.json` di awal, mencetak
+  petunjuk menjalankan `fetch-assets.mjs`, lalu keluar kode 1 (diuji dengan menyembunyikan berkas
+  cache sementara).
 
-### [ ] 7. Lengkapi test kuis dan filter (Temuan 7)
+### [x] 7. Lengkapi test kuis dan filter (Temuan 7)
 
 - **Berkas:** `tests/app.spec.ts`
 - **Langkah:**
@@ -116,8 +131,12 @@ terkini.
      pilih filter Makanan/Periode → hasil menyusut; klik "Hapus semua filter" → pulih.
   3. (Dari item 4) test parser dijalankan bersama test.
 - **Selesai bila:** semua test lolos; merusak penentuan jawaban benar atau filter membuat test gagal.
+- **Status:** Selesai. Test kuis kini membaca "Jawaban yang benar:" dari umpan balik, menghitung
+  jawaban benar, dan mencocokkannya dengan skor akhir. Test baru ensiklopedia memeriksa tab
+  "Bukan dinosaurus" (5 dari 5), penyusutan hasil oleh filter Makanan lalu Periode, dan pemulihan
+  lewat "Hapus semua filter". `npm test` menjalankan test parser lalu 10 test Playwright dan lolos.
 
-### [ ] 8. Perbarui README (Temuan 8)
+### [x] 8. Perbarui README (Temuan 8)
 
 - **Berkas:** `README.md`
 - **Langkah:** Di bagian "Menjalankan", tambahkan `npm run lint`, `npm run typecheck`, `npm test`
@@ -125,8 +144,11 @@ terkini.
   kebutuhan Node (fetch/ESM) dan ImageMagick untuk `fetch-assets.mjs`. Sebut kendala format entri
   yang diwajibkan skrip bila item 4 belum selesai.
 - **Selesai bila:** orang baru bisa menjalankan lint, typecheck, build, dan test hanya dari README.
+- **Status:** Selesai. Bagian "Menjalankan" di README memuat kebutuhan Node (`fetch`/ESM),
+  `lint`, `typecheck`, `test:scripts`, `test` beserta `npx playwright install chromium`, `build`,
+  `preview`, dan kebutuhan ImageMagick untuk `fetch-assets.mjs`.
 
-### [ ] 9. Hapus kode dan dependensi mati (Temuan 9)
+### [x] 9. Hapus kode dan dependensi mati (Temuan 9)
 
 - **Berkas:** `src/utils/cn.ts` (hapus), `package.json`, `package-lock.json`,
   `src/lib/router.tsx`, `eslint.config.js`
@@ -137,8 +159,13 @@ terkini.
      `allowExportNames` di `eslint.config.js`.
 - **Selesai bila:** `npm run lint`, `npm run typecheck`, `npm run build`, `npm test` tetap hijau dan
   `npm ls` tidak lagi memuat `clsx`/`tailwind-merge`.
+- **Status:** Selesai. `src/utils/cn.ts` dihapus (folder `src/utils` ikut kosong), `navigate` dan
+  entri allow-nya dihapus, `npm uninstall clsx tailwind-merge` dijalankan; `npm ls` kosong dan
+  `npm audit` 0 kerentanan.
 
 **Gerbang Fase 2:** semua perintah hijau dan manifest/aset tidak berubah tanpa disengaja.
+**Tercapai 2026-12-20** (lint, typecheck, test:scripts 3 test, `npm test` 10 test Playwright,
+build 561,47 kB / 126,80 kB gzip; manifest hanya berubah pada tanggal `dibuat`).
 
 ## Fase 3 — Baik untuk nanti
 
