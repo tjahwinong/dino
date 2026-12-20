@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { byId } from "../data/catalog";
 
 // Favorit disimpan hanya di local storage perangkat ini. Tanpa akun, tanpa server.
 const KEY = "jelajah-dino:favorit:v1";
@@ -15,7 +16,9 @@ function load(): string[] {
   try {
     const raw = localStorage.getItem(KEY);
     const arr = raw ? JSON.parse(raw) : [];
-    return Array.isArray(arr) ? arr.filter((x) => typeof x === "string") : [];
+    if (!Array.isArray(arr)) return [];
+    const valid = arr.filter((x): x is string => typeof x === "string" && byId.has(x));
+    return [...new Set(valid)];
   } catch {
     return [];
   }

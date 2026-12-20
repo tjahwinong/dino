@@ -58,7 +58,7 @@ export function Home({ setFilters }: { setFilters: (f: Filters) => void }) {
               Kenali {dinosaurs.length} dinosaurus dari tiga periode: Trias, Jura, dan Kapur. Baca fakta ilmiahnya, dengarkan cerita imajinatifnya, lalu uji pengetahuanmu dalam kuis.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <Link to="/ensiklopedia" className={`${btnPrimary} no-underline`}>
+              <Link to="/ensiklopedia" onClick={() => go({})} className={`${btnPrimary} no-underline`}>
                 Mulai menjelajah <span aria-hidden="true">→</span>
               </Link>
               <Link to="/kuis" className={`${btnSecondary} no-underline`}>
@@ -84,7 +84,7 @@ export function Home({ setFilters }: { setFilters: (f: Filters) => void }) {
           {featured.slice(0, 8).map((d) => d && <DinoCard key={d.id} dino={d} />)}
         </div>
         <div className="mt-6 text-center">
-          <Link to="/ensiklopedia" className={`${btnSecondary} no-underline`}>
+          <Link to="/ensiklopedia" onClick={() => go({})} className={`${btnSecondary} no-underline`}>
             Lihat semua {dinosaurs.length} dinosaurus
           </Link>
         </div>

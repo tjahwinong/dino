@@ -144,3 +144,63 @@ test("kuis tidak menampilkan opsi arti nama yang kembar", async ({ page }) => {
   expect(new Set(arti[0].opsi).size).toBe(arti[0].opsi.length);
   expect(arti[0].opsi[arti[0].benar]).toBe("“kadal berduri”");
 });
+
+test("tautan beranda dan footer mengatur ulang filter ensiklopedia", async ({ page }) => {
+  const status = page.getByRole("status");
+  const kategoriLain = () => page.getByRole("link", { name: /^Bukan dinosaurus/ });
+
+  await page.goto("/");
+  await kategoriLain().click();
+  await expect(status).toContainText("Menampilkan 5 dari 5 hewan prasejarah lain");
+
+  await page.getByRole("link", { name: "Semua dinosaurus" }).click();
+  await expect(status).toContainText("Menampilkan 112 dari 112 dinosaurus");
+
+  await page.getByRole("link", { name: "Jelajah Dino" }).first().click();
+  await kategoriLain().click();
+  await expect(status).toContainText("Menampilkan 5 dari 5 hewan prasejarah lain");
+  await page.getByRole("link", { name: "Jelajah Dino" }).first().click();
+  await page.getByRole("link", { name: /^Lihat semua 112 dinosaurus$/ }).click();
+  await expect(status).toContainText("Menampilkan 112 dari 112 dinosaurus");
+
+  await page.getByRole("link", { name: "Jelajah Dino" }).first().click();
+  await kategoriLain().click();
+  await expect(status).toContainText("Menampilkan 5 dari 5 hewan prasejarah lain");
+  await page.getByRole("link", { name: "Jelajah Dino" }).first().click();
+  await page.getByRole("link", { name: /^Mulai menjelajah/ }).click();
+  await expect(status).toContainText("Menampilkan 112 dari 112 dinosaurus");
+});
+
+test("favorit membuang ID lama dan duplikat saat dimuat", async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem("jelajah-dino:favorit:v1", JSON.stringify(["triceratops", "triceratops", "id-lama"]));
+  });
+  await page.goto("/#/favorit");
+  await expect(page.getByRole("link", { name: "Lihat detail Triceratops" })).toHaveCount(1);
+  await expect(page.locator('span[aria-label="1 favorit"]')).toHaveText("1");
+  await expect.poll(() => page.evaluate(() => localStorage.getItem("jelajah-dino:favorit:v1"))).toBe(JSON.stringify(["triceratops"]));
+});
+
+test("favorit tetap berfungsi saat localStorage diblokir", async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(window, "localStorage", {
+      get() {
+        throw new DOMException("blocked", "SecurityError");
+      },
+    });
+  });
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+
+  await page.goto("/#/dino/triceratops");
+  await page.getByRole("button", { name: "Tambahkan Triceratops ke favorit" }).click();
+  await expect(page.getByRole("button", { name: "Hapus Triceratops dari favorit" })).toHaveAttribute("aria-pressed", "true");
+  await page.getByRole("link", { name: /^Favorit/ }).click();
+  await expect(page.getByRole("heading", { name: "Koleksi Favoritku" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Lihat detail Triceratops" })).toBeVisible();
+
+  await page.reload();
+  await expect(page.getByRole("heading", { name: "Koleksi Favoritku" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Koleksimu masih kosong" })).toBeVisible();
+  expect(errors).toEqual([]);
+});

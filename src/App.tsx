@@ -39,7 +39,7 @@ function Router() {
     default:
       page = <Home setFilters={setFilters} />;
   }
-  return <Layout route={route}>{page}</Layout>;
+  return <Layout route={route} resetFilters={() => setFilters(defaultFilters)}>{page}</Layout>;
 }
 
 export default function App() {

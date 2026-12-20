@@ -9,10 +9,12 @@ if (!fs.existsSync("scripts/out/found.json")) {
   process.exit(1);
 }
 const found = JSON.parse(fs.readFileSync("scripts/out/found.json", "utf8"));
-const audioFound = fs.existsSync("scripts/audio-found.json") ? JSON.parse(fs.readFileSync("scripts/audio-found.json", "utf8")) : {};
+const prevItems = fs.existsSync("src/data/manifest.json")
+  ? (JSON.parse(fs.readFileSync("src/data/manifest.json", "utf8")).items ?? {})
+  : {};
 
 const list = [];
-for (const f of fs.readdirSync("src/data").filter((f) => /^(dinos-.*|non-dinosaurus)\.ts$/.test(f))) {
+for (const f of fs.readdirSync("src/data").filter((f) => /^(dinos-.*|non-dinosaurus)\.ts$/.test(f)).sort()) {
   list.push(...parseEntries(fs.readFileSync(path.join("src/data", f), "utf8"), { non: f.startsWith("non") }));
 }
 
@@ -21,20 +23,26 @@ const items = {};
 const missingImg = [], missingAudio = [], verify = [];
 for (const d of list) {
   const f = found[d.id] || {};
+  const prev = prevItems[d.id];
+  const prevImage = prev?.image;
+  const prevAudio = prev?.audio;
   const imgPath = `public/assets/dinosaurs/${d.id}.webp`;
   const audPath = `public/assets/audio/${d.id}.mp3`;
   const imgOk = fs.existsSync(imgPath) && fs.statSync(imgPath).size >= MIN_IMG;
   if (!fs.existsSync(imgPath)) fs.writeFileSync(imgPath, "");
-  const af = audioFound[d.id];
-  const audOk = !!af && fs.existsSync(audPath) && fs.statSync(audPath).size > 1000;
+  const audFileOk = fs.existsSync(audPath) && fs.statSync(audPath).size > 1000;
   if (!fs.existsSync(audPath)) fs.writeFileSync(audPath, "");
 
   const im = imgOk ? f.image : null;
+  const keepImg = imgOk && prevImage?.status === "tersedia" && prevImage.source;
   let alt = `Gambar ${d.nama} (belum ada gambar yang tersedia)`;
-  if (im) {
+  if (keepImg) {
+    alt = prevImage.alt || `Gambar ${d.nama}`;
+  } else if (im) {
     const tipe = /skelet|fossil|mount|museum|specimen|cast|skull|holotype/i.test(im.description + " " + im.file) ? "foto kerangka atau fosil" : "ilustrasi atau rekonstruksi";
     alt = `${d.nama}: ${tipe} dari Wikimedia Commons. Keterangan asli (bahasa Inggris): ${im.description || im.file.replace(/^File:/, "").replace(/\.\w+$/, "")}`.slice(0, 300);
   }
+  const audOk = audFileOk && prevAudio?.status === "tersedia" && prevAudio.source;
   const sumber = [];
   if (f.wikiOk) sumber.push({ judul: `Wikipedia (bahasa Inggris): ${f.wikiTitle}`, url: `https://en.wikipedia.org/wiki/${encodeURIComponent(f.wikiTitle.replace(/ /g, "_"))}`, jenis: "Ensiklopedia daring, CC BY-SA 4.0" });
   if (f.pbdb) sumber.push({ judul: `Paleobiology Database: ${d.ilmiah.split(" ")[0]}`, url: `https://paleobiodb.org/data1.2/taxa/single.json?name=${encodeURIComponent(d.ilmiah.split(" ")[0])}&show=app`, jenis: "Basis data ilmiah, data JSON (rentang waktu & taksonomi)" });
@@ -44,17 +52,14 @@ for (const d of list) {
     image: {
       path: imgPath, url: `assets/dinosaurs/${d.id}.webp`, alt,
       status: imgOk ? "tersedia" : "placeholder",
-      needsReplacement: !imgOk,
-      modification: imgOk ? "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit." : "",
-      source: im ? { file: im.file, pageUrl: im.pageUrl, author: im.author, license: im.license, licenseUrl: im.licenseUrl } : null,
+      source: keepImg ? prevImage.source : im ? { file: im.file, pageUrl: im.pageUrl, author: im.author, license: im.license, licenseUrl: im.licenseUrl } : null,
     },
     audio: {
-      path: audPath, url: `assets/audio/${d.id}.mp3`,
+      url: `assets/audio/${d.id}.mp3`,
       status: audOk ? "tersedia" : "placeholder",
-      needsReplacement: !audOk,
-      transcript: audOk ? af.transcript ?? null : null,
-      label: audOk ? af.label ?? "Efek/rekonstruksi suara — bukan rekaman dinosaurus asli" : null,
-      source: audOk ? af.source : null,
+      transcript: audOk ? prevAudio.transcript ?? null : null,
+      label: audOk ? prevAudio.label ?? "Efek/rekonstruksi suara — bukan rekaman dinosaurus asli" : null,
+      source: audOk ? prevAudio.source : null,
     },
     sumber,
   };

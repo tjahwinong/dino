@@ -12,8 +12,8 @@ npm install
 npm run dev            # pengembangan
 npm run lint           # ESLint
 npm run typecheck      # tsc --noEmit
-npm run test:scripts   # test parser data (node --test)
-npm test               # test parser + Playwright; butuh `npx playwright install chromium` sekali
+npm run test:scripts   # test parser data & build-manifest (node --test)
+npm test               # test skrip + Playwright; butuh `npx playwright install chromium` sekali
 npm run build          # build produksi -> dist/index.html (single-file) + dist/assets/*
 npm run preview        # menyajikan hasil build
 ```
@@ -32,10 +32,10 @@ pesan jelas bila `convert` tidak ditemukan.
 - `src/data/types.ts` — tipe data
 - `src/data/dinos-*.ts` — katalog dinosaurus per periode; `non-dinosaurus.ts` — hewan prasejarah lain (kategori terpisah)
 - `src/data/catalog.ts` — menggabungkan katalog dan membuang ID duplikat
-- `src/data/manifest.json` — **manifest aset terpusat** (jalur, alt text, transkrip, sumber, lisensi, atribusi, status, penanda perlu-diganti)
+- `src/data/manifest.json` — **manifest aset terpusat** (jalur, alt text, transkrip, sumber, lisensi, atribusi, status)
 - `src/pages/*` — Beranda, Ensiklopedia, Detail, Garis Waktu, Kuis, Favorit, Kredit
 - `scripts/fetch-assets.mjs` — riset gambar (Wikimedia Commons) + verifikasi (PBDB, NHM, Wikipedia)
-- `scripts/build-manifest.mjs` — membuat manifest, placeholder kosong, dan `docs/ASET_YANG_PERLU_DIGANTI.md`
+- `scripts/build-manifest.mjs` — membuat manifest (metadata manual untuk berkas yang sudah ada dipertahankan), placeholder kosong, dan `docs/ASET_YANG_PERLU_DIGANTI.md`
 - `docs/` — laporan audit, rencana perbaikan, dan daftar aset yang perlu diganti
 - `AGENTS.md` — ringkasan status terkini, perintah pemeriksaan, dan hal penting untuk melanjutkan sesi
 
@@ -43,7 +43,7 @@ pesan jelas bila `convert` tidak ditemukan.
 
 1. Tambahkan objek baru di salah satu berkas `src/data/dinos-*.ts` (lihat tipe `DinoRaw`). `id` harus huruf kecil dan tanda hubung, mis. `"nama-baru"`.
    Isi hanya fakta yang didukung sumber; bila ragu, isi bidang `ragu` dan gunakan kata "perkiraan".
-2. Jalankan `node scripts/fetch-assets.mjs` (hanya entri baru yang diproses; ia mencari gambar berlisensi terbuka) lalu
+2. Jalankan `node scripts/fetch-assets.mjs` (entri yang sudah selesai dilewati; kegagalan jaringan/konversi tidak ditandai selesai sehingga dicoba lagi) lalu
    `node scripts/build-manifest.mjs` (memperbarui manifest dan membuat berkas kosong `public/assets/.../<id>.webp|mp3` bila aset tidak ada).
 3. `npm run build`.
 
@@ -51,9 +51,11 @@ pesan jelas bila `convert` tidak ditemukan.
 
 1. Letakkan berkas dengan nama persis `public/assets/dinosaurs/<id>.webp` atau `public/assets/audio/<id>.mp3`
    (timpa berkas kosong yang sudah disiapkan).
-2. Perbarui entri `id` itu di `src/data/manifest.json`: `status: "tersedia"`, `needsReplacement: false`, serta isi `source`
-   (pembuat, halaman sumber, lisensi, tautan lisensi), `alt` (teks alternatif), dan untuk audio `transcript` dan `label`
-   (mis. "Rekonstruksi suara — bukan rekaman asli"). Aplikasi memeriksa berkas saat dimuat: berkas kosong/rusak otomatis memakai placeholder.
+2. Perbarui entri `id` itu di `src/data/manifest.json`: ubah `status` menjadi `"tersedia"`, lalu isi `source`
+   (pembuat, halaman sumber, lisensi, tautan lisensi), `alt` (teks alternatif), dan untuk audio `transcript`, `label`
+   (mis. "Rekonstruksi suara — bukan rekaman asli"), serta `source`. Bila `node scripts/build-manifest.mjs` dijalankan
+   lagi, metadata manual untuk berkas yang valid (status `tersedia` dan `source` terisi) dipertahankan. Aplikasi memeriksa
+   berkas saat dimuat: berkas kosong/rusak otomatis memakai placeholder.
 3. Jangan memakai aset berlisensi NonCommercial/NoDerivatives atau yang lisensinya tidak jelas.
 
 ## Daftar aset yang perlu diganti

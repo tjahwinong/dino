@@ -94,7 +94,7 @@ export function Timeline({ setFilters }: { setFilters: (f: Filters) => void }) {
       {others.length > 0 && (
         <p className="mt-8 rounded-2xl bg-sun-100 p-4 text-earth-900">
           Pada periode ini juga hidup hewan prasejarah yang <strong>bukan dinosaurus</strong>: {others.map((o) => o.nama).join(", ")}.{" "}
-          <Link to="/ensiklopedia" className="font-bold text-forest-700 underline" onClick={() => setFilters({ ...defaultFilters, kategori: "lain", periode: sel })}>Lihat di ensiklopedia</Link> (pilih tab “Bukan dinosaurus”).
+          <Link to="/ensiklopedia" className="font-bold text-forest-700 underline" onClick={() => setFilters({ ...defaultFilters, kategori: "lain", periode: sel })}>Lihat di ensiklopedia</Link> (tab “Bukan dinosaurus” sudah dipilih).
         </p>
       )}
     </div>

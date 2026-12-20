@@ -12,15 +12,11 @@ export interface ImageAsset {
   url: string; // URL relatif di web
   alt: string;
   status: "tersedia" | "placeholder";
-  needsReplacement: boolean;
-  modification: string;
   source: ImageSource | null;
 }
 export interface AudioAsset {
-  path: string;
   url: string;
   status: "tersedia" | "placeholder";
-  needsReplacement: boolean;
   transcript: string | null;
   label: string | null; // mis. "Rekonstruksi suara, bukan rekaman asli"
   source: { title: string; author: string; pageUrl: string; license: string; licenseUrl: string } | null;
@@ -55,15 +51,11 @@ export function getAssets(id: string, nama: string): ManifestItem {
       url: `assets/dinosaurs/${id}.webp`,
       alt: `Gambar ${nama}`,
       status: "placeholder",
-      needsReplacement: true,
-      modification: "",
       source: null,
     },
     audio: {
-      path: `public/assets/audio/${id}.mp3`,
       url: `assets/audio/${id}.mp3`,
       status: "placeholder",
-      needsReplacement: true,
       transcript: null,
       label: null,
       source: null,

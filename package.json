@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "npm run test:scripts && playwright test",
-    "test:scripts": "node --test scripts/parse-data.test.mjs"
+    "test:scripts": "node --test scripts/parse-data.test.mjs scripts/build-manifest.test.mjs"
   },
   "dependencies": {
     "react": "19.2.6",

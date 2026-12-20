@@ -10,7 +10,7 @@ const NAV = [
   { to: "/favorit", label: "Favorit", key: "favorit" },
 ];
 
-export function Layout({ route, children }: { route: string[]; children: ReactNode }) {
+export function Layout({ route, resetFilters, children }: { route: string[]; resetFilters: () => void; children: ReactNode }) {
   const fav = useFavorites();
   const active = route[0] === "dino" ? "ensiklopedia" : route[0] ?? "";
   return (
@@ -62,7 +62,7 @@ export function Layout({ route, children }: { route: string[]; children: ReactNo
             <p className="font-bold text-cream-50">Informasi</p>
             <ul className="mt-2 space-y-1">
               <li><Link to="/kredit" className="inline-flex min-h-9 items-center text-sun-400 underline hover:text-sun-100">Kredit dan Sumber</Link></li>
-              <li><Link to="/ensiklopedia" className="inline-flex min-h-9 items-center text-sun-400 underline hover:text-sun-100">Semua dinosaurus</Link></li>
+              <li><Link to="/ensiklopedia" onClick={resetFilters} className="inline-flex min-h-9 items-center text-sun-400 underline hover:text-sun-100">Semua dinosaurus</Link></li>
             </ul>
           </div>
         </div>

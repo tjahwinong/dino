@@ -36,8 +36,6 @@
     "url": "assets/dinosaurs/dilophosaurus.webp",
     "alt": "Dilophosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dilophosaurus on display at the Royal Ontario Museum.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:DilophosaurusROM1.JPG",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:DilophosaurusROM1.JPG",
@@ -47,10 +45,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/dilophosaurus.mp3",
     "url": "assets/audio/dilophosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -79,8 +75,6 @@
     "url": "assets/dinosaurs/massospondylus.webp",
     "alt": "Massospondylus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Neotype skeleton of Massospondylus carinatus (BP/1/4934) in left lateral (A) and right lateral (B) views. Scale bars = 50 mm.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Neotype skeleton of Massospondylus carinatus.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Neotype_skeleton_of_Massospondylus_carinatus.jpg",
@@ -90,10 +84,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/massospondylus.mp3",
     "url": "assets/audio/massospondylus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -122,8 +114,6 @@
     "url": "assets/dinosaurs/scelidosaurus.webp",
     "alt": "Scelidosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): In 2000 a virtually complete Scelidosaurus skeleton was discovered in England. This fossil's hundreds of armor plates and spikes are preserved in their life positions, providing extraordinary details ab",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Scelidosaurus harrisonii (1).jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Scelidosaurus_harrisonii_(1).jpg",
@@ -133,10 +123,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/scelidosaurus.mp3",
     "url": "assets/audio/scelidosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -165,8 +153,6 @@
     "url": "assets/dinosaurs/lesothosaurus.webp",
     "alt": "Lesothosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skull of Lesothosaurus - ornithischian dinosaur",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Lesothosaurus sp skull 3894.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lesothosaurus_sp_skull_3894.jpg",
@@ -176,10 +162,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/lesothosaurus.mp3",
     "url": "assets/audio/lesothosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -208,8 +192,6 @@
     "url": "assets/dinosaurs/cryolophosaurus.webp",
     "alt": "Cryolophosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Cryolophosaurus skeletal mount, on display in the Antarctic Dinosaurs exhibition of the Field Museum",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Cryolophosaurus skeletal mount.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_skeletal_mount.jpg",
@@ -219,10 +201,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/cryolophosaurus.mp3",
     "url": "assets/audio/cryolophosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -251,8 +231,6 @@
     "url": "assets/dinosaurs/heterodontosaurus.webp",
     "alt": "Heterodontosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Specimen displayed by the University of California Museum of Paleontology, Berkeley, California, USA. Photography was permitted without restriction.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Heterodontosaurus tucki cast - University of California Museum of Paleontology - Berkeley, CA - DSC04696.JPG",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Heterodontosaurus_tucki_cast_-_University_of_California_Museum_of_Paleontology_-_Berkeley,_CA_-_DSC04696.JPG",
@@ -262,10 +240,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/heterodontosaurus.mp3",
     "url": "assets/audio/heterodontosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -294,8 +270,6 @@
     "url": "assets/dinosaurs/lufengosaurus.webp",
     "alt": "Lufengosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Lufengosaurus huenei holotype (IVPP V15) at the Paleozoological Museum of China.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Lufengosaurus huenei holotype.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lufengosaurus_huenei_holotype.jpg",
@@ -305,10 +279,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/lufengosaurus.mp3",
     "url": "assets/audio/lufengosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -337,8 +309,6 @@
     "url": "assets/dinosaurs/anchisaurus.webp",
     "alt": "Anchisaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): PLATE II(IX). Fig. 1. Anchisaurus colurus MARSH. All extant specimens in approximately 1/5 nat. size. Connecticut red sandstone (Upper Triassic). Manchester, Conn., USA. MARSH's original specimen, preserv",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Anchisaurus skeleton Huene.png",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Anchisaurus_skeleton_Huene.png",
@@ -348,10 +318,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/anchisaurus.mp3",
     "url": "assets/audio/anchisaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -380,8 +348,6 @@
     "url": "assets/dinosaurs/megalosaurus.webp",
     "alt": "Megalosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Some of the known material of M. bucklandii on display at OU Museum of Natural History",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Megalosaurus display.JPG",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Megalosaurus_display.JPG",
@@ -391,10 +357,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/megalosaurus.mp3",
     "url": "assets/audio/megalosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -423,15 +387,11 @@
     "url": "assets/dinosaurs/cetiosaurus.webp",
     "alt": "Gambar Cetiosaurus (belum ada gambar yang tersedia)",
     "status": "placeholder",
-    "needsReplacement": true,
-    "modification": "",
     "source": null
    },
    "audio": {
-    "path": "public/assets/audio/cetiosaurus.mp3",
     "url": "assets/audio/cetiosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -460,15 +420,11 @@
     "url": "assets/dinosaurs/shunosaurus.webp",
     "alt": "Gambar Shunosaurus (belum ada gambar yang tersedia)",
     "status": "placeholder",
-    "needsReplacement": true,
-    "modification": "",
     "source": null
    },
    "audio": {
-    "path": "public/assets/audio/shunosaurus.mp3",
     "url": "assets/audio/shunosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -497,8 +453,6 @@
     "url": "assets/dinosaurs/mamenchisaurus.webp",
     "alt": "Mamenchisaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mamenchisaurus hochuanensis. （The front dinosaur） Symtemtic position: Mamenchisauridae, Sauropodomorpha, Saurischia Locality: Hongqi, Zigong, Sichuan, China. Age: Late Jurassic (about 150 million years",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Zigong Dinosaur Museum Mamenchisaurus hochuanensis.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Zigong_Dinosaur_Museum_Mamenchisaurus_hochuanensis.jpg",
@@ -508,10 +462,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/mamenchisaurus.mp3",
     "url": "assets/audio/mamenchisaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -540,8 +492,6 @@
     "url": "assets/dinosaurs/yangchuanosaurus.webp",
     "alt": "Yangchuanosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Yangchuanosaurus shangyouensis skeleton displayed in Hong Kong Science Museum",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Yangchuanosaurus shangyouensis.JPG",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Yangchuanosaurus_shangyouensis.JPG",
@@ -551,10 +501,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/yangchuanosaurus.mp3",
     "url": "assets/audio/yangchuanosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -583,8 +531,6 @@
     "url": "assets/dinosaurs/guanlong.webp",
     "alt": "Guanlong: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal mount of Guanlong wucaii on display at the Baoding Natural History Museum.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Guanlong - Baoding.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Guanlong_-_Baoding.jpg",
@@ -594,10 +540,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/guanlong.mp3",
     "url": "assets/audio/guanlong.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -626,8 +570,6 @@
     "url": "assets/dinosaurs/monolophosaurus.webp",
     "alt": "Monolophosaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Monolophosaurus - 01",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Monolophosaurus jiangi.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Monolophosaurus_jiangi.jpg",
@@ -637,10 +579,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/monolophosaurus.mp3",
     "url": "assets/audio/monolophosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -669,8 +609,6 @@
     "url": "assets/dinosaurs/allosaurus.webp",
     "alt": "Allosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Allosaurus (Big Al II) (specimen SMA 0005)",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:WLA hmns Allosaurus White Background.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:WLA_hmns_Allosaurus_White_Background.jpg",
@@ -680,10 +618,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/allosaurus.mp3",
     "url": "assets/audio/allosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -712,8 +648,6 @@
     "url": "assets/dinosaurs/ceratosaurus.webp",
     "alt": "Ceratosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Cast of Ceratosaurus from the Cleveland Lloyd Quarry, Utah, on display at the Natural History Museum of Utah, Salt Lake City.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Ceratosaurus mount utah museum 1.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ceratosaurus_mount_utah_museum_1.jpg",
@@ -723,10 +657,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/ceratosaurus.mp3",
     "url": "assets/audio/ceratosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -755,8 +687,6 @@
     "url": "assets/dinosaurs/stegosaurus.webp",
     "alt": "Stegosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mounted skeleton of Stegosaurus stenops (specimen NHMUK PV R36730, \"Sophie\"/\"Sarah\") in right lateral view at the Natural History Museum, London.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Journal.pone.0138352.g001A.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Journal.pone.0138352.g001A.jpg",
@@ -766,10 +696,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/stegosaurus.mp3",
     "url": "assets/audio/stegosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -798,8 +726,6 @@
     "url": "assets/dinosaurs/diplodocus.webp",
     "alt": "Diplodocus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Diplodocus skeletal mount at the Carnegie Museum of Natural History, Pittsburgh",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:CM Diplodocus.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:CM_Diplodocus.jpg",
@@ -809,10 +735,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/diplodocus.mp3",
     "url": "assets/audio/diplodocus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -841,8 +765,6 @@
     "url": "assets/dinosaurs/apatosaurus.webp",
     "alt": "Apatosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Apatosaurus louisae (CM 3018) mounted fossil skeleton on display at the Carnegie Museum of Natural History, Pittsburgh, PA",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Apatosaurus louisae - CM.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Apatosaurus_louisae_-_CM.jpg",
@@ -852,10 +774,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/apatosaurus.mp3",
     "url": "assets/audio/apatosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -884,8 +804,6 @@
     "url": "assets/dinosaurs/brontosaurus.webp",
     "alt": "Brontosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Nikon N80 | Nikon AF-S Zoom-Nikkor 17-35mm f/2.8D ED-IF | Atlanta Film Co. Koji 125T @ 160 Digitized with Sony a7R III & FE 90mm f/2.8 Macro G OSS | CineStill CS-LITE | Valoi 360 135 Holder Home develope",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Brontosaurus excelsus remount in the Peabody Museum.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Brontosaurus_excelsus_remount_in_the_Peabody_Museum.jpg",
@@ -895,10 +813,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/brontosaurus.mp3",
     "url": "assets/audio/brontosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -922,8 +838,6 @@
     "url": "assets/dinosaurs/brachiosaurus.webp",
     "alt": "Brachiosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): The mounted skeleton of Brachiosaurus altithorax outside the Field Museum in Chicago, based on the holotype FMNH P25107, with missing parts filled in from the mounted Giraffatitan brancai MB.R.2181 at t",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Brachiosaurus mount.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_mount.jpg",
@@ -933,10 +847,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/brachiosaurus.mp3",
     "url": "assets/audio/brachiosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -965,8 +877,6 @@
     "url": "assets/dinosaurs/giraffatitan.webp",
     "alt": "Giraffatitan: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Museum für Naturkunde",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Museum für Naturkunde (36556352434).jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Naturkunde_(36556352434).jpg",
@@ -976,10 +886,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/giraffatitan.mp3",
     "url": "assets/audio/giraffatitan.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1008,8 +916,6 @@
     "url": "assets/dinosaurs/camarasaurus.webp",
     "alt": "Camarasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Camarasaurus lentus (Marsh, 1889) sauropod dinosaur from the Jurassic of Utah, USA (public display, CM 11338, Carnegie Museum of Natural History, Pittsburgh, Pennsylvania, USA). This is a near-complete j",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Camarasaurus lentus Carnegie.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camarasaurus_lentus_Carnegie.jpg",
@@ -1019,10 +925,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/camarasaurus.mp3",
     "url": "assets/audio/camarasaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1051,8 +955,6 @@
     "url": "assets/dinosaurs/barosaurus.webp",
     "alt": "Barosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): The official postcard (of the American Museum of Natural History ) says this is a Barosaurus , and that \"this unique freestanding mount is the only Barosaurus on view in the world\". This was true until the",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Barosaurus mount 1.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Barosaurus_mount_1.jpg",
@@ -1062,10 +964,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/barosaurus.mp3",
     "url": "assets/audio/barosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1094,8 +994,6 @@
     "url": "assets/dinosaurs/supersaurus.webp",
     "alt": "Supersaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): A cast of BYU 9025, the holotype fossil of the sauropod dinosaur Supersaurus , a giant scapulocoracoid measuring 2.4m long. • The source photo was taken at the Dinosaur Journey Musuem . • Notes regarding ",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Supersaurus-Holotype-BYU9025-PerspectiveWarp.png",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Supersaurus-Holotype-BYU9025-PerspectiveWarp.png",
@@ -1105,10 +1003,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/supersaurus.mp3",
     "url": "assets/audio/supersaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1137,8 +1033,6 @@
     "url": "assets/dinosaurs/kentrosaurus.webp",
     "alt": "Kentrosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dinosaurier",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Berlin Naturkundemuseum Dino Eingangshalle.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Naturkundemuseum_Dino_Eingangshalle.jpg",
@@ -1148,10 +1042,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/kentrosaurus.mp3",
     "url": "assets/audio/kentrosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1180,8 +1072,6 @@
     "url": "assets/dinosaurs/huayangosaurus.webp",
     "alt": "Huayangosaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): photo of Huayangosaurus taibaii",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Huayangosaurus taibaii 20050707 07.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Huayangosaurus_taibaii_20050707_07.jpg",
@@ -1191,10 +1081,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/huayangosaurus.mp3",
     "url": "assets/audio/huayangosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1223,8 +1111,6 @@
     "url": "assets/dinosaurs/tuojiangosaurus.webp",
     "alt": "Tuojiangosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Natural History Museum 8 Dec '13",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Natural History Museum Tuojiangosaurus.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_Tuojiangosaurus.jpg",
@@ -1234,10 +1120,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/tuojiangosaurus.mp3",
     "url": "assets/audio/tuojiangosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1266,8 +1150,6 @@
     "url": "assets/dinosaurs/compsognathus.webp",
     "alt": "Compsognathus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): 全身骨格.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Compy.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Compy.jpg",
@@ -1277,10 +1159,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/compsognathus.mp3",
     "url": "assets/audio/compsognathus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1309,15 +1189,11 @@
     "url": "assets/dinosaurs/archaeopteryx.webp",
     "alt": "Gambar Archaeopteryx (belum ada gambar yang tersedia)",
     "status": "placeholder",
-    "needsReplacement": true,
-    "modification": "",
     "source": null
    },
    "audio": {
-    "path": "public/assets/audio/archaeopteryx.mp3",
     "url": "assets/audio/archaeopteryx.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1346,15 +1222,11 @@
     "url": "assets/dinosaurs/anchiornis.webp",
     "alt": "Gambar Anchiornis (belum ada gambar yang tersedia)",
     "status": "placeholder",
-    "needsReplacement": true,
-    "modification": "",
     "source": null
    },
    "audio": {
-    "path": "public/assets/audio/anchiornis.mp3",
     "url": "assets/audio/anchiornis.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1383,8 +1255,6 @@
     "url": "assets/dinosaurs/torvosaurus.webp",
     "alt": "Torvosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Torvosaurus mounted cast, on display at the Museum of Ancient Life, Utah.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Torvosaurus Museum of Ancient Life 2.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Torvosaurus_Museum_of_Ancient_Life_2.jpg",
@@ -1394,10 +1264,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/torvosaurus.mp3",
     "url": "assets/audio/torvosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1426,8 +1294,6 @@
     "url": "assets/dinosaurs/camptosaurus.webp",
     "alt": "Camptosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): A whole-body skeleton of Camptosaurus in Japan.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Camptosaurus dispar skeleton.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camptosaurus_dispar_skeleton.jpg",
@@ -1437,10 +1303,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/camptosaurus.mp3",
     "url": "assets/audio/camptosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1469,8 +1333,6 @@
     "url": "assets/dinosaurs/dryosaurus.webp",
     "alt": "Dryosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal mount of Dryosaurus altus at the Beneski Museum of Natural History.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Dryosaurus altus Beneski.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dryosaurus_altus_Beneski.jpg",
@@ -1480,10 +1342,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/dryosaurus.mp3",
     "url": "assets/audio/dryosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1512,8 +1372,6 @@
     "url": "assets/dinosaurs/europasaurus.webp",
     "alt": "Europasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): fossil Europasaurus, Aathal Dinosaur Museum.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Europasaurus holgeri.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Europasaurus_holgeri.jpg",
@@ -1523,10 +1381,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/europasaurus.mp3",
     "url": "assets/audio/europasaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1555,8 +1411,6 @@
     "url": "assets/dinosaurs/miragaia.webp",
     "alt": "Miragaia: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mapa das Freguesias de Portugal",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:LocalFregPorto-Miragaia.svg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:LocalFregPorto-Miragaia.svg",
@@ -1566,10 +1420,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/miragaia.mp3",
     "url": "assets/audio/miragaia.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1593,8 +1445,6 @@
     "url": "assets/dinosaurs/dicraeosaurus.webp",
     "alt": "Dicraeosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dicraeosaurus skeleton at the Museum für Naturkunde, Berlin.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Dicraeosaurus Berlin.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dicraeosaurus_Berlin.jpg",
@@ -1604,10 +1454,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/dicraeosaurus.mp3",
     "url": "assets/audio/dicraeosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1636,8 +1484,6 @@
     "url": "assets/dinosaurs/tyrannosaurus-rex.webp",
     "alt": "Tyrannosaurus rex: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Tyrannosaurus rex holotype specimen at the Carnegie Museum of Natural History, Pittsburgh.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Tyrannosaurus Rex Holotype.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_Holotype.jpg",
@@ -1647,10 +1493,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/tyrannosaurus-rex.mp3",
     "url": "assets/audio/tyrannosaurus-rex.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1679,8 +1523,6 @@
     "url": "assets/dinosaurs/triceratops.webp",
     "alt": "Triceratops: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Individual of a Triceratops herd on display in the Auckland Museum",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Triceratops herd AM.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Triceratops_herd_AM.jpg",
@@ -1690,10 +1532,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/triceratops.mp3",
     "url": "assets/audio/triceratops.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1722,8 +1562,6 @@
     "url": "assets/dinosaurs/velociraptor.webp",
     "alt": "Velociraptor: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Velociraptor skeleton",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Velociraptor skeleton white background.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Velociraptor_skeleton_white_background.jpg",
@@ -1733,10 +1571,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/velociraptor.mp3",
     "url": "assets/audio/velociraptor.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1765,8 +1601,6 @@
     "url": "assets/dinosaurs/spinosaurus.webp",
     "alt": "Spinosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Cast of FSAC-KK-11888, currently classified as Spinosaurus , displayed in a swimming posture at the Field Museum of Natural History in Chicago, Illinois. The skeleton reflects the known fossil material as",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:FSAC-KK-11888.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:FSAC-KK-11888.jpg",
@@ -1776,10 +1610,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/spinosaurus.mp3",
     "url": "assets/audio/spinosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1808,8 +1640,6 @@
     "url": "assets/dinosaurs/carnotaurus.webp",
     "alt": "Carnotaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Carnotaurus in Chlupáč museum in Prague",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Carnotaurus, Chlupáč Museum, Prague-2.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Carnotaurus,_Chlup%C3%A1%C4%8D_Museum,_Prague-2.jpg",
@@ -1819,10 +1649,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/carnotaurus.mp3",
     "url": "assets/audio/carnotaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1851,8 +1679,6 @@
     "url": "assets/dinosaurs/giganotosaurus.webp",
     "alt": "Giganotosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Giganotosaurus skeleton mount at the Fernbank Museum of Natural History in Atlanta, Georgia.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Giganotosaurus at Fernbank.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Giganotosaurus_at_Fernbank.jpg",
@@ -1862,10 +1688,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/giganotosaurus.mp3",
     "url": "assets/audio/giganotosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1894,8 +1718,6 @@
     "url": "assets/dinosaurs/argentinosaurus.webp",
     "alt": "Argentinosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Argentinosaurus huinculensis reconstruction at Museo Municipal Carmen Funes, Plaza Huincul, Neuquén, Argentina.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Argentinosaurus skeleton, PLoS ONE.png",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_skeleton,_PLoS_ONE.png",
@@ -1905,10 +1727,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/argentinosaurus.mp3",
     "url": "assets/audio/argentinosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1937,8 +1757,6 @@
     "url": "assets/dinosaurs/iguanodon.webp",
     "alt": "Iguanodon: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Iguanodon de Bernissart (Iguanodon bernissartensis) présenté en position quadrupède, Institut Royal des Sciences naturelles de Belgique, Bruxelles",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Iguanodon de Bernissart IRSNB 01.JPG",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Iguanodon_de_Bernissart_IRSNB_01.JPG",
@@ -1948,10 +1766,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/iguanodon.mp3",
     "url": "assets/audio/iguanodon.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -1980,8 +1796,6 @@
     "url": "assets/dinosaurs/ankylosaurus.webp",
     "alt": "Ankylosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): An Ankylosaurus head (cast of specimen AMNH 5214), on display at the Museum of the Rockies in Bozeman, Montana. This is from a specimen collected in Custer County, Montana. The Ankylosauria were armored ",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Ankylosaur head - cast - Custer County Montana - Museum of the Rockies - 2013-07-08.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ankylosaur_head_-_cast_-_Custer_County_Montana_-_Museum_of_the_Rockies_-_2013-07-08.jpg",
@@ -1991,10 +1805,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/ankylosaurus.mp3",
     "url": "assets/audio/ankylosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2023,8 +1835,6 @@
     "url": "assets/dinosaurs/pachycephalosaurus.webp",
     "alt": "Pachycephalosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Pachycephalosaurus wyomingensis \"Sandy\" specimen, Royal Ontario Museum",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Pachycephalosaurus wyomingensis ROM.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_wyomingensis_ROM.jpg",
@@ -2034,10 +1844,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/pachycephalosaurus.mp3",
     "url": "assets/audio/pachycephalosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2066,8 +1874,6 @@
     "url": "assets/dinosaurs/parasaurolophus.webp",
     "alt": "Parasaurolophus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Photograph of Parasaurolophus fossil mount at the Field Museum of Natural History, Chicago, Illinois, 2017",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:FMNH Parasaurolophus fossil.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:FMNH_Parasaurolophus_fossil.jpg",
@@ -2077,10 +1883,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/parasaurolophus.mp3",
     "url": "assets/audio/parasaurolophus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2109,8 +1913,6 @@
     "url": "assets/dinosaurs/edmontosaurus.webp",
     "alt": "Edmontosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Edmontosaurus in the Rocky Mountain Dinosaur Resource Center , Woodland Park, Colorado",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Edmontosaurus Family Clean.png",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Edmontosaurus_Family_Clean.png",
@@ -2120,10 +1922,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/edmontosaurus.mp3",
     "url": "assets/audio/edmontosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2152,8 +1952,6 @@
     "url": "assets/dinosaurs/maiasaura.webp",
     "alt": "Maiasaura: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Maiasaura peeblesorum skeletal mount, Brussels Natural History museum (2009).",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Maiasaura skeleton.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Maiasaura_skeleton.jpg",
@@ -2163,10 +1961,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/maiasaura.mp3",
     "url": "assets/audio/maiasaura.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2195,8 +1991,6 @@
     "url": "assets/dinosaurs/corythosaurus.webp",
     "alt": "Corythosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): The \"Dinosaurs in Their Time\" exhibit at the Carnegie Museum of Natural History. Pictures from some of my free time during the Project Zero Perspectives conference (#PZPGH) in Pittsburg, Pennsylvania - ",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Carnegie Corythosaurus.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Carnegie_Corythosaurus.jpg",
@@ -2206,10 +2000,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/corythosaurus.mp3",
     "url": "assets/audio/corythosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2238,8 +2030,6 @@
     "url": "assets/dinosaurs/gallimimus.webp",
     "alt": "Gallimimus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Gallimimus bullatus in the Natural History Museum of London",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Gallimimus bullatus.001 - Natural History Museum of London.JPG",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gallimimus_bullatus.001_-_Natural_History_Museum_of_London.JPG",
@@ -2249,10 +2039,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/gallimimus.mp3",
     "url": "assets/audio/gallimimus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2281,8 +2069,6 @@
     "url": "assets/dinosaurs/therizinosaurus.webp",
     "alt": "Therizinosaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): 2014-03-25 12.46.44",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Therizinosaurus arms.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_arms.jpg",
@@ -2292,10 +2078,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/therizinosaurus.mp3",
     "url": "assets/audio/therizinosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2324,8 +2108,6 @@
     "url": "assets/dinosaurs/oviraptor.webp",
     "alt": "Oviraptor: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Title : The dinosaur book : the ruling reptiles and their relatives Identifier : bookruli00colb ( find matches ) Year : 1951 ( 1950s ) Authors : Colbert, Edwin H. (Edwin Harris), 1905-2001 ; Knight, Charles",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Oviraptor holotype.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Oviraptor_holotype.jpg",
@@ -2335,10 +2117,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/oviraptor.mp3",
     "url": "assets/audio/oviraptor.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2367,8 +2147,6 @@
     "url": "assets/dinosaurs/protoceratops.webp",
     "alt": "Protoceratops: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Protoceratops andrewsi skeleton at Carnegie Museum of Natural History .",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Andrewsi.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Andrewsi.jpg",
@@ -2378,10 +2156,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/protoceratops.mp3",
     "url": "assets/audio/protoceratops.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2410,8 +2186,6 @@
     "url": "assets/dinosaurs/psittacosaurus.webp",
     "alt": "Psittacosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): A Psittacosaurus skeleton cast in the permanent collection of The Children’s Museum of Indianapolis .",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:The Childrens Museum of Indianapolis - Psittacosaurus skeleton cast.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Childrens_Museum_of_Indianapolis_-_Psittacosaurus_skeleton_cast.jpg",
@@ -2421,10 +2195,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/psittacosaurus.mp3",
     "url": "assets/audio/psittacosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2453,8 +2225,6 @@
     "url": "assets/dinosaurs/styracosaurus.webp",
     "alt": "Styracosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Holotype of Styracosaurus on display at Canadian Museum of Nature",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:StyracosaurCMN2.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:StyracosaurCMN2.jpg",
@@ -2464,10 +2234,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/styracosaurus.mp3",
     "url": "assets/audio/styracosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2496,8 +2264,6 @@
     "url": "assets/dinosaurs/albertosaurus.webp",
     "alt": "Albertosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal cast of Albertosaurus sarcophagus on display at the Milwaukee Public Museum. Part of the Tyrannosaurs: Meet the Family traveling exhibit developed by The Australian Museum.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Albertosaurus sarcophagus cast.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Albertosaurus_sarcophagus_cast.jpg",
@@ -2507,10 +2273,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/albertosaurus.mp3",
     "url": "assets/audio/albertosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2539,8 +2303,6 @@
     "url": "assets/dinosaurs/tarbosaurus.webp",
     "alt": "Tarbosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dinosaur Mysteries Exhibit",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Tarbosaurus bataar mount - Dinosaur Mysteries exhibit.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tarbosaurus_bataar_mount_-_Dinosaur_Mysteries_exhibit.jpg",
@@ -2550,10 +2312,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/tarbosaurus.mp3",
     "url": "assets/audio/tarbosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2582,8 +2342,6 @@
     "url": "assets/dinosaurs/baryonyx.webp",
     "alt": "Baryonyx: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal mount of the spinosaurid species Baryonyx walkeri at the Giga Dinosaur Exhibition in the National Museum of Nature and Science, Tokyo.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Baryonyx walkeri mount NMNS.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Baryonyx_walkeri_mount_NMNS.jpg",
@@ -2593,10 +2351,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/baryonyx.mp3",
     "url": "assets/audio/baryonyx.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2625,8 +2381,6 @@
     "url": "assets/dinosaurs/acrocanthosaurus.webp",
     "alt": "Acrocanthosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mounted skeleton of Acrocanthosaurus specimen NCSM 14345 at North Carolina Museum of Natural Sciences",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Acrocanthosaurus skeleton (1).jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Acrocanthosaurus_skeleton_(1).jpg",
@@ -2636,10 +2390,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/acrocanthosaurus.mp3",
     "url": "assets/audio/acrocanthosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2668,8 +2420,6 @@
     "url": "assets/dinosaurs/carcharodontosaurus.webp",
     "alt": "Carcharodontosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Science Museum - Carcharodontosaurus Skull - 2014",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Ultimate Dinosaurs Carcharodontosaurus.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ultimate_Dinosaurs_Carcharodontosaurus.jpg",
@@ -2679,10 +2429,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/carcharodontosaurus.mp3",
     "url": "assets/audio/carcharodontosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2711,8 +2459,6 @@
     "url": "assets/dinosaurs/majungasaurus.webp",
     "alt": "Majungasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mounted skeleton (cast) of Majungasaurus crenatissimus , Stony Brook University.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Majungasaurus SBU right.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Majungasaurus_SBU_right.jpg",
@@ -2722,10 +2468,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/majungasaurus.mp3",
     "url": "assets/audio/majungasaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2754,8 +2498,6 @@
     "url": "assets/dinosaurs/deinonychus.webp",
     "alt": "Deinonychus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Deinonychus antirrhopus cast skeleton on display at the Field Museum in Chicago",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Deinonychus cast.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Deinonychus_cast.jpg",
@@ -2765,10 +2507,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/deinonychus.mp3",
     "url": "assets/audio/deinonychus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2797,8 +2537,6 @@
     "url": "assets/dinosaurs/utahraptor.webp",
     "alt": "Utahraptor: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): 1801-46 Utahraptor skeleton BYU's Museum of Paleontology displays a Utahraptor skeleton cast from bones in the BYU collection. January 26, 2018 Photo Illustration by Jaren Wilkey/BYU photo@byu.edu (801)422",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:BYU Utahraptor skeletal mount.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:BYU_Utahraptor_skeletal_mount.jpg",
@@ -2808,10 +2546,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/utahraptor.mp3",
     "url": "assets/audio/utahraptor.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2840,8 +2576,6 @@
     "url": "assets/dinosaurs/troodon.webp",
     "alt": "Troodon: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): The mount of Troodon formosus on display at the Museum of the Rockies",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Troodon MOR full.png",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Troodon_MOR_full.png",
@@ -2851,10 +2585,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/troodon.mp3",
     "url": "assets/audio/troodon.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2883,8 +2615,6 @@
     "url": "assets/dinosaurs/microraptor.webp",
     "alt": "Microraptor: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): The holotype of Microraptor gui , IVPP V 13352 under normal light. This shows the preserved feathers (white arrow) and the 'halo' around the specimen where they appear to be absent (black arrows). Scale b",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Microraptor gui holotype.png",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Microraptor_gui_holotype.png",
@@ -2894,10 +2624,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/microraptor.mp3",
     "url": "assets/audio/microraptor.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2926,8 +2654,6 @@
     "url": "assets/dinosaurs/sinosauropteryx.webp",
     "alt": "Sinosauropteryx: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Sinosauropteryx fossil, from our trip to Hohhot, Inner Mongolia, China for National Day Holiday 2007. This is the Inner Mongolia Museum, the biggest museum in the region.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Sinosauropteryxfossil.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sinosauropteryxfossil.jpg",
@@ -2937,10 +2663,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/sinosauropteryx.mp3",
     "url": "assets/audio/sinosauropteryx.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -2969,8 +2693,6 @@
     "url": "assets/dinosaurs/euoplocephalus.webp",
     "alt": "Euoplocephalus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Restoration of ankylosaurid dinosaur. Postcrania based mostly on type specimen of Scolosaurus cutleri , after Carpenter, 1982 [1] . Pencil drawing, digital coloring.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Euoplocephalus BW.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Euoplocephalus_BW.jpg",
@@ -2980,10 +2702,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/euoplocephalus.mp3",
     "url": "assets/audio/euoplocephalus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3012,8 +2732,6 @@
     "url": "assets/dinosaurs/edmontonia.webp",
     "alt": "Edmontonia: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): DSC_0115",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Edmontonia half.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Edmontonia_half.jpg",
@@ -3023,10 +2741,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/edmontonia.mp3",
     "url": "assets/audio/edmontonia.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3055,8 +2771,6 @@
     "url": "assets/dinosaurs/sauropelta.webp",
     "alt": "Sauropelta: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Sauropelta (shielded reptile)",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Sauropelta.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sauropelta.jpg",
@@ -3066,10 +2780,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/sauropelta.mp3",
     "url": "assets/audio/sauropelta.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3098,15 +2810,11 @@
     "url": "assets/dinosaurs/minmi.webp",
     "alt": "Gambar Minmi (belum ada gambar yang tersedia)",
     "status": "placeholder",
-    "needsReplacement": true,
-    "modification": "",
     "source": null
    },
    "audio": {
-    "path": "public/assets/audio/minmi.mp3",
     "url": "assets/audio/minmi.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3135,8 +2843,6 @@
     "url": "assets/dinosaurs/muttaburrasaurus.webp",
     "alt": "Muttaburrasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Muttaburrasaurus The plants, animals and climate of the Australian continent have changed dramatically over long periods of time. Imagine this giant creature roaming the luxuriant wet forests that co",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Muttaburrasaurus mount.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Muttaburrasaurus_mount.jpg",
@@ -3146,10 +2852,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/muttaburrasaurus.mp3",
     "url": "assets/audio/muttaburrasaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3178,15 +2882,11 @@
     "url": "assets/dinosaurs/leaellynasaura.webp",
     "alt": "Gambar Leaellynasaura (belum ada gambar yang tersedia)",
     "status": "placeholder",
-    "needsReplacement": true,
-    "modification": "",
     "source": null
    },
    "audio": {
-    "path": "public/assets/audio/leaellynasaura.mp3",
     "url": "assets/audio/leaellynasaura.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3215,8 +2915,6 @@
     "url": "assets/dinosaurs/patagotitan.webp",
     "alt": "Patagotitan: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Image of the Titanosaur, Patagotitan, skeleton cast on display at the Field Museum of Natural History, Chicago, IL.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:FMNH Patagotitan.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:FMNH_Patagotitan.jpg",
@@ -3226,10 +2924,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/patagotitan.mp3",
     "url": "assets/audio/patagotitan.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3258,8 +2954,6 @@
     "url": "assets/dinosaurs/dreadnoughtus.webp",
     "alt": "Dreadnoughtus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal reconstruction of Dreadnoughtus schrani. Human silhouette is Gunnar Bivens.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Dreadnoughtus schrani Multiview Skeletal.png",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dreadnoughtus_schrani_Multiview_Skeletal.png",
@@ -3269,10 +2963,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/dreadnoughtus.mp3",
     "url": "assets/audio/dreadnoughtus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3301,8 +2993,6 @@
     "url": "assets/dinosaurs/saltasaurus.webp",
     "alt": "Saltasaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Saltasaurus (which means \"lizard from Salta\") was a sauropod dinosaur of the Late Cretaceous Period. Relatively small among sauropods, though still massive by human standards, it was characterized by a",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Saltasaurus dinosaur.png",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Saltasaurus_dinosaur.png",
@@ -3312,10 +3002,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/saltasaurus.mp3",
     "url": "assets/audio/saltasaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3344,8 +3032,6 @@
     "url": "assets/dinosaurs/rapetosaurus.webp",
     "alt": "Rapetosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Rapetosaurus skeleton on display at the Field Museum of Natural History, Chicago, IL",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:FMNH Rapetosaurus.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:FMNH_Rapetosaurus.jpg",
@@ -3355,10 +3041,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/rapetosaurus.mp3",
     "url": "assets/audio/rapetosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3382,8 +3066,6 @@
     "url": "assets/dinosaurs/nigersaurus.webp",
     "alt": "Nigersaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Nigersaurus - 01 (possibly National Museum of Nature and Science, Tokyo)",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Nigersaurus mount.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Nigersaurus_mount.jpg",
@@ -3393,10 +3075,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/nigersaurus.mp3",
     "url": "assets/audio/nigersaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3425,8 +3105,6 @@
     "url": "assets/dinosaurs/amargasaurus.webp",
     "alt": "Amargasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): historická budova Národního muzea v Praze - západní dvorana s proskleným stropem a kostrou dinosaura / historic building of the National Museum in Prague - West hall with glass ceiling and dinosaur skele",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Amargasaurus in Prague National Museum.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Amargasaurus_in_Prague_National_Museum.jpg",
@@ -3436,10 +3114,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/amargasaurus.mp3",
     "url": "assets/audio/amargasaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3468,8 +3144,6 @@
     "url": "assets/dinosaurs/alamosaurus.webp",
     "alt": "Alamosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Alamosaurus sanjuanensis holotype scapula.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Alamosaurus.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Alamosaurus.jpg",
@@ -3479,10 +3153,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/alamosaurus.mp3",
     "url": "assets/audio/alamosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3511,8 +3183,6 @@
     "url": "assets/dinosaurs/tenontosaurus.webp",
     "alt": "Tenontosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Reconstructed skeleton of Tenontosaurus , from the Cloverly Formation.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Perot Museum Tenontosaurus.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Perot_Museum_Tenontosaurus.jpg",
@@ -3522,10 +3192,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/tenontosaurus.mp3",
     "url": "assets/audio/tenontosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3554,8 +3222,6 @@
     "url": "assets/dinosaurs/hypsilophodon.webp",
     "alt": "Hypsilophodon: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Replica of Hypsilophodon at Brussels",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:HypsilophodonBrussels.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:HypsilophodonBrussels.jpg",
@@ -3565,10 +3231,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/hypsilophodon.mp3",
     "url": "assets/audio/hypsilophodon.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3597,8 +3261,6 @@
     "url": "assets/dinosaurs/ouranosaurus.webp",
     "alt": "Ouranosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): MSNVE 3714, Ouranosaurus nigeriensis. The mounted specimen as exhibited today at the MSNVE. For scale, the right femur is 920 mm long.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Ouranosaurus MSNVE 3714.png",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ouranosaurus_MSNVE_3714.png",
@@ -3608,10 +3270,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/ouranosaurus.mp3",
     "url": "assets/audio/ouranosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3640,8 +3300,6 @@
     "url": "assets/dinosaurs/gigantoraptor.webp",
     "alt": "Gigantoraptor: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal mount of Gigantoraptor erlianensis on display at the Baoding Natural History Museum.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Gigantoraptor - Baoding.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gigantoraptor_-_Baoding.jpg",
@@ -3651,10 +3309,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/gigantoraptor.mp3",
     "url": "assets/audio/gigantoraptor.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3683,8 +3339,6 @@
     "url": "assets/dinosaurs/yutyrannus.webp",
     "alt": "Yutyrannus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dino Kingdom 2012",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Laika ac Dino Kingdom 2012 (7882288828).jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Laika_ac_Dino_Kingdom_2012_(7882288828).jpg",
@@ -3694,10 +3348,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/yutyrannus.mp3",
     "url": "assets/audio/yutyrannus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3726,8 +3378,6 @@
     "url": "assets/dinosaurs/deinocheirus.webp",
     "alt": "Deinocheirus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dinosaur skeleton.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Deinocheirus mount.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Deinocheirus_mount.jpg",
@@ -3737,10 +3387,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/deinocheirus.mp3",
     "url": "assets/audio/deinocheirus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3769,8 +3417,6 @@
     "url": "assets/dinosaurs/pachyrhinosaurus.webp",
     "alt": "Pachyrhinosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Pachyrhinosaurus skeletal mount. On display at the Royal Tyrrell Museum, Alberta.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Pachyrhinosaurus Royal Tyrrell 1.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pachyrhinosaurus_Royal_Tyrrell_1.jpg",
@@ -3780,10 +3426,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/pachyrhinosaurus.mp3",
     "url": "assets/audio/pachyrhinosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3812,8 +3456,6 @@
     "url": "assets/dinosaurs/chasmosaurus.webp",
     "alt": "Chasmosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Chasmosaurus on display at the Royal Ontario Museum.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:ChasmosaurusROM.JPG",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:ChasmosaurusROM.JPG",
@@ -3823,10 +3465,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/chasmosaurus.mp3",
     "url": "assets/audio/chasmosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3855,8 +3495,6 @@
     "url": "assets/dinosaurs/stegoceras.webp",
     "alt": "Stegoceras: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Royal Tyrrell Museum Stegoceras",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Royal Tyrrell Museum Stegoceras.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Royal_Tyrrell_Museum_Stegoceras.jpg",
@@ -3866,10 +3504,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/stegoceras.mp3",
     "url": "assets/audio/stegoceras.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3898,8 +3534,6 @@
     "url": "assets/dinosaurs/shantungosaurus.webp",
     "alt": "Shantungosaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dino Kingdom 2012",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Laika ac Dino Kingdom 2012 (7882291466).jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Laika_ac_Dino_Kingdom_2012_(7882291466).jpg",
@@ -3909,10 +3543,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/shantungosaurus.mp3",
     "url": "assets/audio/shantungosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3941,8 +3573,6 @@
     "url": "assets/dinosaurs/suchomimus.webp",
     "alt": "Suchomimus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Suchomimus skeleton mounted at the Children's Museum of Chicago. This is the updated display for the 2018 renovation.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:CCM Suchomimus 2018.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:CCM_Suchomimus_2018.jpg",
@@ -3952,10 +3582,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/suchomimus.mp3",
     "url": "assets/audio/suchomimus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -3984,8 +3612,6 @@
     "url": "assets/dinosaurs/gorgosaurus.webp",
     "alt": "Gorgosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Cast of Gorgosaurus specimen ROM 1247 (sometimes labelled as Albertosaurus ) at the Royal Tyrrell Museum.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Drumheller 150.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Drumheller_150.jpg",
@@ -3995,10 +3621,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/gorgosaurus.mp3",
     "url": "assets/audio/gorgosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4027,8 +3651,6 @@
     "url": "assets/dinosaurs/daspletosaurus.webp",
     "alt": "Daspletosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal cast of Daspletosaurus torosus on display at the Milwaukee Public Museum. Part of the Tyrannosaurs: Meet the Family traveling exhibit developed by The Australian Museum.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Daspletosaurus torosus.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Daspletosaurus_torosus.jpg",
@@ -4038,10 +3660,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/daspletosaurus.mp3",
     "url": "assets/audio/daspletosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4070,8 +3690,6 @@
     "url": "assets/dinosaurs/ornithomimus.webp",
     "alt": "Ornithomimus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Cast skeleton of an Ornithomimus edmontonicus (ROM 851) on display at the Royal Ontario Museum.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:OrnithomimusROM.JPG",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:OrnithomimusROM.JPG",
@@ -4081,10 +3699,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/ornithomimus.mp3",
     "url": "assets/audio/ornithomimus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4113,8 +3729,6 @@
     "url": "assets/dinosaurs/citipati.webp",
     "alt": "Citipati: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): The \"Big Mama\" Citipati osmolskae skeleton (IGM 100/979) on display at the American Museum of Natural History.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Citipati AMNH.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Citipati_AMNH.jpg",
@@ -4124,10 +3738,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/citipati.mp3",
     "url": "assets/audio/citipati.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4156,8 +3768,6 @@
     "url": "assets/dinosaurs/australovenator.webp",
     "alt": "Australovenator: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Restoration of the skeleton, Age of Dinosaur Museum, Winton, Australia",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Banjo Australovenator.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Banjo_Australovenator.jpg",
@@ -4167,10 +3777,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/australovenator.mp3",
     "url": "assets/audio/australovenator.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4199,8 +3807,6 @@
     "url": "assets/dinosaurs/centrosaurus.webp",
     "alt": "Centrosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Centrosaurus apertus specimen ROM 767. Exhibit in the Royal Ontario Museum, Toronto, Ontario, Canada. This exhibit is old enough so that it is in the public domain, and photography was permitted in the m",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Centrosaurus apertus skull and jaws, Dinosaur Provincial Park, Alberta, Canada, Late Cretaceous - Royal Ontario Museum - DSC00078.JPG",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Centrosaurus_apertus_skull_and_jaws,_Dinosaur_Provincial_Park,_Alberta,_Canada,_Late_Cretaceous_-_Royal_Ontario_Museum_-_DSC00078.JPG",
@@ -4210,10 +3816,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/centrosaurus.mp3",
     "url": "assets/audio/centrosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4242,8 +3846,6 @@
     "url": "assets/dinosaurs/eoraptor.webp",
     "alt": "Eoraptor: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Eoraptor Lunensis, exhibition National Museum of Natural History of Chile.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Eoraptor Lunensis 20250105.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Eoraptor_Lunensis_20250105.jpg",
@@ -4253,10 +3855,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/eoraptor.mp3",
     "url": "assets/audio/eoraptor.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4285,8 +3885,6 @@
     "url": "assets/dinosaurs/herrerasaurus.webp",
     "alt": "Herrerasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeleton of Herrerasaurus",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Herrerasaurus skeleton.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_skeleton.jpg",
@@ -4296,10 +3894,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/herrerasaurus.mp3",
     "url": "assets/audio/herrerasaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4328,8 +3924,6 @@
     "url": "assets/dinosaurs/staurikosaurus.webp",
     "alt": "Staurikosaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Staurikosaurus - 01",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Staurikosaurus pricei.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Staurikosaurus_pricei.jpg",
@@ -4339,10 +3933,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/staurikosaurus.mp3",
     "url": "assets/audio/staurikosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4371,8 +3963,6 @@
     "url": "assets/dinosaurs/eodromaeus.webp",
     "alt": "Eodromaeus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): ヘレラサウルス（ヘルレラ）と並ぶ最古級の獣脚類。発見当初はエオラプトルに分類されていた。",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Eodromaeus in Japan.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Eodromaeus_in_Japan.jpg",
@@ -4382,10 +3972,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/eodromaeus.mp3",
     "url": "assets/audio/eodromaeus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4414,8 +4002,6 @@
     "url": "assets/dinosaurs/tawa.webp",
     "alt": "Tawa: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Disambiguation icon – gray scale version (author: Stephan Baum).",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Disambig gray.svg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Disambig_gray.svg",
@@ -4425,10 +4011,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/tawa.mp3",
     "url": "assets/audio/tawa.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4452,8 +4036,6 @@
     "url": "assets/dinosaurs/coelophysis.webp",
     "alt": "Coelophysis: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Coelophysis bauri (Cope, 1887) theropod dinosaur from the Triassic of New Mexico, USA. This is a remarkable complete skeleton of the small early theropod Coelophysis. It comes from a nearly monospecific c",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Coelophysis bauri mount.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Coelophysis_bauri_mount.jpg",
@@ -4463,10 +4045,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/coelophysis.mp3",
     "url": "assets/audio/coelophysis.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4495,8 +4075,6 @@
     "url": "assets/dinosaurs/plateosaurus.webp",
     "alt": "Plateosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Plateosaurus engelhardti skeletons \"Skelett 2\" on exhibit at the museum of the Institute for Geosciences of the Eberhard-Karls-University Tübingen, Germany. \"Skelett 2\" is a composite from 2 individuals ",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Plateosaurus Skelett 2.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Plateosaurus_Skelett_2.jpg",
@@ -4506,10 +4084,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/plateosaurus.mp3",
     "url": "assets/audio/plateosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4538,8 +4114,6 @@
     "url": "assets/dinosaurs/riojasaurus.webp",
     "alt": "Riojasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Riojasaurus skull cast, Copenhagen.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Riojasaurus skull.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Riojasaurus_skull.jpg",
@@ -4549,10 +4123,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/riojasaurus.mp3",
     "url": "assets/audio/riojasaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4581,8 +4153,6 @@
     "url": "assets/dinosaurs/mussaurus.webp",
     "alt": "Mussaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Life restoration of adult Mussaurus patagonicus based on the skeletal reconstruction from Otero et al. (2019) .",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Mussaurus patagonicus life restoration.png",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mussaurus_patagonicus_life_restoration.png",
@@ -4592,10 +4162,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/mussaurus.mp3",
     "url": "assets/audio/mussaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4624,8 +4192,6 @@
     "url": "assets/dinosaurs/saturnalia.webp",
     "alt": "Saturnalia: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Saturnalia by Antoine Callet",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Saturnalia by Antoine Callet.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Saturnalia_by_Antoine_Callet.jpg",
@@ -4635,10 +4201,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/saturnalia.mp3",
     "url": "assets/audio/saturnalia.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4662,8 +4226,6 @@
     "url": "assets/dinosaurs/panphagia.webp",
     "alt": "Panphagia: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Panphagia",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Panphagia NT.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Panphagia_NT.jpg",
@@ -4673,10 +4235,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/panphagia.mp3",
     "url": "assets/audio/panphagia.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4700,8 +4260,6 @@
     "url": "assets/dinosaurs/liliensternus.webp",
     "alt": "Liliensternus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): fossil of liliensternus",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Liliensternus liliensterni.JPG",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Liliensternus_liliensterni.JPG",
@@ -4711,10 +4269,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/liliensternus.mp3",
     "url": "assets/audio/liliensternus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4743,8 +4299,6 @@
     "url": "assets/dinosaurs/buriolestes.webp",
     "alt": "Buriolestes: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Descoberta realizada em 2009, em São João do Polêsine (RS), gerou estudos que contribuem para a compreensão da evolução dos dinossauros na Terra. Saiba mais no site www.ulbra.br/canoas/imprensa .",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Foto do bloco com o buriolestes Foto Flavio Lopes (Ufrgs).jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Foto_do_bloco_com_o_buriolestes_Foto_Flavio_Lopes_(Ufrgs).jpg",
@@ -4754,10 +4308,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/buriolestes.mp3",
     "url": "assets/audio/buriolestes.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4781,8 +4333,6 @@
     "url": "assets/dinosaurs/pteranodon.webp",
     "alt": "Pteranodon: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mounted composite cast of Pteranodon longiceps (= P. ingens ) at the American Museum of Natural History, New York. Photo credit Matt Martyniuk henteeth.com",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Pteranodon amnh martyniuk.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pteranodon_amnh_martyniuk.jpg",
@@ -4792,10 +4342,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/pteranodon.mp3",
     "url": "assets/audio/pteranodon.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4814,8 +4362,6 @@
     "url": "assets/dinosaurs/mosasaurus.webp",
     "alt": "Mosasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Fossil of Mosasaurus, an extinct mosasaur, reconstruction of the Mosasaurus of Bemelen. Took the photo at Natural History Museum of Maastricht",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Mosasaurus hoffmannii - skeleton.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mosasaurus_hoffmannii_-_skeleton.jpg",
@@ -4825,10 +4371,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/mosasaurus.mp3",
     "url": "assets/audio/mosasaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4847,8 +4391,6 @@
     "url": "assets/dinosaurs/plesiosaurus.webp",
     "alt": "Plesiosaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mary Anning's plesiosaur: Plesiosaurus dolichodeirus Lower Jurassic Lyme Regis, England, UK",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Plesiosaurus dolichodeirus NHM.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Plesiosaurus_dolichodeirus_NHM.jpg",
@@ -4858,10 +4400,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/plesiosaurus.mp3",
     "url": "assets/audio/plesiosaurus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4880,8 +4420,6 @@
     "url": "assets/dinosaurs/dimetrodon.webp",
     "alt": "Dimetrodon: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dimetrodon incisivum , Sphenacodontidae; Permian, Texas, USA; Staatliches Museum für Naturkunde Karlsruhe, Germany.",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Dimetrodon incisivum 01.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dimetrodon_incisivum_01.jpg",
@@ -4891,10 +4429,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/dimetrodon.mp3",
     "url": "assets/audio/dimetrodon.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null
@@ -4913,8 +4449,6 @@
     "url": "assets/dinosaurs/quetzalcoatlus.webp",
     "alt": "Quetzalcoatlus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Fossil of Quetzalcoatlus, an extinct pterosaur- Took the photo at Senckenberg Museum of Frankfurt",
     "status": "tersedia",
-    "needsReplacement": false,
-    "modification": "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit.",
     "source": {
      "file": "File:Quetzalcoatlus northropi.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Quetzalcoatlus_northropi.jpg",
@@ -4924,10 +4458,8 @@
     }
    },
    "audio": {
-    "path": "public/assets/audio/quetzalcoatlus.mp3",
     "url": "assets/audio/quetzalcoatlus.mp3",
     "status": "placeholder",
-    "needsReplacement": true,
     "transcript": null,
     "label": null,
     "source": null

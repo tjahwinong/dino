@@ -25,7 +25,7 @@ const RESULT = path.join(OUT, "found.json");
 const found = fs.existsSync(RESULT) ? JSON.parse(fs.readFileSync(RESULT, "utf8")) : {};
 
 // ---- baca daftar
-const files = fs.readdirSync("src/data").filter((f) => /^(dinos-.*|non-dinosaurus)\.ts$/.test(f));
+const files = fs.readdirSync("src/data").filter((f) => /^(dinos-.*|non-dinosaurus)\.ts$/.test(f)).sort();
 const list = [];
 for (const f of files) {
   list.push(...parseEntries(fs.readFileSync(path.join("src/data", f), "utf8"), { non: f.startsWith("non") }));
@@ -58,23 +58,30 @@ function okLicense(m) {
 const JUNK = /(map|distribution|size|comparison|range|locality|cladogram|phylogen|timeline|scale|silhouette|icon|logo|symbol|flag|question|edit|ambox|stub|portal|status|skull|tooth|teeth|footprint|track|egg|vertebra|femur|claw|restoration_?old|diagram|chart|graph|montage|collage|geologic)/i;
 
 // ---- PBDB: daftar semua genus Dinosauria
+const PBDB_FILE = path.join(OUT, "pbdb.json");
 let pbdb = {};
-if (!fs.existsSync(path.join(OUT, "pbdb.json"))) {
-  const j = await getJson("https://paleobiodb.org/data1.2/taxa/list.json?base_name=Dinosauria&rank=genus&limit=all&show=app&vocab=pbdb");
-  const m = {};
-  for (const r of j?.records || []) m[r.taxon_name] = { fea: r.firstapp_max_ma, lla: r.lastapp_min_ma, valid: r.accepted_name || r.taxon_name, status: r.taxon_status ?? r.difference ?? "" };
-  fs.writeFileSync(path.join(OUT, "pbdb.json"), JSON.stringify(m));
-  console.log("PBDB genus Dinosauria:", Object.keys(m).length);
+if (fs.existsSync(PBDB_FILE)) {
+  try { pbdb = JSON.parse(fs.readFileSync(PBDB_FILE, "utf8")) ?? {}; } catch { pbdb = {}; }
 }
-pbdb = JSON.parse(fs.readFileSync(path.join(OUT, "pbdb.json"), "utf8"));
+if (Object.keys(pbdb).length === 0) {
+  const j = await getJson("https://paleobiodb.org/data1.2/taxa/list.json?base_name=Dinosauria&rank=genus&limit=all&show=app&vocab=pbdb");
+  if (!j || !Array.isArray(j.records) || j.records.length === 0) {
+    console.error("Gagal mengambil daftar genus PBDB. Periksa koneksi lalu jalankan ulang skrip.");
+    process.exit(1);
+  }
+  for (const r of j.records) pbdb[r.taxon_name] = { fea: r.firstapp_max_ma, lla: r.lastapp_min_ma, valid: r.accepted_name || r.taxon_name, status: r.taxon_status ?? r.difference ?? "" };
+  fs.writeFileSync(PBDB_FILE, JSON.stringify(pbdb));
+  console.log("PBDB genus Dinosauria:", Object.keys(pbdb).length);
+}
 
 async function nhmExists(slug) {
   try {
     const r = await fetch(`https://www.nhm.ac.uk/discover/dino-directory/${slug}.html`, { headers: { "User-Agent": UA } });
-    if (r.status !== 200) return false;
+    if (r.status === 404) return false;
+    if (!r.ok) return null;
     const t = await r.text();
     return /dino-directory/i.test(t) && !/page (cannot|could not) be found|404/i.test(t.slice(0, 6000)) && t.toLowerCase().includes(slug);
-  } catch { return false; }
+  } catch { return null; }
 }
 console.log("NHM sanity (harus false untuk slug palsu):", await nhmExists("zzzfakedino"));
 
@@ -86,6 +93,7 @@ async function processOne(d) {
   if (!w) { console.log("GAGAL API", d.id); return; }
   const rec = { wikiTitle: page?.title || title, wikiOk: page && !page.missing, extract: (page?.extract || "").slice(0, 900), image: null, tried: 0 };
   let convertError = null;
+  let downloadFailed = false;
   const genusLc = d.nama.toLowerCase().split(" ")[0];
   if (page && !page.missing) {
     const cands = [];
@@ -111,10 +119,12 @@ async function processOne(d) {
         const tmp = path.join(OUT, d.id + ".tmp");
         let buf;
         for (let i = 0; i < 4 && !buf; i++) {
-          const r = await fetch(ii.thumburl || ii.url, { headers: { "User-Agent": UA } });
-          if (r.ok) buf = Buffer.from(await r.arrayBuffer()); else await sleep(2500 * (i + 1));
+          try {
+            const r = await fetch(ii.thumburl || ii.url, { headers: { "User-Agent": UA } });
+            if (r.ok) buf = Buffer.from(await r.arrayBuffer()); else await sleep(2500 * (i + 1));
+          } catch { await sleep(2500 * (i + 1)); }
         }
-        if (!buf) continue;
+        if (!buf) { downloadFailed = true; continue; }
         fs.writeFileSync(tmp, buf);
         const dest = `public/assets/dinosaurs/${d.id}.webp`;
         try {
@@ -142,12 +152,13 @@ async function processOne(d) {
   // verifikasi
   const genus = d.ilmiah.split(" ")[0];
   rec.pbdb = pbdb[genus] || null;
-  rec.nhm = d.non ? false : await nhmExists(genus.toLowerCase());
-  rec.done = !convertError;
+  const nhm = d.non ? false : await nhmExists(genus.toLowerCase());
+  rec.nhm = nhm === true;
+  rec.done = !convertError && (!!rec.image || !downloadFailed) && nhm !== null;
   if (convertError) console.error(`Konversi gambar gagal untuk ${d.id}: ${convertError.message}`);
   found[d.id] = rec;
   fs.writeFileSync(RESULT, JSON.stringify(found, null, 1));
-  console.log(d.id.padEnd(24), rec.image ? "IMG " + rec.image.license : convertError ? "GAGAL-CONVERT" : "no-img".padEnd(10), rec.wikiOk ? "" : "WIKI?", rec.pbdb ? "pbdb" : d.non ? "" : "NO-PBDB", rec.nhm ? "nhm" : "");
+  console.log(d.id.padEnd(24), rec.image ? "IMG " + rec.image.license : convertError ? "GAGAL-CONVERT" : downloadFailed ? "GAGAL-UNDUH" : "no-img".padEnd(10), rec.wikiOk ? "" : "WIKI?", rec.pbdb ? "pbdb" : d.non ? "" : "NO-PBDB", rec.nhm ? "nhm" : nhm === null ? "NHM?" : "");
 }
 
 // 3 pekerja paralel

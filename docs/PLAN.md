@@ -1,12 +1,14 @@
 # Rencana Perbaikan — Hasil Audit
 
-Acuan: `AUDIT.md` (temuan 1–11). Urutan pengerjaan mengikuti prioritas: benar → aman → teruji →
-cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu commit terpisah (bila diminta).
+Acuan: `AUDIT.md` (temuan 1–11) dan audit kedua (12 temuan, Fase 4). Urutan pengerjaan mengikuti
+prioritas: benar → aman → teruji → cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu
+commit terpisah (bila diminta).
 
 **Status (2026-12-20):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
-selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di commit `5284315`.
-Pemeriksaan terakhir lolos: `npm run lint`, `npm run typecheck`, `npm run test:scripts` (3 test),
-`npm test` (3 test parser + 11 test Playwright), `npm run build` (527,94 kB / 123,15 kB gzip), dan
+selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di commit `5284315`; Fase 4 (tindak
+lanjut audit kedua, 12 temuan) selesai dan sudah di-commit.
+Pemeriksaan terakhir lolos: `npm run lint`, `npm run typecheck`, `npm run test:scripts` (4 test),
+`npm test` (4 test skrip + 14 test Playwright), `npm run build` (502,89 kB / 122,40 kB gzip), dan
 `npm audit` (0 kerentanan); `scripts/out/verify.txt` tidak memuat `<<` (7 selisih PBDB dijelaskan
 sebagai `catatan:`). Ringkasan lanjutan ada di `AGENTS.md`.
 
@@ -208,17 +210,63 @@ build 561,47 kB / 126,80 kB gzip; manifest hanya berubah pada tanggal `dibuat`).
 - `src/data/manifest.json`: 235.900 → 195.082 byte (-40.818 byte)
 - `dist/index.html`: 561,47 → 527,94 kB (-33,53 kB); gzip 126,80 → 123,15 kB (-3,65 kB)
 
+## Fase 4 — Tindak lanjut audit kedua (2026-12-20)
+
+Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
+
+### [x] 12. Tautan Beranda dan footer mengatur ulang filter (temuan 1)
+
+- `Home.tsx` kedua tautan ke ensiklopedia memanggil `go({})`; footer "Semua dinosaurus" memanggil `resetFilters`.
+- Test Playwright: filter kategori "Bukan dinosaurus" lalu reset lewat footer, tautan hero, dan tautan "Lihat semua".
+
+### [x] 13. build-manifest mempertahankan metadata manual dan tidak butuh `audio-found.json` (temuan 2, 6, 8, 12)
+
+- `build-manifest.mjs` membaca manifest sebelumnya; image manual dipertahankan bila berkas valid
+  (≥ 1500 byte, status `tersedia`, `source` ada), audio manual bila berkas > 1000 byte dan status
+  `tersedia` dengan `source`. Metadata audio memakai fallback label bawaan bila `label` kosong.
+- `audioFound` dihapus; `readdirSync` di `build-manifest.mjs` dan `fetch-assets.mjs` diurutkan.
+- Field mati dihapus dari manifest dan tipe: `image.modification`, `image.needsReplacement`,
+  `audio.path`, `audio.needsReplacement`.
+- Test Node baru `scripts/build-manifest.test.mjs` (fixture sementara) memeriksa preservasi,
+  metadata `found`, placeholder, dan ketiadaan field mati.
+
+### [x] 14. fetch-assets tidak menandai selesai palsu (temuan 3–4)
+
+- Unduhan gambar dibungkus `try/catch`; kegagalan unduh dicatat dan `done` tetap `false` (log `GAGAL-UNDUH`).
+- Cache PBDB kosong/rusak diambil ulang; kegagalan mengambil daftar PBDB menghentikan skrip dengan
+  kode 1 sebelum menulis cache.
+- `nhmExists` mengembalikan `null` untuk kegagalan jaringan/HTTP selain 404; `done` tidak di-set
+  `true` bila NHM tidak dapat diperiksa (log `NHM?`).
+
+### [x] 15. Favorit menyaring data lama dan duplikat (temuan 5, 7)
+
+- `favorites.tsx` memvalidasi ID terhadap `byId` dan membuang duplikat sebelum disimpan kembali.
+- Test Playwright: data lama/duplikat dibersihkan (badge 1 + localStorage bersih); `localStorage`
+  diblokir tidak membuat halaman error dan toggle favorit tetap bekerja.
+
+### [x] 16. Microcopy, alias, dan skrip mati (temuan 9–11)
+
+- `Timeline.tsx` menjelaskan bahwa tab "Bukan dinosaurus" sudah dipilih.
+- Alias `@` dihapus dari `vite.config.ts` dan `tsconfig.json`.
+- `scripts/check-nhm.mjs` dihapus.
+
+**Gerbang Fase 4:** semua perintah hijau; ukuran berubah:
+- `src/data/manifest.json`: 195.082 → 167.186 byte (-27.896 byte)
+- `dist/index.html`: 527,94 → 502,89 kB (-25,05 kB); gzip 123,15 → 122,40 kB (-0,75 kB)
+
 ## Pemeriksaan akhir (setelah semua fase)
 
 - [x] `npm run lint`
 - [x] `npm run typecheck`
-- [x] `npm run test:scripts` (3 test)
-- [x] `npm test` — termasuk test baru: storage diblokir, alur periode Beranda→Garis Waktu,
-      keunikan opsi kuis, penilaian skor, filter/kategori, navigasi detail (3 parser + 11 Playwright)
-- [x] `npm run build` — `dist/index.html` 561,47 → 527,94 kB (-33,53 kB); gzip 126,80 → 123,15 kB
+- [x] `npm run test:scripts` (4 test)
+- [x] `npm test` — termasuk test baru: storage diblokir (session/local), reset filter, data favorit
+      lama/duplikat, alur periode Beranda→Garis Waktu, keunikan opsi kuis, penilaian skor,
+      filter/kategori, navigasi detail, dan manifest (4 skrip + 14 Playwright)
+- [x] `npm run build` — `dist/index.html` 502,89 kB; gzip 122,40 kB
 - [x] `npm audit` — 0 kerentanan
-- [x] `node scripts/build-manifest.mjs` — 0 perubahan tak terduga selain tanggal; `verify.txt` tanpa `<<`
-- [x] `git status` bersih setelah commit
+- [x] `node scripts/build-manifest.mjs` — 117 entri, 111 gambar, 0 audio; `verify.txt` tanpa `<<`
+      (7 `catatan:`); manifest 167.186 byte
+- [x] commit Fase 4 selesai; working tree bersih
 
 ## Di luar rencana ini
 
