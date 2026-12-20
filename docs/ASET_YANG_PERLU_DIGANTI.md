@@ -2,20 +2,25 @@
 
 Dibuat otomatis oleh `scripts/build-manifest.mjs` pada 2026-12-20.
 
-- Gambar tersedia: **111 dari 117** entri
-- Gambar belum ditemukan (berkas kosong sudah dibuat): **6**
+- Gambar utama/fosil tersedia: **111 dari 117** entri
+- Gambar utama/fosil belum ditemukan (berkas kosong sudah dibuat): **6**
+- Rekonstruksi artistik tersedia: **117 dari 117** entri (termasuk entri yang gambar utamanya sudah merupakan rekonstruksi)
 - Audio tersedia: **0** · belum tersedia: **117** (semua berkas `.mp3` kosong dibuat sebagai placeholder)
 
-Cara mengganti: timpa berkas kosong dengan berkas asli bernama sama, lalu perbarui entri di `src/data/manifest.json` (status → `tersedia`, isi `source`, lisensi, atribusi) atau jalankan ulang skrip.
+Cara mengganti: timpa berkas kosong dengan berkas asli bernama sama, lalu perbarui entri di `src/data/manifest.json` (status → `tersedia`, isi `source`, lisensi, atribusi) atau jalankan ulang skrip. Berkas rekonstruksi diletakkan di `public/assets/dinosaurs/rekonstruksi/<id>.webp`.
 
-## Gambar yang belum ditemukan
+## Gambar utama yang belum ditemukan
 
-- [ ] `cetiosaurus` — Cetiosaurus → `public/assets/dinosaurs/cetiosaurus.webp`
-- [ ] `shunosaurus` — Shunosaurus → `public/assets/dinosaurs/shunosaurus.webp`
-- [ ] `archaeopteryx` — Archaeopteryx → `public/assets/dinosaurs/archaeopteryx.webp`
-- [ ] `anchiornis` — Anchiornis → `public/assets/dinosaurs/anchiornis.webp`
-- [ ] `minmi` — Minmi → `public/assets/dinosaurs/minmi.webp`
-- [ ] `leaellynasaura` — Leaellynasaura → `public/assets/dinosaurs/leaellynasaura.webp`
+- [ ] `cetiosaurus` — Cetiosaurus → `public/assets/dinosaurs/cetiosaurus.webp` (rekonstruksi tetap ditampilkan bila tersedia)
+- [ ] `shunosaurus` — Shunosaurus → `public/assets/dinosaurs/shunosaurus.webp` (rekonstruksi tetap ditampilkan bila tersedia)
+- [ ] `archaeopteryx` — Archaeopteryx → `public/assets/dinosaurs/archaeopteryx.webp` (rekonstruksi tetap ditampilkan bila tersedia)
+- [ ] `anchiornis` — Anchiornis → `public/assets/dinosaurs/anchiornis.webp` (rekonstruksi tetap ditampilkan bila tersedia)
+- [ ] `minmi` — Minmi → `public/assets/dinosaurs/minmi.webp` (rekonstruksi tetap ditampilkan bila tersedia)
+- [ ] `leaellynasaura` — Leaellynasaura → `public/assets/dinosaurs/leaellynasaura.webp` (rekonstruksi tetap ditampilkan bila tersedia)
+
+## Rekonstruksi yang belum ditemukan
+
+Tidak ada.
 
 ## Audio yang belum ditemukan
 

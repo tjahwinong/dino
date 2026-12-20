@@ -3,7 +3,9 @@ import { AudioPlayer } from "../components/AudioPlayer";
 import { FavButton, MakananChip, PeriodeChip, btnPrimary } from "../components/Bits";
 import { DinoImage } from "../components/DinoImage";
 import { KELOMPOK_PENJELASAN, MAKANAN_INFO, PERIODE_INFO, formatMya } from "../lib/info";
-import { getAssets } from "../lib/manifest";
+import { getAssets, pilihGaleri } from "../lib/manifest";
+import type { Dino } from "../data/types";
+import type { ImageAsset } from "../lib/manifest";
 import { Link } from "../lib/router";
 
 const urutNama = (a: { nama: string }, b: { nama: string }) => a.nama.localeCompare(b.nama, "id");
@@ -21,6 +23,38 @@ function Fact({ label, children }: { label: string; children: React.ReactNode })
   );
 }
 
+function KreditGambar({ dino, asset, label }: { dino: Dino; asset: ImageAsset; label: string }) {
+  const src = asset.source;
+  return (
+    <figcaption className="bg-cream-100 px-4 py-2 text-sm text-earth-700">
+      <div className="font-bold mb-1">{label}</div>
+      {src ? (
+        <>
+          {src.author.slice(0, 110)} ·{" "}
+          <a href={src.pageUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-forest-700 underline">
+            Wikimedia Commons
+          </a>{" "}
+          ·{" "}
+          {src.licenseUrl ? (
+            <a href={src.licenseUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-forest-700 underline">{src.license}</a>
+          ) : (
+            <span className="font-bold">{src.license}</span>
+          )}
+          . Ukuran dan format diubah.
+          {label === "Rekonstruksi artistik" && (
+            <> Rekonstruksi berdasarkan bukti fosil; warna, kulit, dan bentuk lunak adalah perkiraan artistik, bukan foto hewan hidup.</>
+          )}
+        </>
+      ) : (
+        <>Foto atau gambar fosil belum tersedia untuk {dino.nama}. Berkas pengganti dapat diletakkan di <code>{asset.path}</code>.</>
+      )}
+      {asset.catatan && (
+        <p className="mt-1 text-sun-700 font-bold">⚠️ {asset.catatan}</p>
+      )}
+    </figcaption>
+  );
+}
+
 export function Detail({ id }: { id: string }) {
   const d = byId.get(id);
   if (!d) {
@@ -34,12 +68,12 @@ export function Detail({ id }: { id: string }) {
     );
   }
   const a = getAssets(d.id, d.nama);
+  const g = pilihGaleri(a);
   const isDino = d.kategori === "dinosaurus";
   const banding = NAMA_BANDING[d.kategori];
   const idx = banding.findIndex((x) => x.id === d.id);
   const prev = banding[(idx - 1 + banding.length) % banding.length];
   const next = banding[(idx + 1) % banding.length];
-  const src = a.image.source;
   const periode = PERIODE_INFO[d.periode];
 
   return (
@@ -49,29 +83,24 @@ export function Detail({ id }: { id: string }) {
       </Link>
 
       <div className="mt-4 grid gap-8 lg:grid-cols-2">
-        <div>
-          <figure className="overflow-hidden rounded-3xl border-4 border-white bg-white shadow-lg">
-            <DinoImage dino={d} eager fit="contain" className="aspect-[4/3] w-full" />
-            <figcaption className="bg-cream-100 px-4 py-2 text-sm text-earth-700">
-              {src ? (
-                <>
-                  Gambar: {src.author.slice(0, 110)} ·{" "}
-                  <a href={src.pageUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-forest-700 underline">
-                    Wikimedia Commons
-                  </a>{" "}
-                  ·{" "}
-                  {src.licenseUrl ? (
-                    <a href={src.licenseUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-forest-700 underline">{src.license}</a>
-                  ) : (
-                    <span className="font-bold">{src.license}</span>
-                  )}
-                  . Ukuran dan format diubah. Gambar adalah interpretasi/foto, bukan potret asli hewan hidup.
-                </>
-              ) : (
-                <>Gambar belum tersedia untuk {d.nama}. Berkas pengganti dapat diletakkan di <code>{a.image.path}</code>.</>
-              )}
-            </figcaption>
-          </figure>
+        <div className="space-y-6">
+          {g.fosil && (
+            <figure className="overflow-hidden rounded-3xl border-4 border-white bg-white shadow-lg">
+              <DinoImage dino={d} asset={g.fosil} eager fit="contain" className="aspect-[4/3] w-full" />
+              <KreditGambar dino={d} asset={g.fosil} label="Foto fosil / kerangka" />
+            </figure>
+          )}
+          {g.rekonstruksi && (
+            <figure className="overflow-hidden rounded-3xl border-4 border-white bg-white shadow-lg">
+              <DinoImage dino={d} asset={g.rekonstruksi} eager fit="contain" className="aspect-[4/3] w-full" />
+              <KreditGambar dino={d} asset={g.rekonstruksi} label="Rekonstruksi artistik" />
+            </figure>
+          )}
+          {!g.fosil && !g.rekonstruksi && (
+            <p className="text-earth-700">
+              Gambar belum tersedia untuk {d.nama}. Berkas pengganti dapat diletakkan di <code>{a.image.path}</code>.
+            </p>
+          )}
         </div>
 
         <div>

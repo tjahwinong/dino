@@ -19,8 +19,24 @@ for (const f of fs.readdirSync("src/data").filter((f) => /^(dinos-.*|non-dinosau
 }
 
 const MIN_IMG = 1500;
+const REK_DIR = "public/assets/dinosaurs/rekonstruksi";
+const REK_URL = "assets/dinosaurs/rekonstruksi";
+const JENIS_VALID = new Set(["fosil", "rekonstruksi", "lain"]);
+const FOSSIL_RE = /skelet|fossil|mount|museum|specimen|cast|skull|holotype/i;
+fs.mkdirSync(REK_DIR, { recursive: true });
+
+function jenisGambar(im, prevImage, keepImg) {
+  if (keepImg) {
+    if (prevImage?.jenis && JENIS_VALID.has(prevImage.jenis)) return prevImage.jenis;
+    if (/ilustrasi atau rekonstruksi/i.test(prevImage?.alt || "")) return "rekonstruksi";
+    return "fosil";
+  }
+  if (im) return FOSSIL_RE.test(im.description + " " + im.file) ? "fosil" : "rekonstruksi";
+  return "fosil";
+}
+
 const items = {};
-const missingImg = [], missingAudio = [], verify = [];
+const missingImg = [], missingAudio = [], missingRek = [], verify = [];
 for (const d of list) {
   const f = found[d.id] || {};
   const prev = prevItems[d.id];
@@ -35,14 +51,38 @@ for (const d of list) {
 
   const im = imgOk ? f.image : null;
   const keepImg = imgOk && prevImage?.status === "tersedia" && prevImage.source;
+  const jenis = jenisGambar(im, prevImage, keepImg);
   let alt = `Gambar ${d.nama} (belum ada gambar yang tersedia)`;
   if (keepImg) {
     alt = prevImage.alt || `Gambar ${d.nama}`;
   } else if (im) {
-    const tipe = /skelet|fossil|mount|museum|specimen|cast|skull|holotype/i.test(im.description + " " + im.file) ? "foto kerangka atau fosil" : "ilustrasi atau rekonstruksi";
+    const tipe = FOSSIL_RE.test(im.description + " " + im.file) ? "foto kerangka atau fosil" : "ilustrasi atau rekonstruksi";
     alt = `${d.nama}: ${tipe} dari Wikimedia Commons. Keterangan asli (bahasa Inggris): ${im.description || im.file.replace(/^File:/, "").replace(/\.\w+$/, "")}`.slice(0, 300);
   }
   const audOk = audFileOk && prevAudio?.status === "tersedia" && prevAudio.source;
+
+  let rekonstruksi = null;
+  const isRekPrimary = jenis === "rekonstruksi";
+  if (!isRekPrimary) {
+    const rekPath = `${REK_DIR}/${d.id}.webp`;
+    const rekUrl = `${REK_URL}/${d.id}.webp`;
+    const rekOk = fs.existsSync(rekPath) && fs.statSync(rekPath).size >= MIN_IMG;
+    if (!fs.existsSync(rekPath)) fs.writeFileSync(rekPath, "");
+    const prevRek = prev?.rekonstruksi;
+    const keepRek = rekOk && prevRek?.status === "tersedia" && prevRek.source;
+    let rekAlt = `Rekonstruksi artistik ${d.nama} (belum ada gambar yang tersedia)`;
+    if (keepRek) rekAlt = prevRek.alt || `Rekonstruksi artistik ${d.nama}`;
+    rekonstruksi = {
+      path: rekPath, url: rekUrl, alt: rekAlt,
+      status: rekOk ? "tersedia" : "placeholder",
+      source: keepRek ? prevRek.source : null,
+      ...(keepRek && prevRek.catatan ? { catatan: prevRek.catatan } : {}),
+    };
+  }
+
+  const rekTersedia = isRekPrimary ? imgOk : rekonstruksi?.status === "tersedia";
+  if (!imgOk) missingImg.push(d);
+  if (!rekTersedia) missingRek.push(d);
   const sumber = [];
   if (f.wikiOk) sumber.push({ judul: `Wikipedia (bahasa Inggris): ${f.wikiTitle}`, url: `https://en.wikipedia.org/wiki/${encodeURIComponent(f.wikiTitle.replace(/ /g, "_"))}`, jenis: "Ensiklopedia daring, CC BY-SA 4.0" });
   if (f.pbdb) sumber.push({ judul: `Paleobiology Database: ${d.ilmiah.split(" ")[0]}`, url: `https://paleobiodb.org/data1.2/taxa/single.json?name=${encodeURIComponent(d.ilmiah.split(" ")[0])}&show=app`, jenis: "Basis data ilmiah, data JSON (rentang waktu & taksonomi)" });
@@ -50,10 +90,11 @@ for (const d of list) {
 
   items[d.id] = {
     image: {
-      path: imgPath, url: `assets/dinosaurs/${d.id}.webp`, alt,
+      path: imgPath, url: `assets/dinosaurs/${d.id}.webp`, alt, jenis,
       status: imgOk ? "tersedia" : "placeholder",
       source: keepImg ? prevImage.source : im ? { file: im.file, pageUrl: im.pageUrl, author: im.author, license: im.license, licenseUrl: im.licenseUrl } : null,
     },
+    rekonstruksi,
     audio: {
       url: `assets/audio/${d.id}.mp3`,
       status: audOk ? "tersedia" : "placeholder",
@@ -63,7 +104,6 @@ for (const d of list) {
     },
     sumber,
   };
-  if (!imgOk) missingImg.push(d);
   if (!audOk) missingAudio.push(d);
 
   // laporan verifikasi
@@ -86,9 +126,9 @@ for (const d of list) {
 
 fs.writeFileSync("scripts/out/verify.txt", verify.join("\n"));
 const manifest = {
-  versi: 1,
+  versi: 2,
   dibuat: new Date().toISOString().slice(0, 10),
-  catatan: "Manifest aset terpusat. Ganti berkas di public/assets/dinosaurs/<id>.webp atau public/assets/audio/<id>.mp3 dengan nama yang sama, lalu perbarui entri ini (status, sumber, lisensi, atribusi).",
+  catatan: "Manifest aset terpusat. Ganti berkas di public/assets/dinosaurs/<id>.webp atau public/assets/audio/<id>.mp3 dengan nama yang sama, lalu perbarui entri ini (status, jenis, sumber, lisensi, atribusi).",
   umum: [
     { judul: "International Chronostratigraphic Chart (ICS)", url: "https://stratigraphy.org/chart", jenis: "Skala waktu geologi resmi" },
     { judul: "Paleobiology Database (PBDB)", url: "https://paleobiodb.org/", jenis: "Basis data paleontologi" },
@@ -101,20 +141,27 @@ const manifest = {
 fs.writeFileSync("src/data/manifest.json", JSON.stringify(manifest, null, 1));
 
 const ok = list.length - missingImg.length;
+const rekOk = list.length - missingRek.length;
 const md = [
   "# Aset yang perlu diganti",
   "",
   `Dibuat otomatis oleh \`scripts/build-manifest.mjs\` pada ${manifest.dibuat}.`,
   "",
-  `- Gambar tersedia: **${ok} dari ${list.length}** entri`,
-  `- Gambar belum ditemukan (berkas kosong sudah dibuat): **${missingImg.length}**`,
+  `- Gambar utama/fosil tersedia: **${ok} dari ${list.length}** entri`,
+  `- Gambar utama/fosil belum ditemukan (berkas kosong sudah dibuat): **${missingImg.length}**`,
+  `- Rekonstruksi artistik tersedia: **${rekOk} dari ${list.length}** entri (termasuk entri yang gambar utamanya sudah merupakan rekonstruksi)`,
   `- Audio tersedia: **${list.length - missingAudio.length}** · belum tersedia: **${missingAudio.length}** (semua berkas \`.mp3\` kosong dibuat sebagai placeholder)`,
   "",
-  "Cara mengganti: timpa berkas kosong dengan berkas asli bernama sama, lalu perbarui entri di `src/data/manifest.json` (status → `tersedia`, isi `source`, lisensi, atribusi) atau jalankan ulang skrip.",
+  "Cara mengganti: timpa berkas kosong dengan berkas asli bernama sama, lalu perbarui entri di `src/data/manifest.json` (status → `tersedia`, isi `source`, lisensi, atribusi) atau jalankan ulang skrip. Berkas rekonstruksi diletakkan di `public/assets/dinosaurs/rekonstruksi/<id>.webp`.",
   "",
-  "## Gambar yang belum ditemukan",
+  "## Gambar utama yang belum ditemukan",
   "",
-  ...missingImg.map((d) => `- [ ] \`${d.id}\` — ${d.nama} → \`public/assets/dinosaurs/${d.id}.webp\``),
+  ...missingImg.map((d) => `- [ ] \`${d.id}\` — ${d.nama} → \`public/assets/dinosaurs/${d.id}.webp\` (rekonstruksi tetap ditampilkan bila tersedia)`),
+  "",
+  "## Rekonstruksi yang belum ditemukan",
+  "",
+  ...missingRek.map((d) => `- [ ] \`${d.id}\` — ${d.nama} → \`public/assets/dinosaurs/rekonstruksi/${d.id}.webp\``),
+  missingRek.length === 0 ? "Tidak ada." : "",
   "",
   "## Audio yang belum ditemukan",
   "",

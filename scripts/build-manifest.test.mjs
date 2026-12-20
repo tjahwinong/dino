@@ -116,6 +116,26 @@ export const triasDinos = [
     assert.equal(kosong.audio.status, "placeholder");
     assert.equal(fs.statSync(path.join(tmp, "public/assets/dinosaurs/kosong.webp")).size, 0);
     assert.ok(fs.existsSync(path.join(tmp, "public/assets/audio/kosong.mp3")));
+    assert.equal(manifest.versi, 2);
+
+    const manualRek = manifest.items.manual.rekonstruksi;
+    assert.equal(manual.image.jenis, "fosil");
+    assert.equal(manualRek.status, "placeholder");
+    assert.equal(manualRek.source, null);
+    assert.ok(manualRek.path.includes("rekonstruksi/manual.webp"));
+
+    const skripRek = manifest.items.skrip.rekonstruksi;
+    assert.equal(skrip.image.jenis, "fosil");
+    assert.equal(skripRek.status, "placeholder");
+
+    const kosongRek = manifest.items.kosong.rekonstruksi;
+    assert.equal(kosong.image.jenis, "fosil");
+    assert.equal(kosong.image.status, "placeholder");
+    assert.equal(kosongRek.status, "placeholder");
+    assert.ok(fs.existsSync(path.join(tmp, "public/assets/dinosaurs/rekonstruksi/kosong.webp")));
+
+    const md = fs.readFileSync(path.join(tmp, "docs/ASET_YANG_PERLU_DIGANTI.md"), "utf8");
+    assert.ok(md.includes("Rekonstruksi artistik tersedia"));
 
     for (const item of Object.values(manifest.items)) {
       assert.equal("needsReplacement" in item.image, false);

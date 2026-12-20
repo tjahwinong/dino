@@ -32,7 +32,7 @@ pesan jelas bila `convert` tidak ditemukan.
 - `src/data/types.ts` — tipe data
 - `src/data/dinos-*.ts` — katalog dinosaurus per periode; `non-dinosaurus.ts` — hewan prasejarah lain (kategori terpisah)
 - `src/data/catalog.ts` — menggabungkan katalog dan membuang ID duplikat
-- `src/data/manifest.json` — **manifest aset terpusat** (jalur, alt text, transkrip, sumber, lisensi, atribusi, status)
+- `src/data/manifest.json` — **manifest aset terpusat** (jalur, alt text, transkrip, sumber, lisensi, atribusi, status, jenis; `rekonstruksi` untuk gambar rekonstruksi artistik di `public/assets/dinosaurs/rekonstruksi/<id>.webp`)
 - `src/pages/*` — Beranda, Ensiklopedia, Detail, Garis Waktu, Kuis, Favorit, Kredit
 - `scripts/fetch-assets.mjs` — riset gambar (Wikimedia Commons) + verifikasi (PBDB, NHM, Wikipedia)
 - `scripts/build-manifest.mjs` — membuat manifest (metadata manual untuk berkas yang sudah ada dipertahankan), placeholder kosong, dan `docs/ASET_YANG_PERLU_DIGANTI.md`
@@ -49,10 +49,11 @@ pesan jelas bila `convert` tidak ditemukan.
 
 ## Mengganti gambar atau audio
 
-1. Letakkan berkas dengan nama persis `public/assets/dinosaurs/<id>.webp` atau `public/assets/audio/<id>.mp3`
+1. Letakkan berkas dengan nama persis `public/assets/dinosaurs/<id>.webp` (foto fosil/utama), `public/assets/dinosaurs/rekonstruksi/<id>.webp` (rekonstruksi artistik), atau `public/assets/audio/<id>.mp3`
    (timpa berkas kosong yang sudah disiapkan).
 2. Perbarui entri `id` itu di `src/data/manifest.json`: ubah `status` menjadi `"tersedia"`, lalu isi `source`
-   (pembuat, halaman sumber, lisensi, tautan lisensi), `alt` (teks alternatif), dan untuk audio `transcript`, `label`
+   (pembuat, halaman sumber, lisensi, tautan lisensi), `alt` (teks alternatif), dan `jenis`; untuk rekonstruksi isi entri
+   `rekonstruksi` (path, url, alt, status, source). Untuk audio isi `transcript`, `label`
    (mis. "Rekonstruksi suara — bukan rekaman asli"), serta `source`. Bila `node scripts/build-manifest.mjs` dijalankan
    lagi, metadata manual untuk berkas yang valid (status `tersedia` dan `source` terisi) dipertahankan. Aplikasi memeriksa
    berkas saat dimuat: berkas kosong/rusak otomatis memakai placeholder.

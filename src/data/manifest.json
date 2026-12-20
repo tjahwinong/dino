@@ -1,7 +1,7 @@
 {
- "versi": 1,
+ "versi": 2,
  "dibuat": "2026-12-20",
- "catatan": "Manifest aset terpusat. Ganti berkas di public/assets/dinosaurs/<id>.webp atau public/assets/audio/<id>.mp3 dengan nama yang sama, lalu perbarui entri ini (status, sumber, lisensi, atribusi).",
+ "catatan": "Manifest aset terpusat. Ganti berkas di public/assets/dinosaurs/<id>.webp atau public/assets/audio/<id>.mp3 dengan nama yang sama, lalu perbarui entri ini (status, jenis, sumber, lisensi, atribusi).",
  "umum": [
   {
    "judul": "International Chronostratigraphic Chart (ICS)",
@@ -35,6 +35,7 @@
     "path": "public/assets/dinosaurs/dilophosaurus.webp",
     "url": "assets/dinosaurs/dilophosaurus.webp",
     "alt": "Dilophosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dilophosaurus on display at the Royal Ontario Museum.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:DilophosaurusROM1.JPG",
@@ -42,6 +43,19 @@
      "author": "Eduard Solà",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/dilophosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/dilophosaurus.webp",
+    "alt": "Rekonstruksi artistik Dilophosaurus (Dilophosaurus wetherilli) oleh Connor Ashbridge. Life reconstruction of Dilophosaurus wetherilli",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Life reconstruction of Dilophosaurus wetherilli.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Dilophosaurus_wetherilli.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -74,6 +88,7 @@
     "path": "public/assets/dinosaurs/massospondylus.webp",
     "url": "assets/dinosaurs/massospondylus.webp",
     "alt": "Massospondylus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Neotype skeleton of Massospondylus carinatus (BP/1/4934) in left lateral (A) and right lateral (B) views. Scale bars = 50 mm.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Neotype skeleton of Massospondylus carinatus.jpg",
@@ -81,6 +96,19 @@
      "author": "Paul M. Barrett1, Kimberley E.J. Chapelle, Casey K. Staunton, Jennifer Botha & Jonah N. Choiniere",
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/massospondylus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/massospondylus.webp",
+    "alt": "Rekonstruksi artistik Massospondylus (Massospondylus carinatus) oleh Emily Willoughby. Simple reconstruction of Massospondylus carinatus , the early Jurassic \"prosauropod\" from Africa.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Massospondylus reconstruction.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Massospondylus_reconstruction.png",
+     "author": "Emily Willoughby",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    },
    "audio": {
@@ -113,6 +141,7 @@
     "path": "public/assets/dinosaurs/scelidosaurus.webp",
     "url": "assets/dinosaurs/scelidosaurus.webp",
     "alt": "Scelidosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): In 2000 a virtually complete Scelidosaurus skeleton was discovered in England. This fossil's hundreds of armor plates and spikes are preserved in their life positions, providing extraordinary details ab",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Scelidosaurus harrisonii (1).jpg",
@@ -120,6 +149,19 @@
      "author": "5of7",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/scelidosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/scelidosaurus.webp",
+    "alt": "Rekonstruksi artistik Scelidosaurus (Scelidosaurus harrisonii) oleh Jack Mayer Wood. Illustration of the Jurassic thyreophoran Scelidosaurus harrisonii, adopting a bipedal stance as evidenced by the Holy Cross Mountain trackways (Gierliński, Gregard (1999). \"Tracks of a large thyreophoran from the E",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Scelidosaurus harrisonii.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Scelidosaurus_harrisonii.png",
+     "author": "Jack Mayer Wood",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -152,11 +194,25 @@
     "path": "public/assets/dinosaurs/lesothosaurus.webp",
     "url": "assets/dinosaurs/lesothosaurus.webp",
     "alt": "Lesothosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skull of Lesothosaurus - ornithischian dinosaur",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Lesothosaurus sp skull 3894.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lesothosaurus_sp_skull_3894.jpg",
      "author": "Ghedo",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/lesothosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/lesothosaurus.webp",
+    "alt": "Rekonstruksi artistik Lesothosaurus (Lesothosaurus diagnosticus) oleh Nobu Tamura ( http://spinops.blogspot.ca ). Life restoration of Lesothosaurus diagnosticus (Galton, 1978)",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Lesothosaurus NT.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lesothosaurus_NT.jpg",
+     "author": "Nobu Tamura ( http://spinops.blogspot.ca )",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -191,11 +247,25 @@
     "path": "public/assets/dinosaurs/cryolophosaurus.webp",
     "url": "assets/dinosaurs/cryolophosaurus.webp",
     "alt": "Cryolophosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Cryolophosaurus skeletal mount, on display in the Antarctic Dinosaurs exhibition of the Field Museum",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Cryolophosaurus skeletal mount.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_skeletal_mount.jpg",
      "author": "Jens Lallensack",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/cryolophosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/cryolophosaurus.webp",
+    "alt": "Rekonstruksi artistik Cryolophosaurus (Cryolophosaurus ellioti) oleh Dibrangosaurus. Cryolophosaurus scale restoration",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Cryolophosaurus reconstruction (flipped).jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_reconstruction_(flipped).jpg",
+     "author": "Dibrangosaurus",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -230,6 +300,7 @@
     "path": "public/assets/dinosaurs/heterodontosaurus.webp",
     "url": "assets/dinosaurs/heterodontosaurus.webp",
     "alt": "Heterodontosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Specimen displayed by the University of California Museum of Paleontology, Berkeley, California, USA. Photography was permitted without restriction.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Heterodontosaurus tucki cast - University of California Museum of Paleontology - Berkeley, CA - DSC04696.JPG",
@@ -237,6 +308,19 @@
      "author": "Daderot",
      "license": "CC0",
      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/heterodontosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/heterodontosaurus.webp",
+    "alt": "Rekonstruksi artistik Heterodontosaurus (Heterodontosaurus tucki) oleh FunkMonk. Heterodontosaurus tucki life restoration. Integument based on the related Tianyulong , proportions based on photos of specimen SAM-PK-K1332 and skeletal reconstruction by Gregory S. Paul (The Princeton Field Guide to Di",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Heterodontosaurus restoration.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Heterodontosaurus_restoration.jpg",
+     "author": "FunkMonk",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    },
    "audio": {
@@ -269,6 +353,7 @@
     "path": "public/assets/dinosaurs/lufengosaurus.webp",
     "url": "assets/dinosaurs/lufengosaurus.webp",
     "alt": "Lufengosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Lufengosaurus huenei holotype (IVPP V15) at the Paleozoological Museum of China.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Lufengosaurus huenei holotype.jpg",
@@ -277,6 +362,20 @@
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/lufengosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/lufengosaurus.webp",
+    "alt": "Rekonstruksi artistik Lufengosaurus (Lufengosaurus huenei) oleh Debivort at English Wikipedia. by me user debivort, 1.07",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Lufengosaurus sketch2.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lufengosaurus_sketch2.jpg",
+     "author": "Debivort at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang."
    },
    "audio": {
     "url": "assets/audio/lufengosaurus.mp3",
@@ -308,6 +407,7 @@
     "path": "public/assets/dinosaurs/anchisaurus.webp",
     "url": "assets/dinosaurs/anchisaurus.webp",
     "alt": "Anchisaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): PLATE II(IX). Fig. 1. Anchisaurus colurus MARSH. All extant specimens in approximately 1/5 nat. size. Connecticut red sandstone (Upper Triassic). Manchester, Conn., USA. MARSH's original specimen, preserv",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Anchisaurus skeleton Huene.png",
@@ -315,6 +415,19 @@
      "author": "Friedrich von Huene",
      "license": "Public domain",
      "licenseUrl": ""
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/anchisaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/anchisaurus.webp",
+    "alt": "Rekonstruksi artistik Anchisaurus (Anchisaurus polyzelus) oleh Nobu Tamura ( http://spinops.blogspot.com ). Anchisaurus",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Anchisaurus NT.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Anchisaurus_NT.jpg",
+     "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    },
    "audio": {
@@ -347,6 +460,7 @@
     "path": "public/assets/dinosaurs/megalosaurus.webp",
     "url": "assets/dinosaurs/megalosaurus.webp",
     "alt": "Megalosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Some of the known material of M. bucklandii on display at OU Museum of Natural History",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Megalosaurus display.JPG",
@@ -354,6 +468,19 @@
      "author": "Ballista at English Wikipedia",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/megalosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/megalosaurus.webp",
+    "alt": "Rekonstruksi artistik Megalosaurus (Megalosaurus bucklandii) oleh LadyofHats Mariana Ruiz Altered by FunkMonk and Steveoc 86. Megalosaurus ('Great Lizard', from Greek, μεγαλο-/megalo- meaning 'big', 'tall' or 'great' and σαυρος/sauros meaning 'lizard') is a genus of large meat-eating theropod dinosa",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Megalosaurus dinosaur.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Megalosaurus_dinosaur.png",
+     "author": "LadyofHats Mariana Ruiz Altered by FunkMonk and Steveoc 86",
+     "license": "Public domain",
+     "licenseUrl": ""
     }
    },
    "audio": {
@@ -386,8 +513,22 @@
     "path": "public/assets/dinosaurs/cetiosaurus.webp",
     "url": "assets/dinosaurs/cetiosaurus.webp",
     "alt": "Gambar Cetiosaurus (belum ada gambar yang tersedia)",
+    "jenis": "fosil",
     "status": "placeholder",
     "source": null
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/cetiosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/cetiosaurus.webp",
+    "alt": "Rekonstruksi artistik Cetiosaurus (Cetiosaurus oxoniensis) oleh Titanichamster. Cetiosaurus life restoration",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Cetiosaurus.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Cetiosaurus.jpg",
+     "author": "Titanichamster",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
    },
    "audio": {
     "url": "assets/audio/cetiosaurus.mp3",
@@ -419,8 +560,22 @@
     "path": "public/assets/dinosaurs/shunosaurus.webp",
     "url": "assets/dinosaurs/shunosaurus.webp",
     "alt": "Gambar Shunosaurus (belum ada gambar yang tersedia)",
+    "jenis": "fosil",
     "status": "placeholder",
     "source": null
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/shunosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/shunosaurus.webp",
+    "alt": "Rekonstruksi artistik Shunosaurus (Shunosaurus lii) oleh User:Smokeybjb (Edits by User:Paleocolour ). Life restoration of Shunosaurus lii",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Shunosaurus life restoration.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Shunosaurus_life_restoration.jpg",
+     "author": "User:Smokeybjb (Edits by User:Paleocolour )",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
    },
    "audio": {
     "url": "assets/audio/shunosaurus.mp3",
@@ -452,11 +607,25 @@
     "path": "public/assets/dinosaurs/mamenchisaurus.webp",
     "url": "assets/dinosaurs/mamenchisaurus.webp",
     "alt": "Mamenchisaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mamenchisaurus hochuanensis. （The front dinosaur） Symtemtic position: Mamenchisauridae, Sauropodomorpha, Saurischia Locality: Hongqi, Zigong, Sichuan, China. Age: Late Jurassic (about 150 million years",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Zigong Dinosaur Museum Mamenchisaurus hochuanensis.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Zigong_Dinosaur_Museum_Mamenchisaurus_hochuanensis.jpg",
      "author": "Zhangzhugang",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/mamenchisaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/mamenchisaurus.webp",
+    "alt": "Rekonstruksi artistik Mamenchisaurus (Mamenchisaurus constructus) oleh TotalDino. Mamenchisaurus is a genus of sauropod dinosaur known for their remarkably long necks, which made up nearly half the total body length. The largest species may have grown up to 30 m in length, and weighed around 45 t. T",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Mamenchisaurus TD.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mamenchisaurus_TD.png",
+     "author": "TotalDino",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -491,6 +660,7 @@
     "path": "public/assets/dinosaurs/yangchuanosaurus.webp",
     "url": "assets/dinosaurs/yangchuanosaurus.webp",
     "alt": "Yangchuanosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Yangchuanosaurus shangyouensis skeleton displayed in Hong Kong Science Museum",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Yangchuanosaurus shangyouensis.JPG",
@@ -498,6 +668,19 @@
      "author": "Laikayiu",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/yangchuanosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/yangchuanosaurus.webp",
+    "alt": "Rekonstruksi artistik Yangchuanosaurus (Yangchuanosaurus shangyouensis) oleh Connor Ashbridge. Life reconstruction of Yangchuanosaurus shangyouensis",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Yangchuanosaurus shangyouensis.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Yangchuanosaurus_shangyouensis.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -530,6 +713,7 @@
     "path": "public/assets/dinosaurs/guanlong.webp",
     "url": "assets/dinosaurs/guanlong.webp",
     "alt": "Guanlong: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal mount of Guanlong wucaii on display at the Baoding Natural History Museum.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Guanlong - Baoding.jpg",
@@ -537,6 +721,19 @@
      "author": "Jonathan Chen",
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/guanlong.webp",
+    "url": "assets/dinosaurs/rekonstruksi/guanlong.webp",
+    "alt": "Rekonstruksi artistik Guanlong (Guanlong wucaii) oleh Durbed. The crowned dragon Guanlong wucaii from the Late Jurassic (160 mya) of China.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Guanlong wucaii by durbed.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Guanlong_wucaii_by_durbed.jpg",
+     "author": "Durbed",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    },
    "audio": {
@@ -569,6 +766,7 @@
     "path": "public/assets/dinosaurs/monolophosaurus.webp",
     "url": "assets/dinosaurs/monolophosaurus.webp",
     "alt": "Monolophosaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Monolophosaurus - 01",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Monolophosaurus jiangi.jpg",
@@ -576,6 +774,19 @@
      "author": "Kabacchi",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/monolophosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/monolophosaurus.webp",
+    "alt": "Rekonstruksi artistik Monolophosaurus (Monolophosaurus jiangi) oleh Jordan Mallon. Sketch of Monolophosaurus jiangi , a theropod Dinosaur from the Middle Jurassic of China with a median \"crest\" on the skull.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Monolophosaurus jiangi jmallon (flipped).jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Monolophosaurus_jiangi_jmallon_(flipped).jpg",
+     "author": "Jordan Mallon",
+     "license": "CC BY-SA 2.5",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
     }
    },
    "audio": {
@@ -608,6 +819,7 @@
     "path": "public/assets/dinosaurs/allosaurus.webp",
     "url": "assets/dinosaurs/allosaurus.webp",
     "alt": "Allosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Allosaurus (Big Al II) (specimen SMA 0005)",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:WLA hmns Allosaurus White Background.jpg",
@@ -615,6 +827,19 @@
      "author": "The_Wookies",
      "license": "CC BY 2.5",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/allosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/allosaurus.webp",
+    "alt": "Rekonstruksi artistik Allosaurus (Allosaurus fragilis) oleh Fred Wierum. Allosaurus fragilis reconstruction by Fred Wierum. Proportions align with Hartman's reconstruction of UUVP 6000 .",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Allosaurus Revised.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Allosaurus_Revised.jpg",
+     "author": "Fred Wierum",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -647,6 +872,7 @@
     "path": "public/assets/dinosaurs/ceratosaurus.webp",
     "url": "assets/dinosaurs/ceratosaurus.webp",
     "alt": "Ceratosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Cast of Ceratosaurus from the Cleveland Lloyd Quarry, Utah, on display at the Natural History Museum of Utah, Salt Lake City.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Ceratosaurus mount utah museum 1.jpg",
@@ -654,6 +880,19 @@
      "author": "Jens Lallensack",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/ceratosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/ceratosaurus.webp",
+    "alt": "Rekonstruksi artistik Ceratosaurus (Ceratosaurus nasicornis) oleh Connor Ashbridge. Life reconstruction of Ceratosaurus nasicornis",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Life reconstruction of Ceratosaurus nasicornis.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Ceratosaurus_nasicornis.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -686,6 +925,7 @@
     "path": "public/assets/dinosaurs/stegosaurus.webp",
     "url": "assets/dinosaurs/stegosaurus.webp",
     "alt": "Stegosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mounted skeleton of Stegosaurus stenops (specimen NHMUK PV R36730, \"Sophie\"/\"Sarah\") in right lateral view at the Natural History Museum, London.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Journal.pone.0138352.g001A.jpg",
@@ -693,6 +933,19 @@
      "author": "Susannah Maidment et al. & Natural History Museum, London",
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/stegosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/stegosaurus.webp",
+    "alt": "Rekonstruksi artistik Stegosaurus (Stegosaurus stenops) oleh Fred Wierum. Life restoration of the \"Sophie\" Stegosaurus specimen",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Stegosaurus stenops Life Reconstruction.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Stegosaurus_stenops_Life_Reconstruction.png",
+     "author": "Fred Wierum",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -725,6 +978,7 @@
     "path": "public/assets/dinosaurs/diplodocus.webp",
     "url": "assets/dinosaurs/diplodocus.webp",
     "alt": "Diplodocus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Diplodocus skeletal mount at the Carnegie Museum of Natural History, Pittsburgh",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:CM Diplodocus.jpg",
@@ -732,6 +986,19 @@
      "author": "ScottRobertAnselmo",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/diplodocus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/diplodocus.webp",
+    "alt": "Rekonstruksi artistik Diplodocus (Diplodocus carnegii) oleh Fred Wierum. Scientific Reconstruction of Diplodocus carnegii",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Diplodocus carnegii.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Diplodocus_carnegii.jpg",
+     "author": "Fred Wierum",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -764,6 +1031,7 @@
     "path": "public/assets/dinosaurs/apatosaurus.webp",
     "url": "assets/dinosaurs/apatosaurus.webp",
     "alt": "Apatosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Apatosaurus louisae (CM 3018) mounted fossil skeleton on display at the Carnegie Museum of Natural History, Pittsburgh, PA",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Apatosaurus louisae - CM.jpg",
@@ -771,6 +1039,19 @@
      "author": "AbstractionBlue",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/apatosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/apatosaurus.webp",
+    "alt": "Rekonstruksi artistik Apatosaurus (Apatosaurus ajax) oleh Connor Ashbridge. Life reconstruction of Apatosaurus louisae",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Apatosaurus louisae.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Apatosaurus_louisae.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -803,6 +1084,7 @@
     "path": "public/assets/dinosaurs/brontosaurus.webp",
     "url": "assets/dinosaurs/brontosaurus.webp",
     "alt": "Brontosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Nikon N80 | Nikon AF-S Zoom-Nikkor 17-35mm f/2.8D ED-IF | Atlanta Film Co. Koji 125T @ 160 Digitized with Sony a7R III & FE 90mm f/2.8 Macro G OSS | CineStill CS-LITE | Valoi 360 135 Holder Home develope",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Brontosaurus excelsus remount in the Peabody Museum.jpg",
@@ -810,6 +1092,19 @@
      "author": "Matthew Bellemare",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/brontosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/brontosaurus.webp",
+    "alt": "Rekonstruksi artistik Brontosaurus (Brontosaurus excelsus) oleh Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/. Life reconstruction of Brontosaurus excelsus",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Brontosaurus NT small.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Brontosaurus_NT_small.jpg",
+     "author": "Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -837,6 +1132,7 @@
     "path": "public/assets/dinosaurs/brachiosaurus.webp",
     "url": "assets/dinosaurs/brachiosaurus.webp",
     "alt": "Brachiosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): The mounted skeleton of Brachiosaurus altithorax outside the Field Museum in Chicago, based on the holotype FMNH P25107, with missing parts filled in from the mounted Giraffatitan brancai MB.R.2181 at t",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Brachiosaurus mount.jpg",
@@ -844,6 +1140,19 @@
      "author": "Matt Wedel",
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/brachiosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/brachiosaurus.webp",
+    "alt": "Rekonstruksi artistik Brachiosaurus (Brachiosaurus altithorax) oleh Nobu Tamura. Restoration of Brachiosaurus altithorax . Matches proportions in skeletal diagram by Scott Hartman. [1]",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Brachiosaurus NT new.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_NT_new.jpg",
+     "author": "Nobu Tamura",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -876,6 +1185,7 @@
     "path": "public/assets/dinosaurs/giraffatitan.webp",
     "url": "assets/dinosaurs/giraffatitan.webp",
     "alt": "Giraffatitan: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Museum für Naturkunde",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Museum für Naturkunde (36556352434).jpg",
@@ -883,6 +1193,19 @@
      "author": "Shadowgate from Novara, ITALY",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/giraffatitan.webp",
+    "url": "assets/dinosaurs/rekonstruksi/giraffatitan.webp",
+    "alt": "Rekonstruksi artistik Giraffatitan (Giraffatitan brancai) oleh Connor Ashbridge. Life reconstruction of Giraffatitan brancai",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Giraffatitan brancai.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Giraffatitan_brancai.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -915,6 +1238,7 @@
     "path": "public/assets/dinosaurs/camarasaurus.webp",
     "url": "assets/dinosaurs/camarasaurus.webp",
     "alt": "Camarasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Camarasaurus lentus (Marsh, 1889) sauropod dinosaur from the Jurassic of Utah, USA (public display, CM 11338, Carnegie Museum of Natural History, Pittsburgh, Pennsylvania, USA). This is a near-complete j",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Camarasaurus lentus Carnegie.jpg",
@@ -922,6 +1246,19 @@
      "author": "James St. John",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/camarasaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/camarasaurus.webp",
+    "alt": "Rekonstruksi artistik Camarasaurus (Camarasaurus supremus) oleh Connor Ashbridge. Life reconstruction of Camarasaurus supremus",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Camarasaurus supremus life reconstruction.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Camarasaurus_supremus_life_reconstruction.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -954,6 +1291,7 @@
     "path": "public/assets/dinosaurs/barosaurus.webp",
     "url": "assets/dinosaurs/barosaurus.webp",
     "alt": "Barosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): The official postcard (of the American Museum of Natural History ) says this is a Barosaurus , and that \"this unique freestanding mount is the only Barosaurus on view in the world\". This was true until the",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Barosaurus mount 1.jpg",
@@ -961,6 +1299,19 @@
      "author": "Greg from New York, NY, America",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/barosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/barosaurus.webp",
+    "alt": "Rekonstruksi artistik Barosaurus (Barosaurus lentus) oleh Fred Wierum. Life restoration of Barosaurus lentus defending itself from a pair of Allosaurus fragilis.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Barosaurus lentus1.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Barosaurus_lentus1.jpg",
+     "author": "Fred Wierum",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -993,6 +1344,7 @@
     "path": "public/assets/dinosaurs/supersaurus.webp",
     "url": "assets/dinosaurs/supersaurus.webp",
     "alt": "Supersaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): A cast of BYU 9025, the holotype fossil of the sauropod dinosaur Supersaurus , a giant scapulocoracoid measuring 2.4m long. • The source photo was taken at the Dinosaur Journey Musuem . • Notes regarding ",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Supersaurus-Holotype-BYU9025-PerspectiveWarp.png",
@@ -1000,6 +1352,19 @@
      "author": "Mike Taylor",
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/supersaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/supersaurus.webp",
+    "alt": "Rekonstruksi artistik Supersaurus (Supersaurus vivianae) oleh LadyofHats. Supersaurus (meaning \"super lizard\") was a diplodocid dinosaur discovered in a rock formation in the U.S. state of Colorado in 1972, alongside bones of a Brachiosaurus . The holotype of Supersaurus is a large Scapular measurin",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Supersaurus dinosaur.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Supersaurus_dinosaur.png",
+     "author": "LadyofHats",
+     "license": "Public domain",
+     "licenseUrl": ""
     }
    },
    "audio": {
@@ -1032,6 +1397,7 @@
     "path": "public/assets/dinosaurs/kentrosaurus.webp",
     "url": "assets/dinosaurs/kentrosaurus.webp",
     "alt": "Kentrosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dinosaurier",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Berlin Naturkundemuseum Dino Eingangshalle.jpg",
@@ -1039,6 +1405,19 @@
      "author": "LoKiLeCh",
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/kentrosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/kentrosaurus.webp",
+    "alt": "Rekonstruksi artistik Kentrosaurus (Kentrosaurus aethiopicus) oleh Connor Ashbridge. Life reconstruction of Kentrosaurus aethiopicus",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Kentrosaurus aethiopicus.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Kentrosaurus_aethiopicus.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -1071,6 +1450,7 @@
     "path": "public/assets/dinosaurs/huayangosaurus.webp",
     "url": "assets/dinosaurs/huayangosaurus.webp",
     "alt": "Huayangosaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): photo of Huayangosaurus taibaii",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Huayangosaurus taibaii 20050707 07.jpg",
@@ -1078,6 +1458,19 @@
      "author": "giloun Original uploader was Giloun at en.wikipedia",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/huayangosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/huayangosaurus.webp",
+    "alt": "Rekonstruksi artistik Huayangosaurus (Huayangosaurus taibaii) oleh Connor Ashbridge. Life reconstruction of Huayangosaurus taibaii",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Huayangosaurus taibaii.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Huayangosaurus_taibaii.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -1110,6 +1503,7 @@
     "path": "public/assets/dinosaurs/tuojiangosaurus.webp",
     "url": "assets/dinosaurs/tuojiangosaurus.webp",
     "alt": "Tuojiangosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Natural History Museum 8 Dec '13",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Natural History Museum Tuojiangosaurus.jpg",
@@ -1117,6 +1511,19 @@
      "author": "Ayca Wilson from Farnborough, UK",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/tuojiangosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/tuojiangosaurus.webp",
+    "alt": "Rekonstruksi artistik Tuojiangosaurus (Tuojiangosaurus multispinus) oleh Paleocolour. Tuojiangosaurus multispinus life restoration.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Tuojiangosaurus multispinus life restoration.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Tuojiangosaurus_multispinus_life_restoration.jpg",
+     "author": "Paleocolour",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -1149,6 +1556,7 @@
     "path": "public/assets/dinosaurs/compsognathus.webp",
     "url": "assets/dinosaurs/compsognathus.webp",
     "alt": "Compsognathus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): 全身骨格.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Compy.jpg",
@@ -1156,6 +1564,19 @@
      "author": "Zach Tirrell from Plymouth, USA",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/compsognathus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/compsognathus.webp",
+    "alt": "Rekonstruksi artistik Compsognathus (Compsognathus longipes) oleh Nobu Tamura ( http://spinops.blogspot.com ). Compsognathus longipes, a coelurosaur from the Late Jurassic of Europe, pencil drawing",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Compsognathus BW.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Compsognathus_BW.jpg",
+     "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+     "license": "CC BY 2.5",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
     }
    },
    "audio": {
@@ -1188,8 +1609,22 @@
     "path": "public/assets/dinosaurs/archaeopteryx.webp",
     "url": "assets/dinosaurs/archaeopteryx.webp",
     "alt": "Gambar Archaeopteryx (belum ada gambar yang tersedia)",
+    "jenis": "fosil",
     "status": "placeholder",
     "source": null
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/archaeopteryx.webp",
+    "url": "assets/dinosaurs/rekonstruksi/archaeopteryx.webp",
+    "alt": "Rekonstruksi artistik Archaeopteryx (Archaeopteryx lithographica) oleh NobuTamura http://paleoexhibit.blogspot.com/ http://spinops.blogspot.com/. Artist's restoration of Archaeopteryx following Carney's 2011 feather coloration study, indicating that at least some of the feathers on the animal were b",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Archaeopteryx NT.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_NT.jpg",
+     "author": "NobuTamura http://paleoexhibit.blogspot.com/ http://spinops.blogspot.com/",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
    },
    "audio": {
     "url": "assets/audio/archaeopteryx.mp3",
@@ -1221,8 +1656,22 @@
     "path": "public/assets/dinosaurs/anchiornis.webp",
     "url": "assets/dinosaurs/anchiornis.webp",
     "alt": "Gambar Anchiornis (belum ada gambar yang tersedia)",
+    "jenis": "fosil",
     "status": "placeholder",
     "source": null
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/anchiornis.webp",
+    "url": "assets/dinosaurs/rekonstruksi/anchiornis.webp",
+    "alt": "Rekonstruksi artistik Anchiornis (Anchiornis huxleyi) oleh Matt Martyniuk. Illustration of the basal troodontid Anchiornis huxleyi , by Matt Martyniuk. Digital. Colors based on the patterns recovered by Li et al. 2010.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Anchiornis martyniuk.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Anchiornis_martyniuk.png",
+     "author": "Matt Martyniuk",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
    },
    "audio": {
     "url": "assets/audio/anchiornis.mp3",
@@ -1254,11 +1703,25 @@
     "path": "public/assets/dinosaurs/torvosaurus.webp",
     "url": "assets/dinosaurs/torvosaurus.webp",
     "alt": "Torvosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Torvosaurus mounted cast, on display at the Museum of Ancient Life, Utah.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Torvosaurus Museum of Ancient Life 2.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Torvosaurus_Museum_of_Ancient_Life_2.jpg",
      "author": "Etemenanki3",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/torvosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/torvosaurus.webp",
+    "alt": "Rekonstruksi artistik Torvosaurus (Torvosaurus tanneri) oleh Fred Wierum. Torvosaurus tanneri Reconstruction cropped for use in navboxes, etc.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Torvosaurus tanneri Reconstruction (cropped).png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Torvosaurus_tanneri_Reconstruction_(cropped).png",
+     "author": "Fred Wierum",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -1293,6 +1756,7 @@
     "path": "public/assets/dinosaurs/camptosaurus.webp",
     "url": "assets/dinosaurs/camptosaurus.webp",
     "alt": "Camptosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): A whole-body skeleton of Camptosaurus in Japan.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Camptosaurus dispar skeleton.jpg",
@@ -1300,6 +1764,19 @@
      "author": "★Kumiko★",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/camptosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/camptosaurus.webp",
+    "alt": "Rekonstruksi artistik Camptosaurus (Camptosaurus dispar) oleh FunkMonk. Camptosaurus dispar restoration based on skeletal diagrams.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Camptosaurus.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Camptosaurus.jpg",
+     "author": "FunkMonk",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    },
    "audio": {
@@ -1332,11 +1809,25 @@
     "path": "public/assets/dinosaurs/dryosaurus.webp",
     "url": "assets/dinosaurs/dryosaurus.webp",
     "alt": "Dryosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal mount of Dryosaurus altus at the Beneski Museum of Natural History.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Dryosaurus altus Beneski.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dryosaurus_altus_Beneski.jpg",
      "author": "Jonathan Chen",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/dryosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/dryosaurus.webp",
+    "alt": "Rekonstruksi artistik Dryosaurus (Dryosaurus altus) oleh TotalDino. Dryosaurus altus is an ornithopod dinosaur with long slender legs and a long stiff tail for balance, suggesting it was a fast runner to escape predators. It had a horny beak with teeth in the back of its cheeks to process its herbiv",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Dryosaurus TD.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dryosaurus_TD.png",
+     "author": "TotalDino",
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
@@ -1371,6 +1862,7 @@
     "path": "public/assets/dinosaurs/europasaurus.webp",
     "url": "assets/dinosaurs/europasaurus.webp",
     "alt": "Europasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): fossil Europasaurus, Aathal Dinosaur Museum.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Europasaurus holgeri.jpg",
@@ -1378,6 +1870,19 @@
      "author": "Ghedoghedo",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/europasaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/europasaurus.webp",
+    "alt": "Rekonstruksi artistik Europasaurus (Europasaurus holgeri) oleh TotalDino. Europasaurus is an example of insular dwarfism, the tendency for large-bodied species to become smaller over the course of their evolution, when isolated such as in small islands. Originally thought to be juvenile individuals ",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Europasaurus TD.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Europasaurus_TD.png",
+     "author": "TotalDino",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -1410,6 +1915,7 @@
     "path": "public/assets/dinosaurs/miragaia.webp",
     "url": "assets/dinosaurs/miragaia.webp",
     "alt": "Miragaia: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mapa das Freguesias de Portugal",
+    "jenis": "lain",
     "status": "tersedia",
     "source": {
      "file": "File:LocalFregPorto-Miragaia.svg",
@@ -1417,6 +1923,19 @@
      "author": "By Rei-artur pt en Rei-artur blog",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/miragaia.webp",
+    "url": "assets/dinosaurs/rekonstruksi/miragaia.webp",
+    "alt": "Rekonstruksi artistik Miragaia (Miragaia longicollum) oleh Connor Ashbridge. Life reconstruction of Miragaia longicollum",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Miragaia longicollum.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Miragaia_longicollum.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -1444,6 +1963,7 @@
     "path": "public/assets/dinosaurs/dicraeosaurus.webp",
     "url": "assets/dinosaurs/dicraeosaurus.webp",
     "alt": "Dicraeosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dicraeosaurus skeleton at the Museum für Naturkunde, Berlin.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Dicraeosaurus Berlin.jpg",
@@ -1451,6 +1971,19 @@
      "author": "FunkMonk",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/dicraeosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/dicraeosaurus.webp",
+    "alt": "Rekonstruksi artistik Dicraeosaurus (Dicraeosaurus hansemanni) oleh The original uploader was ДиБгд at Russian Wikipedia .. Dicraeosaurus hansemanni",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Dicraeosaurus hansemanni22.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dicraeosaurus_hansemanni22.jpg",
+     "author": "The original uploader was ДиБгд at Russian Wikipedia .",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     }
    },
    "audio": {
@@ -1483,11 +2016,25 @@
     "path": "public/assets/dinosaurs/tyrannosaurus-rex.webp",
     "url": "assets/dinosaurs/tyrannosaurus-rex.webp",
     "alt": "Tyrannosaurus rex: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Tyrannosaurus rex holotype specimen at the Carnegie Museum of Natural History, Pittsburgh.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Tyrannosaurus Rex Holotype.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_Holotype.jpg",
      "author": "ScottRobertAnselmo",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/tyrannosaurus-rex.webp",
+    "url": "assets/dinosaurs/rekonstruksi/tyrannosaurus-rex.webp",
+    "alt": "Rekonstruksi artistik Tyrannosaurus rex (Tyrannosaurus rex) oleh Matt Martyniuk. Life restoration of Tyrannosaurus rex based on specimen AMNH 5027.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Tyrannosaurus rex mmartyniuk.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_mmartyniuk.png",
+     "author": "Matt Martyniuk",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
@@ -1522,6 +2069,7 @@
     "path": "public/assets/dinosaurs/triceratops.webp",
     "url": "assets/dinosaurs/triceratops.webp",
     "alt": "Triceratops: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Individual of a Triceratops herd on display in the Auckland Museum",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Triceratops herd AM.jpg",
@@ -1529,6 +2077,19 @@
      "author": "IJReid",
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/triceratops.webp",
+    "url": "assets/dinosaurs/rekonstruksi/triceratops.webp",
+    "alt": "Rekonstruksi artistik Triceratops (Triceratops horridus) oleh Connor Ashbridge. Triceratops horridus life reconstruction based on P 256878",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Triceratops horridus.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Triceratops_horridus.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -1561,6 +2122,7 @@
     "path": "public/assets/dinosaurs/velociraptor.webp",
     "url": "assets/dinosaurs/velociraptor.webp",
     "alt": "Velociraptor: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Velociraptor skeleton",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Velociraptor skeleton white background.jpg",
@@ -1568,6 +2130,19 @@
      "author": "Eduard Solà Vázquez",
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/velociraptor.webp",
+    "url": "assets/dinosaurs/rekonstruksi/velociraptor.webp",
+    "alt": "Rekonstruksi artistik Velociraptor (Velociraptor mongoliensis) oleh Fred Wierum. Artistic restoration of Velociraptor mongoliensis",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Velociraptor Restoration.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Velociraptor_Restoration.png",
+     "author": "Fred Wierum",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -1600,11 +2175,25 @@
     "path": "public/assets/dinosaurs/spinosaurus.webp",
     "url": "assets/dinosaurs/spinosaurus.webp",
     "alt": "Spinosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Cast of FSAC-KK-11888, currently classified as Spinosaurus , displayed in a swimming posture at the Field Museum of Natural History in Chicago, Illinois. The skeleton reflects the known fossil material as",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:FSAC-KK-11888.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:FSAC-KK-11888.jpg",
      "author": "3blindMies",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/spinosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/spinosaurus.webp",
+    "alt": "Rekonstruksi artistik Spinosaurus (Spinosaurus aegyptiacus) oleh Nobu Tamura. Life restoration of the African theropod dinosaur Spinosaurus fishing for the giant sawfish Onchopristis .",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Spinosaurus life restoration with Onchopristis.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Spinosaurus_life_restoration_with_Onchopristis.jpg",
+     "author": "Nobu Tamura",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -1639,6 +2228,7 @@
     "path": "public/assets/dinosaurs/carnotaurus.webp",
     "url": "assets/dinosaurs/carnotaurus.webp",
     "alt": "Carnotaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Carnotaurus in Chlupáč museum in Prague",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Carnotaurus, Chlupáč Museum, Prague-2.jpg",
@@ -1646,6 +2236,19 @@
      "author": "Carnotaurus, Chlupáč Museum, Prague-2.jpg : Czech Wikipedia user Packa derivative work: Hic et nunc",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/carnotaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/carnotaurus.webp",
+    "alt": "Rekonstruksi artistik Carnotaurus (Carnotaurus sastrei) oleh Fred Wierum. Life reconstruction of Carnotaurus sastrei taking a 2021 paper about the animal's skin impressions into account.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Carnotaurus Reconstruction (2022).png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Carnotaurus_Reconstruction_(2022).png",
+     "author": "Fred Wierum",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -1678,6 +2281,7 @@
     "path": "public/assets/dinosaurs/giganotosaurus.webp",
     "url": "assets/dinosaurs/giganotosaurus.webp",
     "alt": "Giganotosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Giganotosaurus skeleton mount at the Fernbank Museum of Natural History in Atlanta, Georgia.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Giganotosaurus at Fernbank.jpg",
@@ -1685,6 +2289,19 @@
      "author": "Jonathan Chen",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/giganotosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/giganotosaurus.webp",
+    "alt": "Rekonstruksi artistik Giganotosaurus (Giganotosaurus carolinii) oleh Nobu Tamura ( http://spinops.blogspot.com ). Giganotosaurus carolinii, a carcharodontosaurid from the Late Cretaceous of Argentina, pencil drawing, digital coloring. The proportions of the illustration have been modified to match t",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Giganotosaurus BW.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Giganotosaurus_BW.jpg",
+     "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+     "license": "CC BY 2.5",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
     }
    },
    "audio": {
@@ -1717,6 +2334,7 @@
     "path": "public/assets/dinosaurs/argentinosaurus.webp",
     "url": "assets/dinosaurs/argentinosaurus.webp",
     "alt": "Argentinosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Argentinosaurus huinculensis reconstruction at Museo Municipal Carmen Funes, Plaza Huincul, Neuquén, Argentina.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Argentinosaurus skeleton, PLoS ONE.png",
@@ -1724,6 +2342,19 @@
      "author": "William Irvin Sellers, Lee Margetts, Rodolfo Aníbal Coria, Phillip Lars Manning",
      "license": "CC BY 2.5",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/argentinosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/argentinosaurus.webp",
+    "alt": "Rekonstruksi artistik Argentinosaurus (Argentinosaurus huinculensis) oleh Nobu Tamura ( http://spinops.blogspot.com ). A hypothetical life restoration of Argentinosaurus huinculensis , a titanosaur from the Late Cretaceous of Argentina, pencil drawing, digital coloring • Based proportionally on skel",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Argentinosaurus BW.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_BW.jpg",
+     "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     }
    },
    "audio": {
@@ -1756,6 +2387,7 @@
     "path": "public/assets/dinosaurs/iguanodon.webp",
     "url": "assets/dinosaurs/iguanodon.webp",
     "alt": "Iguanodon: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Iguanodon de Bernissart (Iguanodon bernissartensis) présenté en position quadrupède, Institut Royal des Sciences naturelles de Belgique, Bruxelles",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Iguanodon de Bernissart IRSNB 01.JPG",
@@ -1763,6 +2395,19 @@
      "author": "Ben2",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/iguanodon.webp",
+    "url": "assets/dinosaurs/rekonstruksi/iguanodon.webp",
+    "alt": "Rekonstruksi artistik Iguanodon (Iguanodon bernissartensis) oleh Davide Bonadonna. Life restoration of Iguanodon bernissartensis in a quadrupedal pose.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Iguanodon bernissartensis (Davide Bonadonna, cropped).png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Iguanodon_bernissartensis_(Davide_Bonadonna,_cropped).png",
+     "author": "Davide Bonadonna",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -1795,6 +2440,7 @@
     "path": "public/assets/dinosaurs/ankylosaurus.webp",
     "url": "assets/dinosaurs/ankylosaurus.webp",
     "alt": "Ankylosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): An Ankylosaurus head (cast of specimen AMNH 5214), on display at the Museum of the Rockies in Bozeman, Montana. This is from a specimen collected in Custer County, Montana. The Ankylosauria were armored ",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Ankylosaur head - cast - Custer County Montana - Museum of the Rockies - 2013-07-08.jpg",
@@ -1802,6 +2448,19 @@
      "author": "Tim Evanson",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/ankylosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/ankylosaurus.webp",
+    "alt": "Rekonstruksi artistik Ankylosaurus (Ankylosaurus magniventris) oleh Emily Willoughby (e.deinonychus@gmail.com, http://emilywilloughby.com ). Simple drawing of Ankylosaurus magniventris , a North American Cretaceous ankylosaurid. Based on skeletal reconstruction in Paul 2010.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Ankylosaurus magniventris reconstruction.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Ankylosaurus_magniventris_reconstruction.png",
+     "author": "Emily Willoughby (e.deinonychus@gmail.com, http://emilywilloughby.com )",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    },
    "audio": {
@@ -1834,11 +2493,25 @@
     "path": "public/assets/dinosaurs/pachycephalosaurus.webp",
     "url": "assets/dinosaurs/pachycephalosaurus.webp",
     "alt": "Pachycephalosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Pachycephalosaurus wyomingensis \"Sandy\" specimen, Royal Ontario Museum",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Pachycephalosaurus wyomingensis ROM.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_wyomingensis_ROM.jpg",
      "author": "IJReid",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/pachycephalosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/pachycephalosaurus.webp",
+    "alt": "Rekonstruksi artistik Pachycephalosaurus (Pachycephalosaurus wyomingensis) oleh Fred Wierum. Reconstruction of Pachycephalosaurus wyomingensis based on the “Sandy” specimen.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Pachycephalosaurus Reconstruction.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_Reconstruction.jpg",
+     "author": "Fred Wierum",
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
@@ -1873,11 +2546,25 @@
     "path": "public/assets/dinosaurs/parasaurolophus.webp",
     "url": "assets/dinosaurs/parasaurolophus.webp",
     "alt": "Parasaurolophus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Photograph of Parasaurolophus fossil mount at the Field Museum of Natural History, Chicago, Illinois, 2017",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:FMNH Parasaurolophus fossil.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:FMNH_Parasaurolophus_fossil.jpg",
      "author": "Zissoudisctrucker",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/parasaurolophus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/parasaurolophus.webp",
+    "alt": "Rekonstruksi artistik Parasaurolophus (Parasaurolophus walkeri) oleh Connor Ashbridge. Life reconstruction of Parasaurolophus walkeri",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Life reconstruction of Parasaurolophus walkeri.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Parasaurolophus_walkeri.png",
+     "author": "Connor Ashbridge",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -1912,6 +2599,7 @@
     "path": "public/assets/dinosaurs/edmontosaurus.webp",
     "url": "assets/dinosaurs/edmontosaurus.webp",
     "alt": "Edmontosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Edmontosaurus in the Rocky Mountain Dinosaur Resource Center , Woodland Park, Colorado",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Edmontosaurus Family Clean.png",
@@ -1919,6 +2607,19 @@
      "author": "MCDinosaurhunter",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/edmontosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/edmontosaurus.webp",
+    "alt": "Rekonstruksi artistik Edmontosaurus (Edmontosaurus regalis) oleh Connor Ashbridge. Life reconstruction of Edmontosaurus regalis",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Life reconstruction of Edmontosaurus regalis.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Edmontosaurus_regalis.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -1951,6 +2652,7 @@
     "path": "public/assets/dinosaurs/maiasaura.webp",
     "url": "assets/dinosaurs/maiasaura.webp",
     "alt": "Maiasaura: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Maiasaura peeblesorum skeletal mount, Brussels Natural History museum (2009).",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Maiasaura skeleton.jpg",
@@ -1958,6 +2660,19 @@
      "author": "Meridas (Vladimír Socha)",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/maiasaura.webp",
+    "url": "assets/dinosaurs/rekonstruksi/maiasaura.webp",
+    "alt": "Rekonstruksi artistik Maiasaura (Maiasaura peeblesorum) oleh Nobu Tamura ( http://spinops.blogspot.com ). Maiasaura peeblesorum , a hadrosaur from the Late cretaceous of Montana, pencil drawing, digital coloring",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Maiasaura BW.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Maiasaura_BW.jpg",
+     "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     }
    },
    "audio": {
@@ -1990,6 +2705,7 @@
     "path": "public/assets/dinosaurs/corythosaurus.webp",
     "url": "assets/dinosaurs/corythosaurus.webp",
     "alt": "Corythosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): The \"Dinosaurs in Their Time\" exhibit at the Carnegie Museum of Natural History. Pictures from some of my free time during the Project Zero Perspectives conference (#PZPGH) in Pittsburg, Pennsylvania - ",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Carnegie Corythosaurus.jpg",
@@ -1997,6 +2713,19 @@
      "author": "James Tiffin Jr.",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/corythosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/corythosaurus.webp",
+    "alt": "Rekonstruksi artistik Corythosaurus (Corythosaurus casuarius) oleh Connor Ashbridge. Life reconstruction of Corythosaurus casuarius",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Life reconstruction of Corythosaurus casuarius.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Corythosaurus_casuarius.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -2029,6 +2758,7 @@
     "path": "public/assets/dinosaurs/gallimimus.webp",
     "url": "assets/dinosaurs/gallimimus.webp",
     "alt": "Gallimimus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Gallimimus bullatus in the Natural History Museum of London",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Gallimimus bullatus.001 - Natural History Museum of London.JPG",
@@ -2036,6 +2766,19 @@
      "author": "Fernando Losada Rodríguez",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/gallimimus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/gallimimus.webp",
+    "alt": "Rekonstruksi artistik Gallimimus (Gallimimus bullatus) oleh PaleoNeolitic. Life restoration of the large Late Cretaceous ornithomimid Gallimimus bullatus .",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Gallimimus Restoration.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Gallimimus_Restoration.png",
+     "author": "PaleoNeolitic",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -2068,6 +2811,7 @@
     "path": "public/assets/dinosaurs/therizinosaurus.webp",
     "url": "assets/dinosaurs/therizinosaurus.webp",
     "alt": "Therizinosaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): 2014-03-25 12.46.44",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Therizinosaurus arms.jpg",
@@ -2075,6 +2819,19 @@
      "author": "Yuya Tamai from Gifu, Japan",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/therizinosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/therizinosaurus.webp",
+    "alt": "Rekonstruksi artistik Therizinosaurus (Therizinosaurus cheloniformis) oleh PaleoNeolitic. Life restoration of the gigantic, Late Cretaceous therizinosaurid Therizinosaurus cheloniformis . Claws and arms based on holotype PIN 551-483 and specimens IGM 100/15 , 100/16 and 100/17 .",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Therizinosaurus Restoration.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_Restoration.png",
+     "author": "PaleoNeolitic",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -2107,6 +2864,7 @@
     "path": "public/assets/dinosaurs/oviraptor.webp",
     "url": "assets/dinosaurs/oviraptor.webp",
     "alt": "Oviraptor: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Title : The dinosaur book : the ruling reptiles and their relatives Identifier : bookruli00colb ( find matches ) Year : 1951 ( 1950s ) Authors : Colbert, Edwin H. (Edwin Harris), 1905-2001 ; Knight, Charles",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Oviraptor holotype.jpg",
@@ -2114,6 +2872,19 @@
      "author": "Internet Archive Book Images",
      "license": "Public domain",
      "licenseUrl": ""
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/oviraptor.webp",
+    "url": "assets/dinosaurs/rekonstruksi/oviraptor.webp",
+    "alt": "Rekonstruksi artistik Oviraptor (Oviraptor philoceratops) oleh PaleoNeolitic. Life restoration of the Late Cretaceous oviraptorid Oviraptor , from the Djadokhta Formation.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Oviraptor Restoration.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Oviraptor_Restoration.png",
+     "author": "PaleoNeolitic",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -2146,6 +2917,7 @@
     "path": "public/assets/dinosaurs/protoceratops.webp",
     "url": "assets/dinosaurs/protoceratops.webp",
     "alt": "Protoceratops: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Protoceratops andrewsi skeleton at Carnegie Museum of Natural History .",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Andrewsi.jpg",
@@ -2153,6 +2925,19 @@
      "author": "Tadek Kurpaski from London, Poland",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/protoceratops.webp",
+    "url": "assets/dinosaurs/rekonstruksi/protoceratops.webp",
+    "alt": "Rekonstruksi artistik Protoceratops (Protoceratops andrewsi) oleh PaleoNeolitic. Life restoration of the protoceratopsid Protoceratops andrewsi .",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Protoceratops andrewsi Restoration.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Protoceratops_andrewsi_Restoration.png",
+     "author": "PaleoNeolitic",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -2185,6 +2970,7 @@
     "path": "public/assets/dinosaurs/psittacosaurus.webp",
     "url": "assets/dinosaurs/psittacosaurus.webp",
     "alt": "Psittacosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): A Psittacosaurus skeleton cast in the permanent collection of The Children’s Museum of Indianapolis .",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:The Childrens Museum of Indianapolis - Psittacosaurus skeleton cast.jpg",
@@ -2192,6 +2978,19 @@
      "author": "Michelle Pemberton (tercantum pada kolom Credit di halaman berkas)",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/psittacosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/psittacosaurus.webp",
+    "alt": "Rekonstruksi artistik Psittacosaurus (Psittacosaurus mongoliensis) oleh Connor Ashbridge. Life reconstruction of Psittacosaurus mongoliensis",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Psittacosaurus mongoliensis.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Psittacosaurus_mongoliensis.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -2224,6 +3023,7 @@
     "path": "public/assets/dinosaurs/styracosaurus.webp",
     "url": "assets/dinosaurs/styracosaurus.webp",
     "alt": "Styracosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Holotype of Styracosaurus on display at Canadian Museum of Nature",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:StyracosaurCMN2.jpg",
@@ -2231,6 +3031,19 @@
      "author": "LittleLazyLass",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/styracosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/styracosaurus.webp",
+    "alt": "Rekonstruksi artistik Styracosaurus (Styracosaurus albertensis) oleh Connor Ashbridge. Life reconstruction of Styracosaurus albertensis",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Styracosaurus albertensis.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Styracosaurus_albertensis.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -2263,6 +3076,7 @@
     "path": "public/assets/dinosaurs/albertosaurus.webp",
     "url": "assets/dinosaurs/albertosaurus.webp",
     "alt": "Albertosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal cast of Albertosaurus sarcophagus on display at the Milwaukee Public Museum. Part of the Tyrannosaurs: Meet the Family traveling exhibit developed by The Australian Museum.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Albertosaurus sarcophagus cast.jpg",
@@ -2270,6 +3084,19 @@
      "author": "WehaveaTrex",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/albertosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/albertosaurus.webp",
+    "alt": "Rekonstruksi artistik Albertosaurus (Albertosaurus sarcophagus) oleh Connor Ashbridge. Life reconstruction of Albertosaurus sarcophagus",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Albertosaurus sarcophagus.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Albertosaurus_sarcophagus.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -2302,6 +3129,7 @@
     "path": "public/assets/dinosaurs/tarbosaurus.webp",
     "url": "assets/dinosaurs/tarbosaurus.webp",
     "alt": "Tarbosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dinosaur Mysteries Exhibit",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Tarbosaurus bataar mount - Dinosaur Mysteries exhibit.jpg",
@@ -2309,6 +3137,19 @@
      "author": "Lwilcoxson",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/tarbosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/tarbosaurus.webp",
+    "alt": "Rekonstruksi artistik Tarbosaurus (Tarbosaurus bataar) oleh PaleoNeolitic. Life restoration of the large Late Cretaceous tyrannosaurid Tarbosaurus bataar .",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Tarbosaurus Restoration.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Tarbosaurus_Restoration.png",
+     "author": "PaleoNeolitic",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -2341,6 +3182,7 @@
     "path": "public/assets/dinosaurs/baryonyx.webp",
     "url": "assets/dinosaurs/baryonyx.webp",
     "alt": "Baryonyx: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal mount of the spinosaurid species Baryonyx walkeri at the Giga Dinosaur Exhibition in the National Museum of Nature and Science, Tokyo.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Baryonyx walkeri mount NMNS.jpg",
@@ -2348,6 +3190,19 @@
      "author": "★Kumiko★",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/baryonyx.webp",
+    "url": "assets/dinosaurs/rekonstruksi/baryonyx.webp",
+    "alt": "Rekonstruksi artistik Baryonyx (Baryonyx walkeri) oleh Connor Ashbridge. Life reconstruction of Baryonyx walkeri",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Life reconstruction of Baryonyx walkeri.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Baryonyx_walkeri.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -2380,6 +3235,7 @@
     "path": "public/assets/dinosaurs/acrocanthosaurus.webp",
     "url": "assets/dinosaurs/acrocanthosaurus.webp",
     "alt": "Acrocanthosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mounted skeleton of Acrocanthosaurus specimen NCSM 14345 at North Carolina Museum of Natural Sciences",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Acrocanthosaurus skeleton (1).jpg",
@@ -2387,6 +3243,19 @@
      "author": "Famille Wielosz-Caron",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/acrocanthosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/acrocanthosaurus.webp",
+    "alt": "Rekonstruksi artistik Acrocanthosaurus (Acrocanthosaurus atokensis) oleh Mariolanzas. Restoration of Acrocanthosaurus. Mario Lanzas 2018",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Acrocanthosaurus restoration.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Acrocanthosaurus_restoration.jpg",
+     "author": "Mariolanzas",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -2419,6 +3288,7 @@
     "path": "public/assets/dinosaurs/carcharodontosaurus.webp",
     "url": "assets/dinosaurs/carcharodontosaurus.webp",
     "alt": "Carcharodontosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Science Museum - Carcharodontosaurus Skull - 2014",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Ultimate Dinosaurs Carcharodontosaurus.jpg",
@@ -2426,6 +3296,19 @@
      "author": "Matthew Deery",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/carcharodontosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/carcharodontosaurus.webp",
+    "alt": "Rekonstruksi artistik Carcharodontosaurus (Carcharodontosaurus saharicus) oleh Fred Wierum. Carcharodontosaurus reconstruction. Based on Giganotosaurus (Hartman) , with anatomy based on Sereno et al. (1996) .",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Carcharodontosaurus.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus.png",
+     "author": "Fred Wierum",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -2458,6 +3341,7 @@
     "path": "public/assets/dinosaurs/majungasaurus.webp",
     "url": "assets/dinosaurs/majungasaurus.webp",
     "alt": "Majungasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mounted skeleton (cast) of Majungasaurus crenatissimus , Stony Brook University.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Majungasaurus SBU right.jpg",
@@ -2465,6 +3349,19 @@
      "author": "Skye McDavid",
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/majungasaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/majungasaurus.webp",
+    "alt": "Rekonstruksi artistik Majungasaurus (Majungasaurus crenatissimus) oleh The original uploader was ДиБгд at Russian Wikipedia .. Majungasaurus crenatissimus reconstruction",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Majungasaurus DB.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Majungasaurus_DB.jpg",
+     "author": "The original uploader was ДиБгд at Russian Wikipedia .",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     }
    },
    "audio": {
@@ -2497,6 +3394,7 @@
     "path": "public/assets/dinosaurs/deinonychus.webp",
     "url": "assets/dinosaurs/deinonychus.webp",
     "alt": "Deinonychus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Deinonychus antirrhopus cast skeleton on display at the Field Museum in Chicago",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Deinonychus cast.jpg",
@@ -2504,6 +3402,19 @@
      "author": "AbstractionBlue",
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/deinonychus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/deinonychus.webp",
+    "alt": "Rekonstruksi artistik Deinonychus (Deinonychus antirrhopus) oleh Fred Wierum. Artistic restoration of Deinonychus antirrhopus",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Deinonychus Restoration.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Deinonychus_Restoration.png",
+     "author": "Fred Wierum",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -2536,11 +3447,25 @@
     "path": "public/assets/dinosaurs/utahraptor.webp",
     "url": "assets/dinosaurs/utahraptor.webp",
     "alt": "Utahraptor: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): 1801-46 Utahraptor skeleton BYU's Museum of Paleontology displays a Utahraptor skeleton cast from bones in the BYU collection. January 26, 2018 Photo Illustration by Jaren Wilkey/BYU photo@byu.edu (801)422",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:BYU Utahraptor skeletal mount.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:BYU_Utahraptor_skeletal_mount.jpg",
      "author": "Jaren Wilkey",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/utahraptor.webp",
+    "url": "assets/dinosaurs/rekonstruksi/utahraptor.webp",
+    "alt": "Rekonstruksi artistik Utahraptor (Utahraptor ostrommaysorum) oleh Fred Wierum. Artistic restoration of Utahraptor ostrommaysorum",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Utahraptor Restoration.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Utahraptor_Restoration.png",
+     "author": "Fred Wierum",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -2575,6 +3500,7 @@
     "path": "public/assets/dinosaurs/troodon.webp",
     "url": "assets/dinosaurs/troodon.webp",
     "alt": "Troodon: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): The mount of Troodon formosus on display at the Museum of the Rockies",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Troodon MOR full.png",
@@ -2582,6 +3508,19 @@
      "author": "Montanoceratops",
      "license": "CC0",
      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/troodon.webp",
+    "url": "assets/dinosaurs/rekonstruksi/troodon.webp",
+    "alt": "Rekonstruksi artistik Troodon (Troodon formosus) oleh ABelov2014. Three Troodon formosus .",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Troodon at night.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Troodon_at_night.jpg",
+     "author": "ABelov2014",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     }
    },
    "audio": {
@@ -2614,6 +3553,7 @@
     "path": "public/assets/dinosaurs/microraptor.webp",
     "url": "assets/dinosaurs/microraptor.webp",
     "alt": "Microraptor: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): The holotype of Microraptor gui , IVPP V 13352 under normal light. This shows the preserved feathers (white arrow) and the 'halo' around the specimen where they appear to be absent (black arrows). Scale b",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Microraptor gui holotype.png",
@@ -2621,6 +3561,19 @@
      "author": "David W. E. Hone, Helmut Tischlinger, Xing Xu, Fucheng Zhang",
      "license": "CC BY 2.5",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/microraptor.webp",
+    "url": "assets/dinosaurs/rekonstruksi/microraptor.webp",
+    "alt": "Rekonstruksi artistik Microraptor (Microraptor gui) oleh Fred Wierum. Microraptor gui reconstruction cropped for use in navboxes, etc.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Microraptor Restoration (cropped).png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Microraptor_Restoration_(cropped).png",
+     "author": "Fred Wierum",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -2653,6 +3606,7 @@
     "path": "public/assets/dinosaurs/sinosauropteryx.webp",
     "url": "assets/dinosaurs/sinosauropteryx.webp",
     "alt": "Sinosauropteryx: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Sinosauropteryx fossil, from our trip to Hohhot, Inner Mongolia, China for National Day Holiday 2007. This is the Inner Mongolia Museum, the biggest museum in the region.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Sinosauropteryxfossil.jpg",
@@ -2661,6 +3615,20 @@
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/sinosauropteryx.webp",
+    "url": "assets/dinosaurs/rekonstruksi/sinosauropteryx.webp",
+    "alt": "Rekonstruksi artistik Sinosauropteryx (Sinosauropteryx prima) oleh No machine-readable author provided. Dinoguy2 assumed (based on copyright claims).. Digital illustration of the coelurosaurian dinosaur Sinosauropteryx prima , based on the holotype specimen. Coloration and pattern follows Zhang et a",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Sinosauropteryx mmartyniuk solosml.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Sinosauropteryx_mmartyniuk_solosml.png",
+     "author": "No machine-readable author provided. Dinoguy2 assumed (based on copyright claims).",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang."
    },
    "audio": {
     "url": "assets/audio/sinosauropteryx.mp3",
@@ -2692,6 +3660,7 @@
     "path": "public/assets/dinosaurs/euoplocephalus.webp",
     "url": "assets/dinosaurs/euoplocephalus.webp",
     "alt": "Euoplocephalus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Restoration of ankylosaurid dinosaur. Postcrania based mostly on type specimen of Scolosaurus cutleri , after Carpenter, 1982 [1] . Pencil drawing, digital coloring.",
+    "jenis": "rekonstruksi",
     "status": "tersedia",
     "source": {
      "file": "File:Euoplocephalus BW.jpg",
@@ -2701,6 +3670,7 @@
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     }
    },
+   "rekonstruksi": null,
    "audio": {
     "url": "assets/audio/euoplocephalus.mp3",
     "status": "placeholder",
@@ -2731,6 +3701,7 @@
     "path": "public/assets/dinosaurs/edmontonia.webp",
     "url": "assets/dinosaurs/edmontonia.webp",
     "alt": "Edmontonia: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): DSC_0115",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Edmontonia half.jpg",
@@ -2738,6 +3709,19 @@
      "author": "Shriram Rajagopalan from Vancouver, Canada",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/edmontonia.webp",
+    "url": "assets/dinosaurs/rekonstruksi/edmontonia.webp",
+    "alt": "Rekonstruksi artistik Edmontonia (Edmontonia rugosidens) oleh E.M. Fulda. Edmontonia",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Edmontonia restoration.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Edmontonia_restoration.jpg",
+     "author": "E.M. Fulda",
+     "license": "Public domain",
+     "licenseUrl": ""
     }
    },
    "audio": {
@@ -2770,6 +3754,7 @@
     "path": "public/assets/dinosaurs/sauropelta.webp",
     "url": "assets/dinosaurs/sauropelta.webp",
     "alt": "Sauropelta: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Sauropelta (shielded reptile)",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Sauropelta.jpg",
@@ -2777,6 +3762,19 @@
      "author": "Ryan Somma",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/sauropelta.webp",
+    "url": "assets/dinosaurs/rekonstruksi/sauropelta.webp",
+    "alt": "Rekonstruksi artistik Sauropelta (Sauropelta edwardsorum) oleh Emily Willoughby. Simple reconstruction of Sauropelta edwardsorum , an early Cretaceous North American nodosaurid dinosaur.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Sauropelta reconstruction.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Sauropelta_reconstruction.png",
+     "author": "Emily Willoughby",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    },
    "audio": {
@@ -2809,8 +3807,23 @@
     "path": "public/assets/dinosaurs/minmi.webp",
     "url": "assets/dinosaurs/minmi.webp",
     "alt": "Gambar Minmi (belum ada gambar yang tersedia)",
+    "jenis": "fosil",
     "status": "placeholder",
     "source": null
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/minmi.webp",
+    "url": "assets/dinosaurs/rekonstruksi/minmi.webp",
+    "alt": "Rekonstruksi artistik Minmi (Minmi paravertebra) oleh Mariana Ruiz LadyofHats. Ilustration of a Minmi paravertebra (mainly based on a specimen now referred to Kunbarrasaurus ). As Minmi is known from very fragmentary remains, and because this restoration does not match Kunbarrasaurus entirely, it ca",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Minmi paravertebra dinosauria.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Minmi_paravertebra_dinosauria.png",
+     "author": "Mariana Ruiz LadyofHats",
+     "license": "Public domain",
+     "licenseUrl": ""
+    },
+    "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang/spesulatif."
    },
    "audio": {
     "url": "assets/audio/minmi.mp3",
@@ -2842,6 +3855,7 @@
     "path": "public/assets/dinosaurs/muttaburrasaurus.webp",
     "url": "assets/dinosaurs/muttaburrasaurus.webp",
     "alt": "Muttaburrasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Muttaburrasaurus The plants, animals and climate of the Australian continent have changed dramatically over long periods of time. Imagine this giant creature roaming the luxuriant wet forests that co",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Muttaburrasaurus mount.jpg",
@@ -2849,6 +3863,19 @@
      "author": "SandwichCafe",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/muttaburrasaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/muttaburrasaurus.webp",
+    "alt": "Rekonstruksi artistik Muttaburrasaurus (Muttaburrasaurus langdoni) oleh Connor Ashbridge. Life reconstruction of Muttaburrasaurus langdoni",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Muttaburrasaurus langdoni.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Muttaburrasaurus_langdoni.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -2881,8 +3908,22 @@
     "path": "public/assets/dinosaurs/leaellynasaura.webp",
     "url": "assets/dinosaurs/leaellynasaura.webp",
     "alt": "Gambar Leaellynasaura (belum ada gambar yang tersedia)",
+    "jenis": "fosil",
     "status": "placeholder",
     "source": null
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/leaellynasaura.webp",
+    "url": "assets/dinosaurs/rekonstruksi/leaellynasaura.webp",
+    "alt": "Rekonstruksi artistik Leaellynasaura (Leaellynasaura amicagraphica) oleh PaleoEquii. Many tail vertebrae have been found in the region, that may be assigned to Leaellynasaura in the future. As of now, it’s neither correct nor incorrect to give the animal a tail this long.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Leaellynasaura reconstruction.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Leaellynasaura_reconstruction.png",
+     "author": "PaleoEquii",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
    },
    "audio": {
     "url": "assets/audio/leaellynasaura.mp3",
@@ -2914,11 +3955,25 @@
     "path": "public/assets/dinosaurs/patagotitan.webp",
     "url": "assets/dinosaurs/patagotitan.webp",
     "alt": "Patagotitan: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Image of the Titanosaur, Patagotitan, skeleton cast on display at the Field Museum of Natural History, Chicago, IL.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:FMNH Patagotitan.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:FMNH_Patagotitan.jpg",
      "author": "Zissoudisctrucker",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/patagotitan.webp",
+    "url": "assets/dinosaurs/rekonstruksi/patagotitan.webp",
+    "alt": "Rekonstruksi artistik Patagotitan (Patagotitan mayorum) oleh PaleoEquii. A reconstruction of two Patagotitan at dawn.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Patagotitan at dawn.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Patagotitan_at_dawn.png",
+     "author": "PaleoEquii",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -2953,11 +4008,25 @@
     "path": "public/assets/dinosaurs/dreadnoughtus.webp",
     "url": "assets/dinosaurs/dreadnoughtus.webp",
     "alt": "Dreadnoughtus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal reconstruction of Dreadnoughtus schrani. Human silhouette is Gunnar Bivens.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Dreadnoughtus schrani Multiview Skeletal.png",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dreadnoughtus_schrani_Multiview_Skeletal.png",
      "author": "Gunnar Bivens",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/dreadnoughtus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/dreadnoughtus.webp",
+    "alt": "Rekonstruksi artistik Dreadnoughtus (Dreadnoughtus schrani) oleh Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/. Life reconstruction of Dreadnoughtus schrani",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Dreadnoughtus NT small.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dreadnoughtus_NT_small.jpg",
+     "author": "Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -2992,6 +4061,7 @@
     "path": "public/assets/dinosaurs/saltasaurus.webp",
     "url": "assets/dinosaurs/saltasaurus.webp",
     "alt": "Saltasaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Saltasaurus (which means \"lizard from Salta\") was a sauropod dinosaur of the Late Cretaceous Period. Relatively small among sauropods, though still massive by human standards, it was characterized by a",
+    "jenis": "rekonstruksi",
     "status": "tersedia",
     "source": {
      "file": "File:Saltasaurus dinosaur.png",
@@ -3001,6 +4071,7 @@
      "licenseUrl": ""
     }
    },
+   "rekonstruksi": null,
    "audio": {
     "url": "assets/audio/saltasaurus.mp3",
     "status": "placeholder",
@@ -3031,6 +4102,7 @@
     "path": "public/assets/dinosaurs/rapetosaurus.webp",
     "url": "assets/dinosaurs/rapetosaurus.webp",
     "alt": "Rapetosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Rapetosaurus skeleton on display at the Field Museum of Natural History, Chicago, IL",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:FMNH Rapetosaurus.jpg",
@@ -3038,6 +4110,19 @@
      "author": "Zissoudisctrucker",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/rapetosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/rapetosaurus.webp",
+    "alt": "Rekonstruksi artistik Rapetosaurus (Rapetosaurus krausei) oleh Nobu Tamura ( http://spinops.blogspot.com ). Rapetosaurus krausei , a titanosaur from the Late Cretaceous of Madagascar, pencil drawing, digital coloring",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Rapetosaurus BW.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Rapetosaurus_BW.jpg",
+     "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     }
    },
    "audio": {
@@ -3065,6 +4150,7 @@
     "path": "public/assets/dinosaurs/nigersaurus.webp",
     "url": "assets/dinosaurs/nigersaurus.webp",
     "alt": "Nigersaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Nigersaurus - 01 (possibly National Museum of Nature and Science, Tokyo)",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Nigersaurus mount.jpg",
@@ -3072,6 +4158,19 @@
      "author": "Kabacchi",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/nigersaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/nigersaurus.webp",
+    "alt": "Rekonstruksi artistik Nigersaurus (Nigersaurus taqueti) oleh Nobu Tamura. Nigersaurus taqueti , a sauropod from the Early Cretaceous of Niger, after description by Sereno et al., 2007, pencil drawing, digital coloring",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Nigersaurus BW.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Nigersaurus_BW.jpg",
+     "author": "Nobu Tamura",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     }
    },
    "audio": {
@@ -3104,6 +4203,7 @@
     "path": "public/assets/dinosaurs/amargasaurus.webp",
     "url": "assets/dinosaurs/amargasaurus.webp",
     "alt": "Amargasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): historická budova Národního muzea v Praze - západní dvorana s proskleným stropem a kostrou dinosaura / historic building of the National Museum in Prague - West hall with glass ceiling and dinosaur skele",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Amargasaurus in Prague National Museum.jpg",
@@ -3111,6 +4211,19 @@
      "author": "Jan Helebrant",
      "license": "CC0",
      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/amargasaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/amargasaurus.webp",
+    "alt": "Rekonstruksi artistik Amargasaurus (Amargasaurus cazaui) oleh Fred Wierum. Artistic reconstruction of a pair of Amargasaurus cazaui displaying to one another",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Amargasaurus Reconstruction Fred Wierum.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Amargasaurus_Reconstruction_Fred_Wierum.png",
+     "author": "Fred Wierum",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -3143,6 +4256,7 @@
     "path": "public/assets/dinosaurs/alamosaurus.webp",
     "url": "assets/dinosaurs/alamosaurus.webp",
     "alt": "Alamosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Alamosaurus sanjuanensis holotype scapula.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Alamosaurus.jpg",
@@ -3150,6 +4264,19 @@
      "author": "Charles W. Gilmore",
      "license": "Public domain",
      "licenseUrl": ""
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/alamosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/alamosaurus.webp",
+    "alt": "Rekonstruksi artistik Alamosaurus (Alamosaurus sanjuanensis) oleh Alamotitan. Hypothetical restoration of Alamosaurus sanjuanensis , based on Scott Hartman's skeletal restoration [1] with speculative quills and hypothetical osteoderms' position and osteoderms' layout loosely based on this interpreta",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Alamosaurus-sanjuanensis.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Alamosaurus-sanjuanensis.jpg",
+     "author": "Alamotitan",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -3182,6 +4309,7 @@
     "path": "public/assets/dinosaurs/tenontosaurus.webp",
     "url": "assets/dinosaurs/tenontosaurus.webp",
     "alt": "Tenontosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Reconstructed skeleton of Tenontosaurus , from the Cloverly Formation.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Perot Museum Tenontosaurus.jpg",
@@ -3189,6 +4317,19 @@
      "author": "Rodney",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/tenontosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/tenontosaurus.webp",
+    "alt": "Rekonstruksi artistik Tenontosaurus (Tenontosaurus tilletti) oleh Connor Ashbridge. Life reconstruction of Tenontosaurus tilletti",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Tenontosaurus tilletti.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Tenontosaurus_tilletti.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -3221,6 +4362,7 @@
     "path": "public/assets/dinosaurs/hypsilophodon.webp",
     "url": "assets/dinosaurs/hypsilophodon.webp",
     "alt": "Hypsilophodon: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Replica of Hypsilophodon at Brussels",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:HypsilophodonBrussels.jpg",
@@ -3228,6 +4370,19 @@
      "author": "MWAK",
      "license": "Public domain",
      "licenseUrl": ""
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/hypsilophodon.webp",
+    "url": "assets/dinosaurs/rekonstruksi/hypsilophodon.webp",
+    "alt": "Rekonstruksi artistik Hypsilophodon (Hypsilophodon foxii) oleh User:ArthurWeasley. Hypsilophodon , pencil drawing",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Hypsilophodon.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Hypsilophodon.jpg",
+     "author": "User:ArthurWeasley",
+     "license": "CC BY 2.5",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
     }
    },
    "audio": {
@@ -3260,11 +4415,25 @@
     "path": "public/assets/dinosaurs/ouranosaurus.webp",
     "url": "assets/dinosaurs/ouranosaurus.webp",
     "alt": "Ouranosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): MSNVE 3714, Ouranosaurus nigeriensis. The mounted specimen as exhibited today at the MSNVE. For scale, the right femur is 920 mm long.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Ouranosaurus MSNVE 3714.png",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ouranosaurus_MSNVE_3714.png",
      "author": "Filippo Bertozzo​​, Fabio Marco Dalla Vecchia​, Matteo Fabbri",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/ouranosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/ouranosaurus.webp",
+    "alt": "Rekonstruksi artistik Ouranosaurus (Ouranosaurus nigeriensis) oleh Connor Ashbridge. Life reconstruction of Ouranosaurus nigeriensis",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Ouranosaurus nigeriensis.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Ouranosaurus_nigeriensis.png",
+     "author": "Connor Ashbridge",
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
@@ -3299,11 +4468,25 @@
     "path": "public/assets/dinosaurs/gigantoraptor.webp",
     "url": "assets/dinosaurs/gigantoraptor.webp",
     "alt": "Gigantoraptor: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal mount of Gigantoraptor erlianensis on display at the Baoding Natural History Museum.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Gigantoraptor - Baoding.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gigantoraptor_-_Baoding.jpg",
      "author": "Jonathan Chen",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/gigantoraptor.webp",
+    "url": "assets/dinosaurs/rekonstruksi/gigantoraptor.webp",
+    "alt": "Rekonstruksi artistik Gigantoraptor (Gigantoraptor erlianensis) oleh PaleoNeolitic. Life restoration of the giant Late Cretaceous Gigantoraptor erlianensis , based on the holotype specimen.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Gigantoraptor Restoration.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Gigantoraptor_Restoration.png",
+     "author": "PaleoNeolitic",
      "license": "CC BY 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
@@ -3338,6 +4521,7 @@
     "path": "public/assets/dinosaurs/yutyrannus.webp",
     "url": "assets/dinosaurs/yutyrannus.webp",
     "alt": "Yutyrannus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dino Kingdom 2012",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Laika ac Dino Kingdom 2012 (7882288828).jpg",
@@ -3345,6 +4529,19 @@
      "author": "Laika ac from USA",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/yutyrannus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/yutyrannus.webp",
+    "alt": "Rekonstruksi artistik Yutyrannus (Yutyrannus huali) oleh Tomopteryx. Life reconstruction of Yutyrannus huali (Tom Parker, 2016).",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Yutyrannus huali.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Yutyrannus_huali.png",
+     "author": "Tomopteryx",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -3377,6 +4574,7 @@
     "path": "public/assets/dinosaurs/deinocheirus.webp",
     "url": "assets/dinosaurs/deinocheirus.webp",
     "alt": "Deinocheirus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dinosaur skeleton.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Deinocheirus mount.jpg",
@@ -3384,6 +4582,19 @@
      "author": "ケラトプスユウタ",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/deinocheirus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/deinocheirus.webp",
+    "alt": "Rekonstruksi artistik Deinocheirus (Deinocheirus mirificus) oleh PaleoNeolitic. Life restoration of the giant Late Cretaceous ornithomimosaur Deinocheirus mirificus .",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Deinocheirus Restoration.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Deinocheirus_Restoration.png",
+     "author": "PaleoNeolitic",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -3416,6 +4627,7 @@
     "path": "public/assets/dinosaurs/pachyrhinosaurus.webp",
     "url": "assets/dinosaurs/pachyrhinosaurus.webp",
     "alt": "Pachyrhinosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Pachyrhinosaurus skeletal mount. On display at the Royal Tyrrell Museum, Alberta.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Pachyrhinosaurus Royal Tyrrell 1.jpg",
@@ -3423,6 +4635,19 @@
      "author": "Etemenanki3",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/pachyrhinosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/pachyrhinosaurus.webp",
+    "alt": "Rekonstruksi artistik Pachyrhinosaurus (Pachyrhinosaurus lakustai) oleh Connor Ashbridge. Life reconstruction of Pachyrhinosaurus canadensis",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Pachyrhinosaurus canadensis.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Pachyrhinosaurus_canadensis.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -3455,6 +4680,7 @@
     "path": "public/assets/dinosaurs/chasmosaurus.webp",
     "url": "assets/dinosaurs/chasmosaurus.webp",
     "alt": "Chasmosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Chasmosaurus on display at the Royal Ontario Museum.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:ChasmosaurusROM.JPG",
@@ -3463,6 +4689,20 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/chasmosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/chasmosaurus.webp",
+    "alt": "Rekonstruksi artistik Chasmosaurus (Chasmosaurus belli) oleh Nobu Tamura ( http://spinops.blogspot.com ). Chasmosaurus belli , a ceratopsian from the Late Cretaceous of North America, pencil drawing, digital coloring",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Chasmosaurus BW.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Chasmosaurus_BW.jpg",
+     "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang."
    },
    "audio": {
     "url": "assets/audio/chasmosaurus.mp3",
@@ -3494,6 +4734,7 @@
     "path": "public/assets/dinosaurs/stegoceras.webp",
     "url": "assets/dinosaurs/stegoceras.webp",
     "alt": "Stegoceras: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Royal Tyrrell Museum Stegoceras",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Royal Tyrrell Museum Stegoceras.jpg",
@@ -3501,6 +4742,19 @@
      "author": "Cherrysweetdeal",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/stegoceras.webp",
+    "url": "assets/dinosaurs/rekonstruksi/stegoceras.webp",
+    "alt": "Rekonstruksi artistik Stegoceras (Stegoceras validum) oleh FunkMonk. Stegoceras validum life restoration. Proportions based on a skeletal reconstruction by Scott Hartman [1] and photos of the skull. The integument is based on that of some other small ornithischian dinosaurs.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Stegoceras validum.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Stegoceras_validum.jpg",
+     "author": "FunkMonk",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -3533,6 +4787,7 @@
     "path": "public/assets/dinosaurs/shantungosaurus.webp",
     "url": "assets/dinosaurs/shantungosaurus.webp",
     "alt": "Shantungosaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dino Kingdom 2012",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Laika ac Dino Kingdom 2012 (7882291466).jpg",
@@ -3540,6 +4795,19 @@
      "author": "Laika ac from USA",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/shantungosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/shantungosaurus.webp",
+    "alt": "Rekonstruksi artistik Shantungosaurus (Shantungosaurus giganteus) oleh Connor Ashbridge. Life reconstruction of Shantungosaurus giganteus",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Shantungosaurus giganteus.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Shantungosaurus_giganteus.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -3572,11 +4840,25 @@
     "path": "public/assets/dinosaurs/suchomimus.webp",
     "url": "assets/dinosaurs/suchomimus.webp",
     "alt": "Suchomimus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Suchomimus skeleton mounted at the Children's Museum of Chicago. This is the updated display for the 2018 renovation.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:CCM Suchomimus 2018.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:CCM_Suchomimus_2018.jpg",
      "author": "Zissoudisctrucker",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/suchomimus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/suchomimus.webp",
+    "alt": "Rekonstruksi artistik Suchomimus (Suchomimus tenerensis) oleh Connor Ashbridge. Life reconstruction of Suchomimus tenerensis",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Life reconstruction of Suchomimus tenerensis.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Suchomimus_tenerensis.png",
+     "author": "Connor Ashbridge",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -3611,6 +4893,7 @@
     "path": "public/assets/dinosaurs/gorgosaurus.webp",
     "url": "assets/dinosaurs/gorgosaurus.webp",
     "alt": "Gorgosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Cast of Gorgosaurus specimen ROM 1247 (sometimes labelled as Albertosaurus ) at the Royal Tyrrell Museum.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Drumheller 150.jpg",
@@ -3618,6 +4901,19 @@
      "author": "Sebastian Bergmann from Siegburg, Germany",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/gorgosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/gorgosaurus.webp",
+    "alt": "Rekonstruksi artistik Gorgosaurus (Gorgosaurus libratus) oleh Leoomas. Life reconstruction of Gorgosaurus libratus",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Gorgosaurus 2022 Life Reconstruction.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Gorgosaurus_2022_Life_Reconstruction.png",
+     "author": "Leoomas",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -3650,6 +4946,7 @@
     "path": "public/assets/dinosaurs/daspletosaurus.webp",
     "url": "assets/dinosaurs/daspletosaurus.webp",
     "alt": "Daspletosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeletal cast of Daspletosaurus torosus on display at the Milwaukee Public Museum. Part of the Tyrannosaurs: Meet the Family traveling exhibit developed by The Australian Museum.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Daspletosaurus torosus.jpg",
@@ -3657,6 +4954,19 @@
      "author": "WehaveaTrex",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/daspletosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/daspletosaurus.webp",
+    "alt": "Rekonstruksi artistik Daspletosaurus (Daspletosaurus torosus) oleh Steveoc 86 at English Wikipedia. Daspletosaurus torosus restoration, • Based proportionally on a Gregory Paul skeletal reconstruction in Tyrannosaurus Rex, the Tyrant King by Peter Larson and Kenneth Carpenter (2008). [ 1 ] • A few S",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Daspletosaurus torosus steveoc flipped.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Daspletosaurus_torosus_steveoc_flipped.jpg",
+     "author": "Steveoc 86 at English Wikipedia",
+     "license": "CC BY-SA 2.5",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
     }
    },
    "audio": {
@@ -3689,6 +4999,7 @@
     "path": "public/assets/dinosaurs/ornithomimus.webp",
     "url": "assets/dinosaurs/ornithomimus.webp",
     "alt": "Ornithomimus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Cast skeleton of an Ornithomimus edmontonicus (ROM 851) on display at the Royal Ontario Museum.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:OrnithomimusROM.JPG",
@@ -3696,6 +5007,19 @@
      "author": "Eduard Solà",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/ornithomimus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/ornithomimus.webp",
+    "alt": "Rekonstruksi artistik Ornithomimus (Ornithomimus edmonticus) oleh TotalDino. Ornithomimus was a swift bipedal theropod which superficially resembled an ostrich. Several specimens have been found preserving evidence of feathers, and it was equipped with a small toothless beak that may indicate an omn",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Ornithomimus TD.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Ornithomimus_TD.png",
+     "author": "TotalDino",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -3728,6 +5052,7 @@
     "path": "public/assets/dinosaurs/citipati.webp",
     "url": "assets/dinosaurs/citipati.webp",
     "alt": "Citipati: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): The \"Big Mama\" Citipati osmolskae skeleton (IGM 100/979) on display at the American Museum of Natural History.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Citipati AMNH.jpg",
@@ -3735,6 +5060,19 @@
      "author": "Jonathan Chen",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/citipati.webp",
+    "url": "assets/dinosaurs/rekonstruksi/citipati.webp",
+    "alt": "Rekonstruksi artistik Citipati (Citipati osmolskae) oleh PaleoNeolitic. Life restoration of the large oviraptorid Citipati osmolskae from the Djadokhta Formation.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Citipati osmolskae Restoration.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Citipati_osmolskae_Restoration.png",
+     "author": "PaleoNeolitic",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -3767,6 +5105,7 @@
     "path": "public/assets/dinosaurs/australovenator.webp",
     "url": "assets/dinosaurs/australovenator.webp",
     "alt": "Australovenator: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Restoration of the skeleton, Age of Dinosaur Museum, Winton, Australia",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Banjo Australovenator.jpg",
@@ -3774,6 +5113,19 @@
      "author": "Talisen",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/australovenator.webp",
+    "url": "assets/dinosaurs/rekonstruksi/australovenator.webp",
+    "alt": "Rekonstruksi artistik Australovenator (Australovenator wintonensis) oleh PaleoEquii. A restoration of Australovenator wintonensis, Early Cretaceous theropod of Australia. It fed on ornithischians like Muttaburrasaurus and Minmi.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Australovenator reconstruction.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Australovenator_reconstruction.jpg",
+     "author": "PaleoEquii",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -3806,6 +5158,7 @@
     "path": "public/assets/dinosaurs/centrosaurus.webp",
     "url": "assets/dinosaurs/centrosaurus.webp",
     "alt": "Centrosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Centrosaurus apertus specimen ROM 767. Exhibit in the Royal Ontario Museum, Toronto, Ontario, Canada. This exhibit is old enough so that it is in the public domain, and photography was permitted in the m",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Centrosaurus apertus skull and jaws, Dinosaur Provincial Park, Alberta, Canada, Late Cretaceous - Royal Ontario Museum - DSC00078.JPG",
@@ -3813,6 +5166,19 @@
      "author": "Daderot",
      "license": "CC0",
      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/centrosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/centrosaurus.webp",
+    "alt": "Rekonstruksi artistik Centrosaurus (Centrosaurus apertus) oleh Fred Wierum. Centrosaurus reconstruction",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Centrosaurus.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Centrosaurus.png",
+     "author": "Fred Wierum",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -3845,11 +5211,25 @@
     "path": "public/assets/dinosaurs/eoraptor.webp",
     "url": "assets/dinosaurs/eoraptor.webp",
     "alt": "Eoraptor: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Eoraptor Lunensis, exhibition National Museum of Natural History of Chile.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Eoraptor Lunensis 20250105.jpg",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Eoraptor_Lunensis_20250105.jpg",
      "author": "Rjcastillo",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/eoraptor.webp",
+    "url": "assets/dinosaurs/rekonstruksi/eoraptor.webp",
+    "alt": "Rekonstruksi artistik Eoraptor (Eoraptor lunensis) oleh Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://paleoexhibit.blogspot.com/. Life reconstruction of Eoraptor lunensis",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Eoraptor NT small.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Eoraptor_NT_small.jpg",
+     "author": "Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://paleoexhibit.blogspot.com/",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -3884,6 +5264,7 @@
     "path": "public/assets/dinosaurs/herrerasaurus.webp",
     "url": "assets/dinosaurs/herrerasaurus.webp",
     "alt": "Herrerasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Skeleton of Herrerasaurus",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Herrerasaurus skeleton.jpg",
@@ -3891,6 +5272,19 @@
      "author": "★Kumiko★",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/herrerasaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/herrerasaurus.webp",
+    "alt": "Rekonstruksi artistik Herrerasaurus (Herrerasaurus ischigualastensis) oleh Fred Wierum. Scientific Reconstruction of Herrerasaurus ischigualastensis",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Herrerasaurus ischigualastensis Illustration.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_ischigualastensis_Illustration.jpg",
+     "author": "Fred Wierum",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -3923,6 +5317,7 @@
     "path": "public/assets/dinosaurs/staurikosaurus.webp",
     "url": "assets/dinosaurs/staurikosaurus.webp",
     "alt": "Staurikosaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Staurikosaurus - 01",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Staurikosaurus pricei.jpg",
@@ -3930,6 +5325,19 @@
      "author": "Kabacchi",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/staurikosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/staurikosaurus.webp",
+    "alt": "Rekonstruksi artistik Staurikosaurus (Staurikosaurus pricei) oleh Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://paleoexhibit.blogspot.com/. Restoration of Staurikosaurus pricei",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Staurikosaurus new NT.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Staurikosaurus_new_NT.jpg",
+     "author": "Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://paleoexhibit.blogspot.com/",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -3962,6 +5370,7 @@
     "path": "public/assets/dinosaurs/eodromaeus.webp",
     "url": "assets/dinosaurs/eodromaeus.webp",
     "alt": "Eodromaeus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): ヘレラサウルス（ヘルレラ）と並ぶ最古級の獣脚類。発見当初はエオラプトルに分類されていた。",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Eodromaeus in Japan.jpg",
@@ -3969,6 +5378,19 @@
      "author": "★Kumiko★",
      "license": "CC BY-SA 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/eodromaeus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/eodromaeus.webp",
+    "alt": "Rekonstruksi artistik Eodromaeus (Eodromaeus murphi) oleh Conty. Drawing of the theropod dinosaur Eodromaeus murphi (\"Dawn runner\"), regarded as one of the oldest known theropods. Its remains has been found i South America . Based on these images: [1] and [2] .",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Eodromaeus 400 AJV.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Eodromaeus_400_AJV.png",
+     "author": "Conty",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     }
    },
    "audio": {
@@ -4001,6 +5423,7 @@
     "path": "public/assets/dinosaurs/tawa.webp",
     "url": "assets/dinosaurs/tawa.webp",
     "alt": "Tawa: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Disambiguation icon – gray scale version (author: Stephan Baum).",
+    "jenis": "lain",
     "status": "tersedia",
     "source": {
      "file": "File:Disambig gray.svg",
@@ -4008,6 +5431,19 @@
      "author": "Stephan Baum (recolored by Mzajac , converted to SVG by Booyabazooka )",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/tawa.webp",
+    "url": "assets/dinosaurs/rekonstruksi/tawa.webp",
+    "alt": "Rekonstruksi artistik Tawa (Tawa hallae) oleh Jeffrey Martz. Life restoration of Tawa hallae created by Jeffrey Martz (Petrified Forest National Park, AZ)",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Tawa hallae Martz.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Tawa_hallae_Martz.jpg",
+     "author": "Jeffrey Martz",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
    },
    "audio": {
@@ -4035,6 +5471,7 @@
     "path": "public/assets/dinosaurs/coelophysis.webp",
     "url": "assets/dinosaurs/coelophysis.webp",
     "alt": "Coelophysis: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Coelophysis bauri (Cope, 1887) theropod dinosaur from the Triassic of New Mexico, USA. This is a remarkable complete skeleton of the small early theropod Coelophysis. It comes from a nearly monospecific c",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Coelophysis bauri mount.jpg",
@@ -4042,6 +5479,19 @@
      "author": "James St. John",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/coelophysis.webp",
+    "url": "assets/dinosaurs/rekonstruksi/coelophysis.webp",
+    "alt": "Rekonstruksi artistik Coelophysis (Coelophysis bauri) oleh Park Ranger , artist Jeff Martz [1]. NPS Photo, Public Domain",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Coelophysis Jeff Martz.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Coelophysis_Jeff_Martz.jpg",
+     "author": "Park Ranger , artist Jeff Martz [1]",
+     "license": "Public domain",
+     "licenseUrl": ""
     }
    },
    "audio": {
@@ -4074,6 +5524,7 @@
     "path": "public/assets/dinosaurs/plateosaurus.webp",
     "url": "assets/dinosaurs/plateosaurus.webp",
     "alt": "Plateosaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Plateosaurus engelhardti skeletons \"Skelett 2\" on exhibit at the museum of the Institute for Geosciences of the Eberhard-Karls-University Tübingen, Germany. \"Skelett 2\" is a composite from 2 individuals ",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Plateosaurus Skelett 2.jpg",
@@ -4081,6 +5532,19 @@
      "author": "FunkMonk",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/plateosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/plateosaurus.webp",
+    "alt": "Rekonstruksi artistik Plateosaurus (Plateosaurus engelhardti) oleh Leandra Walters, Phil Senter, James H. Robins. Plateosaurus engelhardti. Reprinted from original, previously-unpublished artwork by Leandra Walters under a CC BY license, with permission from Leandra Walters, original copyright 2015.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Plateosaurus engelhardti.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Plateosaurus_engelhardti.png",
+     "author": "Leandra Walters, Phil Senter, James H. Robins",
+     "license": "CC BY 2.5",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
     }
    },
    "audio": {
@@ -4113,6 +5577,7 @@
     "path": "public/assets/dinosaurs/riojasaurus.webp",
     "url": "assets/dinosaurs/riojasaurus.webp",
     "alt": "Riojasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Riojasaurus skull cast, Copenhagen.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Riojasaurus skull.jpg",
@@ -4120,6 +5585,19 @@
      "author": "FunkMonk",
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/riojasaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/riojasaurus.webp",
+    "alt": "Rekonstruksi artistik Riojasaurus (Riojasaurus incertus) oleh Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://paleoexhibit.blogspot.com/. Riojasaurus incertus .",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Riojasaurus NT.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Riojasaurus_NT.jpg",
+     "author": "Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://paleoexhibit.blogspot.com/",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -4152,6 +5630,7 @@
     "path": "public/assets/dinosaurs/mussaurus.webp",
     "url": "assets/dinosaurs/mussaurus.webp",
     "alt": "Mussaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Life restoration of adult Mussaurus patagonicus based on the skeletal reconstruction from Otero et al. (2019) .",
+    "jenis": "rekonstruksi",
     "status": "tersedia",
     "source": {
      "file": "File:Mussaurus patagonicus life restoration.png",
@@ -4161,6 +5640,7 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
+   "rekonstruksi": null,
    "audio": {
     "url": "assets/audio/mussaurus.mp3",
     "status": "placeholder",
@@ -4191,6 +5671,7 @@
     "path": "public/assets/dinosaurs/saturnalia.webp",
     "url": "assets/dinosaurs/saturnalia.webp",
     "alt": "Saturnalia: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Saturnalia by Antoine Callet",
+    "jenis": "lain",
     "status": "tersedia",
     "source": {
      "file": "File:Saturnalia by Antoine Callet.jpg",
@@ -4199,6 +5680,20 @@
      "license": "CC0",
      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/saturnalia.webp",
+    "url": "assets/dinosaurs/rekonstruksi/saturnalia.webp",
+    "alt": "Rekonstruksi artistik Saturnalia (Saturnalia tupiniquim) oleh Levi bernardo. Restauration the S. tupiniquim",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Saturnalia2.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Saturnalia2.jpg",
+     "author": "Levi bernardo",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang."
    },
    "audio": {
     "url": "assets/audio/saturnalia.mp3",
@@ -4225,6 +5720,7 @@
     "path": "public/assets/dinosaurs/panphagia.webp",
     "url": "assets/dinosaurs/panphagia.webp",
     "alt": "Panphagia: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Panphagia",
+    "jenis": "rekonstruksi",
     "status": "tersedia",
     "source": {
      "file": "File:Panphagia NT.jpg",
@@ -4234,6 +5730,7 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    },
+   "rekonstruksi": null,
    "audio": {
     "url": "assets/audio/panphagia.mp3",
     "status": "placeholder",
@@ -4259,11 +5756,25 @@
     "path": "public/assets/dinosaurs/liliensternus.webp",
     "url": "assets/dinosaurs/liliensternus.webp",
     "alt": "Liliensternus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): fossil of liliensternus",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Liliensternus liliensterni.JPG",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Liliensternus_liliensterni.JPG",
      "author": "Ghedoghedo",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/liliensternus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/liliensternus.webp",
+    "alt": "Rekonstruksi artistik Liliensternus (Liliensternus liliensterni) oleh Nobu Tamura http://paleoexhibit.blogspot.com/ http://spinops.blogspot.com/. Liliensternus liliensterni",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Liliensternus NT.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Liliensternus_NT.jpg",
+     "author": "Nobu Tamura http://paleoexhibit.blogspot.com/ http://spinops.blogspot.com/",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
@@ -4298,6 +5809,7 @@
     "path": "public/assets/dinosaurs/buriolestes.webp",
     "url": "assets/dinosaurs/buriolestes.webp",
     "alt": "Buriolestes: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Descoberta realizada em 2009, em São João do Polêsine (RS), gerou estudos que contribuem para a compreensão da evolução dos dinossauros na Terra. Saiba mais no site www.ulbra.br/canoas/imprensa .",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Foto do bloco com o buriolestes Foto Flavio Lopes (Ufrgs).jpg",
@@ -4305,6 +5817,19 @@
      "author": "ULBRA Canoas",
      "license": "Public domain",
      "licenseUrl": ""
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/buriolestes.webp",
+    "url": "assets/dinosaurs/rekonstruksi/buriolestes.webp",
+    "alt": "Rekonstruksi artistik Buriolestes (Buriolestes schultzi) oleh Audrey.m.horn. A restoration of Buriolestes schultzi based on skeletal casts, diagrams, and fossil specimens.",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Buriolestes schultzi restoration.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Buriolestes_schultzi_restoration.png",
+     "author": "Audrey.m.horn",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -4332,6 +5857,7 @@
     "path": "public/assets/dinosaurs/pteranodon.webp",
     "url": "assets/dinosaurs/pteranodon.webp",
     "alt": "Pteranodon: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mounted composite cast of Pteranodon longiceps (= P. ingens ) at the American Museum of Natural History, New York. Photo credit Matt Martyniuk henteeth.com",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Pteranodon amnh martyniuk.jpg",
@@ -4339,6 +5865,19 @@
      "author": "Matt Martyniuk",
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/pteranodon.webp",
+    "url": "assets/dinosaurs/rekonstruksi/pteranodon.webp",
+    "alt": "Rekonstruksi artistik Pteranodon (Pteranodon longiceps) oleh TotalDino. Pteranodon is one of the most well-known pterosaurs, with about 1,200 fossil specimens known to science. It had a large toothless beak, and a crest on the back of its head. Sexual dimorphism is observed in Pteranodon, as males w",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Pteranodon TD.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Pteranodon_TD.png",
+     "author": "TotalDino",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -4361,6 +5900,7 @@
     "path": "public/assets/dinosaurs/mosasaurus.webp",
     "url": "assets/dinosaurs/mosasaurus.webp",
     "alt": "Mosasaurus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Fossil of Mosasaurus, an extinct mosasaur, reconstruction of the Mosasaurus of Bemelen. Took the photo at Natural History Museum of Maastricht",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Mosasaurus hoffmannii - skeleton.jpg",
@@ -4368,6 +5908,19 @@
      "author": "Ghedoghedo",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/mosasaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/mosasaurus.webp",
+    "alt": "Rekonstruksi artistik Mosasaurus (Mosasaurus hoffmannii) oleh Jonagold2000. A life reconstruction of Mosasaurus feeding on a juvenile abelisaurid. Sources: Environment per Wan der Ham et al. (2007) [ 1 ] Body plan of Mosasaurus is consistent with Lingham-Soliar (1995), [ 2 ] Lindgren et al. (2013), ",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Mosasaurus hoffmanni life.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mosasaurus_hoffmanni_life.jpg",
+     "author": "Jonagold2000",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -4390,6 +5943,7 @@
     "path": "public/assets/dinosaurs/plesiosaurus.webp",
     "url": "assets/dinosaurs/plesiosaurus.webp",
     "alt": "Plesiosaurus: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mary Anning's plesiosaur: Plesiosaurus dolichodeirus Lower Jurassic Lyme Regis, England, UK",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Plesiosaurus dolichodeirus NHM.jpg",
@@ -4397,6 +5951,19 @@
      "author": "the paleobear",
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/plesiosaurus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/plesiosaurus.webp",
+    "alt": "Rekonstruksi artistik Plesiosaurus (Plesiosaurus dolichodeirus) oleh Connor Ashbridge. Life reconstruction of Plesiosaurus dolichodeirus",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Plesiosaurus dolichodeirus.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Plesiosaurus_dolichodeirus.png",
+     "author": "Connor Ashbridge",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    },
    "audio": {
@@ -4419,6 +5986,7 @@
     "path": "public/assets/dinosaurs/dimetrodon.webp",
     "url": "assets/dinosaurs/dimetrodon.webp",
     "alt": "Dimetrodon: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Dimetrodon incisivum , Sphenacodontidae; Permian, Texas, USA; Staatliches Museum für Naturkunde Karlsruhe, Germany.",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Dimetrodon incisivum 01.jpg",
@@ -4426,6 +5994,19 @@
      "author": "H. Zell",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/dimetrodon.webp",
+    "url": "assets/dinosaurs/rekonstruksi/dimetrodon.webp",
+    "alt": "Rekonstruksi artistik Dimetrodon (Dimetrodon limbatus) oleh TotalDino. Dimetrodon limbatus is a basal synapsid and represented the apex predator niche of its Permian ecosystem. It was notable for the large sail on its back, which may have been used for thermoregulation or courtship display. Dimetrod",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Dimetrodon TD.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dimetrodon_TD.png",
+     "author": "TotalDino",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "audio": {
@@ -4448,6 +6029,7 @@
     "path": "public/assets/dinosaurs/quetzalcoatlus.webp",
     "url": "assets/dinosaurs/quetzalcoatlus.webp",
     "alt": "Quetzalcoatlus: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Fossil of Quetzalcoatlus, an extinct pterosaur- Took the photo at Senckenberg Museum of Frankfurt",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
      "file": "File:Quetzalcoatlus northropi.jpg",
@@ -4455,6 +6037,19 @@
      "author": "Ghedoghedo",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   },
+   "rekonstruksi": {
+    "path": "public/assets/dinosaurs/rekonstruksi/quetzalcoatlus.webp",
+    "url": "assets/dinosaurs/rekonstruksi/quetzalcoatlus.webp",
+    "alt": "Rekonstruksi artistik Quetzalcoatlus (Quetzalcoatlus northropi) oleh Mark Witton and Darren Naish. Life restoration of a group of giant azhdarchids, Quetzalcoatlus northropi , foraging on a Cretaceous fern prairie. A juvenile titanosaur has been caught by one pterosaur, while the others stalk throug",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Life restoration of a group of giant azhdarchids, Quetzalcoatlus northropi, foraging on a Cretaceous fern prairie.png",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Life_restoration_of_a_group_of_giant_azhdarchids,_Quetzalcoatlus_northropi,_foraging_on_a_Cretaceous_fern_prairie.png",
+     "author": "Mark Witton and Darren Naish",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     }
    },
    "audio": {

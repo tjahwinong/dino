@@ -273,3 +273,4 @@ Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
 - Verifikasi ulang kebenaran seluruh fakta, lafal, ukuran, dan subjek gambar ke sumber luar.
 - Pengujian Firefox/WebKit dan hosting subpath.
 - Audio asli (semua placeholder kosong tetap dipertahankan sampai aset berlisensi tersedia).
+- **Selesai di luar rencana: Opsi B — foto fosil dan rekonstruksi artistik.** Skema manifest diperluas (`image` + `rekonstruksi`, bidang `jenis`), 113 gambar rekonstruksi dikonversi ke WebP, Detail/Kredit ditambahi, tes dan dokumen diperbarui (lihat `AGENTS.md`).

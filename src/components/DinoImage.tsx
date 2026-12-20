@@ -1,10 +1,12 @@
 import { useState } from "react";
 import type { Dino } from "../data/types";
+import type { ImageAsset } from "../lib/manifest";
 import { emojiFor, PERIODE_INFO } from "../lib/info";
-import { getAssets } from "../lib/manifest";
+import { getAssets, pilihAsetUtama } from "../lib/manifest";
 
 interface Props {
   dino: Dino;
+  asset?: ImageAsset;
   className?: string;
   fit?: "cover" | "contain";
   eager?: boolean;
@@ -16,8 +18,8 @@ interface Props {
  * browser memicu onError dan komponen menampilkan placeholder visual yang jelas
  * berlabel "Gambar belum tersedia" (bukan gambar palsu).
  */
-export function DinoImage({ dino, className = "", fit = "cover", eager = false, compact = false }: Props) {
-  const asset = getAssets(dino.id, dino.nama).image;
+export function DinoImage({ dino, asset, className = "", fit = "cover", eager = false, compact = false }: Props) {
+  const aset = asset ?? pilihAsetUtama(getAssets(dino.id, dino.nama));
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
 
@@ -39,8 +41,8 @@ export function DinoImage({ dino, className = "", fit = "cover", eager = false, 
     <div className={`relative overflow-hidden bg-cream-100 ${className}`}>
       {!loaded && <div aria-hidden="true" className="absolute inset-0 animate-pulse bg-cream-200/70" />}
       <img
-        src={asset.url}
-        alt={asset.alt}
+        src={aset.url}
+        alt={aset.alt}
         loading={eager ? "eager" : "lazy"}
         decoding="async"
         onLoad={(e) => {

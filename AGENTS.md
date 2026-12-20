@@ -57,6 +57,18 @@ dokumentasi proyek adalah **Indonesia**.
 - Pemeriksaan terakhir lolos: `npm run lint`, `npm run typecheck`, `npm run test:scripts` (4 test),
   `npm test` (4 test skrip + 14 test Playwright Chromium), `npm run build`
   (502,89 kB / 122,40 kB gzip), `npm audit` (0 kerentanan).
+
+## Sesi lanjutan 2026-12-20 (belum di-commit)
+- Opsi B selesai diimplementasikan: foto fosil/utama dan rekonstruksi artistik ditampilkan bersama.
+  - `src/lib/manifest.ts` + `src/data/manifest-data.ts` (baru): skema `image` + `rekonstruksi`, bidang `jenis`, `pilihGaleri`; build selalu mempertahankan `items` dari manifest JSON.
+  - `src/data/manifest.json`: versi 2, `jenis` + `rekonstruksi` untuk 117 entri (113 gambar baru + 4 yang gambar utamanya sudah rekonstruksi).
+  - `public/assets/dinosaurs/rekonstruksi/`: 113 WebP (maks. 800 px, kualitas 78) dari staging `scripts/out/rekonstruksi/`; belum di-commit.
+  - `src/components/DinoImage.tsx`, `src/pages/Detail.tsx`, `src/pages/Credits.tsx`: tampilan ganda, label, kredit, dan peringatan rekonstruksi yang ditandai kurang akurat/usang.
+  - `scripts/build-manifest.mjs` + `tests/build-manifest.test.mjs`: skema baru dan tes jaga perilaku.
+  - `tests/app.spec.ts`: tes Detail/Kartu rekonstruksi baru; tes placeholder cetiosaurus disesuaikan.
+  - `docs/`: PLAN, AUDIT, README, ASET_YANG_PERLU_DIGANTI diperbarui.
+- Pemeriksaan akhir: lint, typecheck, test:scripts (4), build, preview + Playwright (16/17 lolos; tes kuis gagal hanya di preview karena impor modul sumber — batasan lingkungan, bukan regresi).
+- Siap di-commit: semua perubahan di atas serta `public/assets/dinosaurs/rekonstruksi/`.
 - `scripts/out/verify.txt`: 117 entri, 0 tanda `<<`, 7 `catatan:` PBDB yang terdokumentasi di
   `ragu` (`tuojiangosaurus`, `microraptor`, `minmi`, `leaellynasaura`, `dreadnoughtus`,
   `amargasaurus`, `gigantoraptor`).

@@ -19,7 +19,21 @@ test("detail: fakta ilmiah, cerita berlabel, dan audio placeholder", async ({ pa
   await expect(page.getByRole("heading", { name: "Fakta ilmiah" })).toBeVisible();
   await expect(page.getByText("Hanya imajinasi — bukan fakta ilmiah")).toBeVisible();
   await expect(page.getByText("Audio belum tersedia")).toBeVisible({ timeout: 8000 });
-  await expect(page.locator("figure img")).toHaveJSProperty("complete", true);
+  await expect(page.locator("figure img").first()).toHaveJSProperty("complete", true);
+  await expect(page.locator("figure img").nth(1)).toHaveJSProperty("complete", true);
+});
+
+test("detail: foto fosil dan rekonstruksi artistik ditampilkan dengan kredit", async ({ page }) => {
+  await page.goto("/#/dino/tyrannosaurus-rex");
+  await expect(page.getByText("Foto fosil / kerangka")).toBeVisible();
+  await expect(page.getByText("Rekonstruksi artistik")).toBeVisible();
+  await expect(page.getByText(/perkiraan artistik, bukan foto hewan hidup/)).toBeVisible();
+  await expect(page.locator("figure img")).toHaveCount(2);
+});
+
+test("detail: rekonstruksi yang ditandai Commons kurang akurat/usang tampil catatan peringatan", async ({ page }) => {
+  await page.goto("/#/dino/minmi");
+  await expect(page.getByText(/Commons menandai rekonstruksi ini tidak akurat/)).toBeVisible();
 });
 
 test("detail: tautan sebelumnya/berikutnya tetap dalam kategori yang sama", async ({ page }) => {
@@ -36,10 +50,20 @@ test("detail: tautan sebelumnya/berikutnya tetap dalam kategori yang sama", asyn
   await expect(navLain.getByRole("link", { name: /Tyrannosaurus/ })).toHaveCount(0);
 });
 
-test("gambar yang belum tersedia menampilkan placeholder berlabel", async ({ page }) => {
+test("detail: entri tanpa foto fosil tetap menampilkan rekonstruksi", async ({ page }) => {
   await page.goto("/#/dino/cetiosaurus");
-  await expect(page.getByRole("img", { name: "Gambar Cetiosaurus belum tersedia" })).toBeVisible();
-  await expect(page.getByText("Gambar belum tersedia", { exact: true })).toBeVisible();
+  await expect(page.getByText("Rekonstruksi artistik")).toBeVisible();
+  await expect(page.getByText("Foto fosil / kerangka")).toHaveCount(0);
+  await expect(page.getByText("Gambar belum tersedia", { exact: true })).toHaveCount(0);
+});
+
+test("kartu ensiklopedia menampilkan rekonstruksi bila foto fosil belum tersedia", async ({ page }) => {
+  await page.goto("/#/ensiklopedia");
+  await page.locator("#cari").fill("Cetiosaurus");
+  await expect(page.getByRole("status")).toContainText("Menampilkan 1 dari");
+  const card = page.locator("article").filter({ has: page.getByRole("link", { name: /Lihat detail Cetiosaurus/ }) });
+  await expect(card.locator("img")).toBeVisible();
+  await expect(card.getByText("Gambar belum tersedia", { exact: true })).toHaveCount(0);
 });
 
 test("favorit tersimpan di localStorage dan bertahan setelah reload", async ({ page }) => {

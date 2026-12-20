@@ -8,6 +8,11 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > (commit `5284315`). Audit kedua (12 temuan) sudah ditindaklanjuti di Fase 4 dan sudah di-commit.
 > Rincian dan hasil pemeriksaan ada di `PLAN.md`. Isi laporan di bawah dipertahankan sebagai
 > catatan audit awal. Ringkasan lanjutan untuk sesi baru ada di `AGENTS.md`.
+>
+> Setelah Fase 4, pekerjaan di luar rencana selesai: **Opsi B** — foto fosil dan rekonstruksi
+> artistik ditampilkan bersama. Skema manifest diperluas (`image` + `rekonstruksi`, bidang `jenis`),
+> 113 gambar rekonstruksi dikonversi ke WebP, `Detail`/`Kredit` ditambahi, dan tes serta dokumen
+> diperbarui.
 
 ## Ringkasan
 
