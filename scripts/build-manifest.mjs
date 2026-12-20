@@ -41,15 +41,12 @@ for (const d of list) {
   if (f.nhm) sumber.push({ judul: `Natural History Museum, London — Dino Directory: ${d.nama}`, url: `https://www.nhm.ac.uk/discover/dino-directory/${d.ilmiah.split(" ")[0].toLowerCase()}.html`, jenis: "Museum" });
 
   items[d.id] = {
-    id: d.id,
-    nama: d.nama,
     image: {
       path: imgPath, url: `assets/dinosaurs/${d.id}.webp`, alt,
       status: imgOk ? "tersedia" : "placeholder",
       needsReplacement: !imgOk,
-      modified: imgOk,
       modification: imgOk ? "Diunduh sebagai thumbnail, diubah ukurannya (maks. 800 px) dan dikonversi ke WebP; isi gambar tidak diedit." : "",
-      source: im ? { file: im.file, pageUrl: im.pageUrl, author: im.author, credit: im.credit, license: im.license, licenseUrl: im.licenseUrl, description: im.description } : null,
+      source: im ? { file: im.file, pageUrl: im.pageUrl, author: im.author, license: im.license, licenseUrl: im.licenseUrl } : null,
     },
     audio: {
       path: audPath, url: `assets/audio/${d.id}.mp3`,
@@ -57,11 +54,9 @@ for (const d of list) {
       needsReplacement: !audOk,
       transcript: audOk ? af.transcript ?? null : null,
       label: audOk ? af.label ?? "Efek/rekonstruksi suara — bukan rekaman dinosaurus asli" : null,
-      modified: audOk ? !!af.modified : false,
       source: audOk ? af.source : null,
     },
     sumber,
-    verifikasi: { wikipedia: !!f.wikiOk, pbdb: !!f.pbdb, nhm: !!f.nhm },
   };
   if (!imgOk) missingImg.push(d);
   if (!audOk) missingAudio.push(d);

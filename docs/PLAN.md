@@ -4,11 +4,11 @@ Acuan: `AUDIT.md` (temuan 1–11). Urutan pengerjaan mengikuti prioritas: benar 
 cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu commit terpisah (bila diminta).
 
 **Status (2026-12-20):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
-selesai di working tree (belum di-commit). `npm run lint`, `npm run typecheck`,
-`npm run test:scripts` (3 test), `npm test` (10 test Playwright), dan `npm run build`
-(561,47 kB / 126,80 kB gzip) lolos; `scripts/out/verify.txt` tidak memuat `<<` (7 selisih PBDB
-dijelaskan sebagai `catatan:`) dan manifest tetap 117 entri tanpa perubahan selain tanggal.
-Temuan 10–11 (Fase 3) belum dikerjakan. Ringkasan lanjutan untuk sesi baru ada di `AGENTS.md`.
+selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di working tree (belum di-commit).
+Pemeriksaan terakhir lolos: `npm run lint`, `npm run typecheck`, `npm run test:scripts` (3 test),
+`npm test` (3 test parser + 11 test Playwright), `npm run build` (527,94 kB / 123,15 kB gzip), dan
+`npm audit` (0 kerentanan); `scripts/out/verify.txt` tidak memuat `<<` (7 selisih PBDB dijelaskan
+sebagai `catatan:`). Ringkasan lanjutan ada di `AGENTS.md`.
 
 ## Fase 1 — Harus diperbaiki (wajib lebih dulu)
 
@@ -169,7 +169,7 @@ build 561,47 kB / 126,80 kB gzip; manifest hanya berubah pada tanggal `dibuat`).
 
 ## Fase 3 — Baik untuk nanti
 
-### [ ] 10. Navigasi sebelumnya/berikutnya sesuai kategori (Temuan 10)
+### [x] 10. Navigasi sebelumnya/berikutnya sesuai kategori (Temuan 10)
 
 - **Berkas:** `src/pages/Detail.tsx`
 - **Langkah:** Pilih daftar pembanding berdasarkan `d.kategori` (dinosaurs untuk dinosaurus,
@@ -178,8 +178,12 @@ build 561,47 kB / 126,80 kB gzip; manifest hanya berubah pada tanggal `dibuat`).
 - **Uji:** di test detail, buka `#/dino/dilophosaurus` dan pastikan tautan berikutnya bukan
   Dimetrodon (bila memilih filter kategori).
 - **Selesai bila:** label dan tujuan tautan tidak bertentangan.
+- **Status:** Selesai. `Detail.tsx` memakai daftar terurut per kategori (`dinosaurs` untuk
+  dinosaurus, `otherAnimals` untuk hewan lain) dan label navigasi menyesuaikan kategori. Test
+  Playwright baru memeriksa `#/dino/dilophosaurus` (berikutnya Diplodocus, bukan Dimetrodon) dan
+  `#/dino/pteranodon` (berikutnya Quetzalcoatlus, bukan dinosaurus); lolos.
 
-### [ ] 11. Pangkas field manifest yang tidak dipakai (Temuan 11)
+### [x] 11. Pangkas field manifest yang tidak dipakai (Temuan 11)
 
 - **Berkas:** `scripts/build-manifest.mjs`, `src/lib/manifest.ts`, `src/data/manifest.json`
 - **Langkah:**
@@ -192,19 +196,28 @@ build 561,47 kB / 126,80 kB gzip; manifest hanya berubah pada tanggal `dibuat`).
      `src/data/manifest.json` dan `dist/index.html`.
 - **Selesai bila:** aplikasi, kredit, halaman detail, dan `ASET_YANG_PERLU_DIGANTI.md` tetap benar;
   ukuran bundel turun sekitar 30 KB mentah / 3,7 KB gzip.
+- **Status:** Selesai. `build-manifest.mjs` tidak lagi menulis `id`, `nama`, `verifikasi` per item,
+  `credit`/`description` pada `image.source`, serta `modified` pada `image`/`audio`; field itu
+  tetap dibaca dari `found.json` untuk `alt`/laporan. `ManifestItem`, `ImageAsset`, `AudioAsset`,
+  `ImageSource`, dan fallback `getAssets` di `src/lib/manifest.ts` disesuaikan. Manifest
+  dihasilkan ulang (117 entri, `verify.txt` dan `ASET_YANG_PERLU_DIGANTI.md` tidak berubah selain
+  tanggal); halaman kredit dan detail diperiksa tetap benar.
 
 **Gerbang Fase 3:** semua perintah hijau; ukuran sebelum/sesudah dicatat di komit.
+**Tercapai 2026-12-20.** Ukuran sebelum → sesudah:
+- `src/data/manifest.json`: 235.900 → 195.082 byte (-40.818 byte)
+- `dist/index.html`: 561,47 → 527,94 kB (-33,53 kB); gzip 126,80 → 123,15 kB (-3,65 kB)
 
 ## Pemeriksaan akhir (setelah semua fase)
 
-- [ ] `npm run lint`
-- [ ] `npm run typecheck`
-- [ ] `npm run test:scripts` (bila ada)
-- [ ] `npm test` — termasuk test baru: storage diblokir, alur periode Beranda→Garis Waktu,
-      keunikan opsi kuis, penilaian skor, filter/kategori, navigasi detail
-- [ ] `npm run build` — catat ukuran `dist/index.html` sebelum/sesudah
-- [ ] `npm audit` — 0 kerentanan
-- [ ] `node scripts/build-manifest.mjs` — cek 0 perubahan tak terduga dan `verify.txt` tanpa `<<`
+- [x] `npm run lint`
+- [x] `npm run typecheck`
+- [x] `npm run test:scripts` (3 test)
+- [x] `npm test` — termasuk test baru: storage diblokir, alur periode Beranda→Garis Waktu,
+      keunikan opsi kuis, penilaian skor, filter/kategori, navigasi detail (3 parser + 11 Playwright)
+- [x] `npm run build` — `dist/index.html` 561,47 → 527,94 kB (-33,53 kB); gzip 126,80 → 123,15 kB
+- [x] `npm audit` — 0 kerentanan
+- [x] `node scripts/build-manifest.mjs` — 0 perubahan tak terduga selain tanggal; `verify.txt` tanpa `<<`
 - [ ] `git status` bersih setelah commit
 
 ## Di luar rencana ini

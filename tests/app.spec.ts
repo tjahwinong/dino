@@ -22,6 +22,20 @@ test("detail: fakta ilmiah, cerita berlabel, dan audio placeholder", async ({ pa
   await expect(page.locator("figure img")).toHaveJSProperty("complete", true);
 });
 
+test("detail: tautan sebelumnya/berikutnya tetap dalam kategori yang sama", async ({ page }) => {
+  await page.goto("/#/dino/dilophosaurus");
+  const navDino = page.locator('nav[aria-label="Dinosaurus lain"]');
+  await expect(navDino).toBeVisible();
+  await expect(navDino.getByRole("link", { name: /Diplodocus/ })).toBeVisible();
+  await expect(navDino.getByRole("link", { name: /Dimetrodon/ })).toHaveCount(0);
+
+  await page.goto("/#/dino/pteranodon");
+  const navLain = page.locator('nav[aria-label="Hewan prasejarah lain"]');
+  await expect(navLain).toBeVisible();
+  await expect(navLain.getByRole("link", { name: /Quetzalcoatlus/ })).toBeVisible();
+  await expect(navLain.getByRole("link", { name: /Tyrannosaurus/ })).toHaveCount(0);
+});
+
 test("gambar yang belum tersedia menampilkan placeholder berlabel", async ({ page }) => {
   await page.goto("/#/dino/cetiosaurus");
   await expect(page.getByRole("img", { name: "Gambar Cetiosaurus belum tersedia" })).toBeVisible();

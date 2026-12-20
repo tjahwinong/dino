@@ -4,9 +4,10 @@ Tanggal audit: 2026-12-19
 Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`, konfigurasi build/lint/test, `README.md`).
 
 > **Status tindak lanjut (2026-12-20):** Temuan 1–3 sudah diperbaiki pada Fase 1 (commit
-> `7d68785`); temuan 4–9 selesai pada Fase 2 (working tree belum di-commit). Rincian dan hasil
-> pemeriksaan ada di `PLAN.md`; temuan 10–11 belum dikerjakan. Isi laporan di bawah dipertahankan
-> sebagai catatan audit awal. Ringkasan lanjutan untuk sesi baru ada di `AGENTS.md`.
+> `7d68785`); temuan 4–9 selesai pada Fase 2 (commit `6435b5a`); temuan 10–11 selesai pada Fase 3
+> (working tree, belum di-commit). Rincian dan hasil pemeriksaan ada di `PLAN.md`. Isi laporan di
+> bawah dipertahankan sebagai catatan audit awal. Ringkasan lanjutan untuk sesi baru ada di
+> `AGENTS.md`.
 
 ## Ringkasan
 
@@ -187,6 +188,8 @@ state bersama antar-pengguna.
 - **Perbaikan:** Susun daftar sebelumnya/berikutnya sesuai kategori entri aktif, atau ganti label
   menjadi "Entri lain".
 - **Jika dilewati:** Tautan bertentangan dengan peringatan aplikasi sendiri.
+- **Status (2026-12-20):** Selesai — daftar sebelum/berikutnya disaring per kategori dan label
+  navigasi menyesuaikan; test Playwright untuk Dilophosaurus dan Pteranodon lolos.
 
 ### 11. Manifest membawa field yang tidak pernah dibaca UI
 
@@ -198,6 +201,9 @@ state bersama antar-pengguna.
 - **Perbaikan:** Berhenti menulis field itu di `scripts/build-manifest.mjs` dan hapus dari
   antarmuka TypeScript. Simpan hanya di laporan audit bila perlu.
 - **Jika dilewati:** Setiap halaman mem-parse dan mengunduh data yang tidak ditampilkan. Dampak kecil.
+- **Status (2026-12-20):** Selesai — field tak terpakai dihentikan penulisannya dan dihapus dari
+  tipe; `manifest.json` 235.900 → 195.082 byte, `dist/index.html` 561,47 → 527,94 kB (gzip
+  126,80 → 123,15 kB).
 
 ---
 

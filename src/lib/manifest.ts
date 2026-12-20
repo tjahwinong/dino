@@ -4,10 +4,8 @@ export interface ImageSource {
   file: string;
   pageUrl: string;
   author: string;
-  credit: string;
   license: string;
   licenseUrl: string;
-  description: string;
 }
 export interface ImageAsset {
   path: string; // lokasi berkas di proyek
@@ -15,7 +13,6 @@ export interface ImageAsset {
   alt: string;
   status: "tersedia" | "placeholder";
   needsReplacement: boolean;
-  modified: boolean;
   modification: string;
   source: ImageSource | null;
 }
@@ -26,7 +23,6 @@ export interface AudioAsset {
   needsReplacement: boolean;
   transcript: string | null;
   label: string | null; // mis. "Rekonstruksi suara, bukan rekaman asli"
-  modified: boolean;
   source: { title: string; author: string; pageUrl: string; license: string; licenseUrl: string } | null;
 }
 export interface Sumber {
@@ -35,12 +31,9 @@ export interface Sumber {
   jenis: string;
 }
 export interface ManifestItem {
-  id: string;
-  nama: string;
   image: ImageAsset;
   audio: AudioAsset;
   sumber: Sumber[];
-  verifikasi: { wikipedia: boolean; pbdb: boolean; nhm: boolean };
 }
 export interface Manifest {
   versi: number;
@@ -57,15 +50,12 @@ export function getAssets(id: string, nama: string): ManifestItem {
   const found = manifest.items[id];
   if (found) return found;
   return {
-    id,
-    nama,
     image: {
       path: `public/assets/dinosaurs/${id}.webp`,
       url: `assets/dinosaurs/${id}.webp`,
       alt: `Gambar ${nama}`,
       status: "placeholder",
       needsReplacement: true,
-      modified: false,
       modification: "",
       source: null,
     },
@@ -76,10 +66,8 @@ export function getAssets(id: string, nama: string): ManifestItem {
       needsReplacement: true,
       transcript: null,
       label: null,
-      modified: false,
       source: null,
     },
     sumber: [],
-    verifikasi: { wikipedia: false, pbdb: false, nhm: false },
   };
 }

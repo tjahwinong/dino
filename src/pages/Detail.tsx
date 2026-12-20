@@ -1,4 +1,4 @@
-import { allEntries, byId } from "../data/catalog";
+import { byId, dinosaurs, otherAnimals } from "../data/catalog";
 import { AudioPlayer } from "../components/AudioPlayer";
 import { FavButton, MakananChip, PeriodeChip, btnPrimary } from "../components/Bits";
 import { DinoImage } from "../components/DinoImage";
@@ -6,7 +6,11 @@ import { KELOMPOK_PENJELASAN, MAKANAN_INFO, PERIODE_INFO, formatMya } from "../l
 import { getAssets } from "../lib/manifest";
 import { Link } from "../lib/router";
 
-const NAMA_BANDING = [...allEntries].sort((a, b) => a.nama.localeCompare(b.nama, "id"));
+const urutNama = (a: { nama: string }, b: { nama: string }) => a.nama.localeCompare(b.nama, "id");
+const NAMA_BANDING = {
+  dinosaurus: [...dinosaurs].sort(urutNama),
+  "bukan-dinosaurus": [...otherAnimals].sort(urutNama),
+};
 
 function Fact({ label, children }: { label: string; children: React.ReactNode }) {
   return (
@@ -30,10 +34,11 @@ export function Detail({ id }: { id: string }) {
     );
   }
   const a = getAssets(d.id, d.nama);
-  const idx = NAMA_BANDING.findIndex((x) => x.id === d.id);
-  const prev = NAMA_BANDING[(idx - 1 + NAMA_BANDING.length) % NAMA_BANDING.length];
-  const next = NAMA_BANDING[(idx + 1) % NAMA_BANDING.length];
   const isDino = d.kategori === "dinosaurus";
+  const banding = NAMA_BANDING[d.kategori];
+  const idx = banding.findIndex((x) => x.id === d.id);
+  const prev = banding[(idx - 1 + banding.length) % banding.length];
+  const next = banding[(idx + 1) % banding.length];
   const src = a.image.source;
   const periode = PERIODE_INFO[d.periode];
 
@@ -156,7 +161,7 @@ export function Detail({ id }: { id: string }) {
         </p>
       </section>
 
-      <nav aria-label="Dinosaurus lain" className="mt-8 flex flex-wrap justify-between gap-3">
+      <nav aria-label={isDino ? "Dinosaurus lain" : "Hewan prasejarah lain"} className="mt-8 flex flex-wrap justify-between gap-3">
         <Link to={`/dino/${prev.id}`} className="inline-flex min-h-12 items-center gap-2 rounded-full border-2 border-forest-700 px-5 font-bold text-forest-800 no-underline hover:bg-forest-100">
           <span aria-hidden="true">←</span> {prev.nama}
         </Link>

@@ -5,15 +5,16 @@ dokumentasi proyek adalah **Indonesia**.
 
 ## Status per 2026-12-20
 
-- Commit terakhir: `f0df97e` — "Lengkapi dokumentasi lanjutan untuk sesi baru" (setelah `7d68785`,
-  yang menyelesaikan Fase 1). Perubahan Fase 2 masih di working tree (belum di-commit).
+- Commit terakhir: `6435b5a` — "Selesaikan Fase 2: parser data bersama, pengaman aset, test, dan
+  pembersihan" (setelah `7d68785` Fase 1 dan `f0df97e` dokumentasi). Perubahan Fase 3 masih di
+  working tree (belum di-commit).
 - **Fase 1 (Temuan 1–3) selesai** dan sudah di-commit:
   - `sessionStorage` di `Timeline.tsx`/`Home.tsx` sudah dijaga `try/catch`.
   - `buildRound` di `Quiz.tsx` diekspor; pengecoh arti nama disaring unik berdasarkan `id` dan `arti`.
   - 16 rentang `mya` sudah diperbarui; `Minmi` memakai `wiki: "Minmi paravertebra"`.
   - `scripts/build-manifest.mjs` membaca field `ragu` dan melaporkan selisih PBDB yang sudah
     dijelaskan di `ragu` sebagai `catatan:` (bukan tanda `<<`).
-- **Fase 2 (Temuan 4–9) selesai** (belum di-commit):
+- **Fase 2 (Temuan 4–9) selesai** di commit `6435b5a`:
   - `scripts/lib/parse-data.mjs` (`parseEntries`) dipakai bersama oleh `build-manifest.mjs` dan
     `fetch-assets.mjs`; parser tahan entri multi-baris dan `wiki` di baris terpisah. Test di
     `scripts/parse-data.test.mjs` (`npm run test:scripts`, 3 test) dan ikut dijalankan `npm test`.
@@ -26,10 +27,19 @@ dokumentasi proyek adalah **Indonesia**.
   - README memuat perintah `lint`, `typecheck`, `test:scripts`, `test` + Playwright, `build`,
     `preview`, kebutuhan Node, dan ImageMagick.
   - `src/utils/cn.ts`, `navigate`, `clsx`, dan `tailwind-merge` sudah dihapus.
-- **Fase 3 (Temuan 10–11) belum dikerjakan.** Mulai dari item 10 (`src/pages/Detail.tsx`).
+- **Fase 3 (Temuan 10–11) selesai** (working tree, belum di-commit):
+  - Navigasi sebelumnya/berikutnya di `Detail.tsx` difilter per kategori (`dinosaurs` /
+    `otherAnimals`) dan label navigasi menyesuaikan (`Dinosaurus lain` / `Hewan prasejarah lain`);
+    test Playwright Dilophosaurus dan Pteranodon ditambahkan (total 11 test Playwright).
+  - Manifest dipangkas: `build-manifest.mjs` tidak lagi menulis `id`, `nama`, `verifikasi`,
+    `image/audio.modified`, `image.source.credit`, dan `image.source.description`; tipe dan
+    fallback `getAssets` di `src/lib/manifest.ts` disesuaikan.
+  - Ukuran turun: `manifest.json` 235.900 → 195.082 byte (-40.818); `dist/index.html`
+    561,47 → 527,94 kB (-33,53 kB), gzip 126,80 → 123,15 kB (-3,65 kB). Halaman kredit/detail dan
+    `ASET_YANG_PERLU_DIGANTI.md` tetap benar; `verify.txt` tidak berubah.
 - Pemeriksaan terakhir lolos: `npm run lint`, `npm run typecheck`, `npm run test:scripts` (3 test),
-  `npm test` (3 test parser + 10 test Playwright Chromium), `npm run build`
-  (561,47 kB / 126,80 kB gzip), `npm audit` (0 kerentanan).
+  `npm test` (3 test parser + 11 test Playwright Chromium), `npm run build`
+  (527,94 kB / 123,15 kB gzip), `npm audit` (0 kerentanan).
 - `scripts/out/verify.txt`: 117 entri, 0 tanda `<<`, 7 `catatan:` PBDB yang terdokumentasi di
   `ragu` (`tuojiangosaurus`, `microraptor`, `minmi`, `leaellynasaura`, `dreadnoughtus`,
   `amargasaurus`, `gigantoraptor`).
@@ -87,15 +97,19 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
   `minmi` wajib memakai `wiki: "Minmi paravertebra"` (bukan `"Minmi"` yang halaman musisi).
 - Kode dan dependensi mati (`src/utils/cn.ts`, `navigate`, `clsx`, `tailwind-merge`) sudah
   dihapus pada Fase 2; jangan memasukkannya lagi.
+- Field manifest yang tidak dipakai UI sudah dihapus pada Fase 3 (`id`, `nama`, `verifikasi`,
+  `modified`, `credit`, `description`). Jangan menuliskannya lagi di `build-manifest.mjs`; field
+  asalnya tetap dibaca dari `found.json` untuk membentuk `alt` dan laporan.
 - Jangan commit perubahan kecuali diminta secara eksplisit.
 
 ## Alur untuk sesi berikutnya
 
-1. Baca `docs/PLAN.md` bagian Fase 3 dan mulai dari item 10.
-2. Kerjakan satu item, perbarui checkbox dan baris status di `docs/PLAN.md` serta status di
-   `docs/AUDIT.md` bila relevan.
-3. Jalankan pemeriksaan yang relevan (minimal `npm run lint`, `npm run typecheck`,
-   `npm run test:scripts`, `npm test`, `npm run build`).
+1. Semua item `docs/PLAN.md` (Fase 1–3) sudah selesai; perubahan Fase 3 menunggu commit bila
+   diminta. Pekerjaan berikutnya ada di bagian "Di luar rencana ini" pada `PLAN.md`.
+2. Perbarui checkbox dan baris status di `docs/PLAN.md` serta status di `docs/AUDIT.md` bila
+   mengerjakan hal baru.
+3. Jalankan pemeriksaan: `npm run lint`, `npm run typecheck`, `npm run test:scripts`, `npm test`,
+   `npm run build`, `npm audit`.
 4. Bila mengubah `mya`/data atau `build-manifest.mjs`, jalankan `node scripts/build-manifest.mjs`
    dan pastikan `scripts/out/verify.txt` tidak memuat `<<` yang tidak dijelaskan.
 5. Commit hanya bila diminta.
