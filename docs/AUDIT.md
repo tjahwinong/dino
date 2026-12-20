@@ -5,7 +5,7 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 
 > **Status tindak lanjut (2026-12-20):** Temuan 1–3 sudah diperbaiki pada Fase 1 (commit
 > `7d68785`); temuan 4–9 selesai pada Fase 2 (commit `6435b5a`); temuan 10–11 selesai pada Fase 3
-> (working tree, belum di-commit). Rincian dan hasil pemeriksaan ada di `PLAN.md`. Isi laporan di
+> (commit `5284315`). Rincian dan hasil pemeriksaan ada di `PLAN.md`. Isi laporan di
 > bawah dipertahankan sebagai catatan audit awal. Ringkasan lanjutan untuk sesi baru ada di
 > `AGENTS.md`.
 

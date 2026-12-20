@@ -4,7 +4,7 @@ Acuan: `AUDIT.md` (temuan 1–11). Urutan pengerjaan mengikuti prioritas: benar 
 cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu commit terpisah (bila diminta).
 
 **Status (2026-12-20):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
-selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di working tree (belum di-commit).
+selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di commit `5284315`.
 Pemeriksaan terakhir lolos: `npm run lint`, `npm run typecheck`, `npm run test:scripts` (3 test),
 `npm test` (3 test parser + 11 test Playwright), `npm run build` (527,94 kB / 123,15 kB gzip), dan
 `npm audit` (0 kerentanan); `scripts/out/verify.txt` tidak memuat `<<` (7 selisih PBDB dijelaskan
@@ -218,7 +218,7 @@ build 561,47 kB / 126,80 kB gzip; manifest hanya berubah pada tanggal `dibuat`).
 - [x] `npm run build` — `dist/index.html` 561,47 → 527,94 kB (-33,53 kB); gzip 126,80 → 123,15 kB
 - [x] `npm audit` — 0 kerentanan
 - [x] `node scripts/build-manifest.mjs` — 0 perubahan tak terduga selain tanggal; `verify.txt` tanpa `<<`
-- [ ] `git status` bersih setelah commit
+- [x] `git status` bersih setelah commit
 
 ## Di luar rencana ini
 

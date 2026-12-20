@@ -5,9 +5,8 @@ dokumentasi proyek adalah **Indonesia**.
 
 ## Status per 2026-12-20
 
-- Commit terakhir: `6435b5a` — "Selesaikan Fase 2: parser data bersama, pengaman aset, test, dan
-  pembersihan" (setelah `7d68785` Fase 1 dan `f0df97e` dokumentasi). Perubahan Fase 3 masih di
-  working tree (belum di-commit).
+- Commit terakhir: `5284315` — "Selesaikan Fase 3: navigasi per kategori dan pangkas manifest"
+  (setelah `6435b5a` Fase 2, `7d68785` Fase 1, dan `f0df97e` dokumentasi). Working tree bersih.
 - **Fase 1 (Temuan 1–3) selesai** dan sudah di-commit:
   - `sessionStorage` di `Timeline.tsx`/`Home.tsx` sudah dijaga `try/catch`.
   - `buildRound` di `Quiz.tsx` diekspor; pengecoh arti nama disaring unik berdasarkan `id` dan `arti`.
@@ -27,7 +26,7 @@ dokumentasi proyek adalah **Indonesia**.
   - README memuat perintah `lint`, `typecheck`, `test:scripts`, `test` + Playwright, `build`,
     `preview`, kebutuhan Node, dan ImageMagick.
   - `src/utils/cn.ts`, `navigate`, `clsx`, dan `tailwind-merge` sudah dihapus.
-- **Fase 3 (Temuan 10–11) selesai** (working tree, belum di-commit):
+- **Fase 3 (Temuan 10–11) selesai** di commit `5284315`:
   - Navigasi sebelumnya/berikutnya di `Detail.tsx` difilter per kategori (`dinosaurs` /
     `otherAnimals`) dan label navigasi menyesuaikan (`Dinosaurus lain` / `Hewan prasejarah lain`);
     test Playwright Dilophosaurus dan Pteranodon ditambahkan (total 11 test Playwright).
@@ -104,8 +103,8 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
 
 ## Alur untuk sesi berikutnya
 
-1. Semua item `docs/PLAN.md` (Fase 1–3) sudah selesai; perubahan Fase 3 menunggu commit bila
-   diminta. Pekerjaan berikutnya ada di bagian "Di luar rencana ini" pada `PLAN.md`.
+1. Semua item `docs/PLAN.md` (Fase 1–3) sudah selesai dan di-commit. Pekerjaan berikutnya ada di
+   bagian "Di luar rencana ini" pada `PLAN.md`.
 2. Perbarui checkbox dan baris status di `docs/PLAN.md` serta status di `docs/AUDIT.md` bila
    mengerjakan hal baru.
 3. Jalankan pemeriksaan: `npm run lint`, `npm run typecheck`, `npm run test:scripts`, `npm test`,
