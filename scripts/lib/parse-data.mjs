@@ -21,6 +21,7 @@ export function parseEntries(text, { non = false } = {}) {
       nama: field(block, "nama"),
       ilmiah: field(block, "ilmiah"),
       wiki: field(block, "wiki"),
+      kelompok: field(block, "kelompok"),
       non,
     };
     const mya = block.match(/\bmya:\s*\[\s*(\d+)\s*,\s*(\d+)\s*\]/);

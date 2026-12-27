@@ -16,12 +16,19 @@ export interface ImageAsset {
   jenis: "fosil" | "rekonstruksi" | "lain"; // "lain" = tidak ditampilkan sebagai bukti fosil
   catatan?: string; // mis. peringatan rekonstruksi kurang akurat/usang
 }
+export interface AudioSource {
+  title: string;
+  author: string;
+  pageUrl: string;
+  license: string;
+  licenseUrl: string;
+}
 export interface AudioAsset {
   url: string;
   status: "tersedia" | "placeholder";
   transcript: string | null;
   label: string | null; // mis. "Rekonstruksi suara, bukan rekaman asli"
-  source: { title: string; author: string; pageUrl: string; license: string; licenseUrl: string } | null;
+  source: AudioSource | null;
 }
 export interface Sumber {
   judul: string;

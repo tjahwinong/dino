@@ -12,6 +12,32 @@ const found = JSON.parse(fs.readFileSync("scripts/out/found.json", "utf8"));
 const prevItems = fs.existsSync("src/data/manifest.json")
   ? (JSON.parse(fs.readFileSync("src/data/manifest.json", "utf8")).items ?? {})
   : {};
+const AUDIO_CATALOG_PATH = "scripts/audio-catalog.json";
+const audioCatalog = fs.existsSync(AUDIO_CATALOG_PATH)
+  ? JSON.parse(fs.readFileSync(AUDIO_CATALOG_PATH, "utf8"))
+  : { suara: {}, kelompok: {}, khusus: {} };
+const AUDIO_LABEL = "Efek/rekonstruksi suara — bukan rekaman dinosaurus asli";
+
+function katalogAudio(d) {
+  const kunci = audioCatalog.khusus?.[d.id] ?? audioCatalog.kelompok?.[d.kelompok];
+  const item = kunci ? audioCatalog.suara?.[kunci] : null;
+  if (!item?.url || !item.source) return null;
+  const berkas = path.join("public", item.url);
+  if (!fs.existsSync(berkas) || fs.statSync(berkas).size <= 1000) return null;
+  return {
+    url: item.url,
+    status: "tersedia",
+    transcript: item.transcript ?? null,
+    label: item.label ?? AUDIO_LABEL,
+    source: {
+      title: item.source.title,
+      author: item.source.author,
+      pageUrl: item.source.pageUrl,
+      license: item.source.license,
+      licenseUrl: item.source.licenseUrl,
+    },
+  };
+}
 
 const list = [];
 for (const f of fs.readdirSync("src/data").filter((f) => /^(dinos-.*|non-dinosaurus)\.ts$/.test(f)).sort()) {
@@ -46,8 +72,6 @@ for (const d of list) {
   const audPath = `public/assets/audio/${d.id}.mp3`;
   const imgOk = fs.existsSync(imgPath) && fs.statSync(imgPath).size >= MIN_IMG;
   if (!fs.existsSync(imgPath)) fs.writeFileSync(imgPath, "");
-  const audFileOk = fs.existsSync(audPath) && fs.statSync(audPath).size > 1000;
-  if (!fs.existsSync(audPath)) fs.writeFileSync(audPath, "");
 
   const im = imgOk ? f.image : null;
   const keepImg = imgOk && prevImage?.status === "tersedia" && prevImage.source;
@@ -59,7 +83,18 @@ for (const d of list) {
     const tipe = FOSSIL_RE.test(im.description + " " + im.file) ? "foto kerangka atau fosil" : "ilustrasi atau rekonstruksi";
     alt = `${d.nama}: ${tipe} dari Wikimedia Commons. Keterangan asli (bahasa Inggris): ${im.description || im.file.replace(/^File:/, "").replace(/\.\w+$/, "")}`.slice(0, 300);
   }
-  const audOk = audFileOk && prevAudio?.status === "tersedia" && prevAudio.source;
+  const audFileOk = fs.existsSync(audPath) && fs.statSync(audPath).size > 1000;
+  const audOk = audFileOk && prevAudio?.status === "tersedia" && prevAudio.source && prevAudio.url === `assets/audio/${d.id}.mp3`;
+  const audio = audOk
+    ? {
+        url: prevAudio.url,
+        status: "tersedia",
+        transcript: prevAudio.transcript ?? null,
+        label: prevAudio.label ?? AUDIO_LABEL,
+        source: prevAudio.source,
+      }
+    : katalogAudio(d);
+  if (!audio && !fs.existsSync(audPath)) fs.writeFileSync(audPath, "");
 
   let rekonstruksi = null;
   const isRekPrimary = jenis === "rekonstruksi";
@@ -95,16 +130,16 @@ for (const d of list) {
       source: keepImg ? prevImage.source : im ? { file: im.file, pageUrl: im.pageUrl, author: im.author, license: im.license, licenseUrl: im.licenseUrl } : null,
     },
     rekonstruksi,
-    audio: {
+    audio: audio ?? {
       url: `assets/audio/${d.id}.mp3`,
-      status: audOk ? "tersedia" : "placeholder",
-      transcript: audOk ? prevAudio.transcript ?? null : null,
-      label: audOk ? prevAudio.label ?? "Efek/rekonstruksi suara — bukan rekaman dinosaurus asli" : null,
-      source: audOk ? prevAudio.source : null,
+      status: "placeholder",
+      transcript: null,
+      label: null,
+      source: null,
     },
     sumber,
   };
-  if (!audOk) missingAudio.push(d);
+  if (!audio) missingAudio.push(d);
 
   // laporan verifikasi
   const ex = (f.extract || "");
@@ -128,13 +163,14 @@ fs.writeFileSync("scripts/out/verify.txt", verify.join("\n"));
 const manifest = {
   versi: 2,
   dibuat: new Date().toISOString().slice(0, 10),
-  catatan: "Manifest aset terpusat. Ganti berkas di public/assets/dinosaurs/<id>.webp atau public/assets/audio/<id>.mp3 dengan nama yang sama, lalu perbarui entri ini (status, jenis, sumber, lisensi, atribusi).",
+  catatan: "Manifest aset terpusat. Ganti berkas di public/assets/dinosaurs/<id>.webp dengan nama yang sama, lalu perbarui entri ini (status, jenis, sumber, lisensi, atribusi). Audio memakai efek suara rekaan bersama dari scripts/audio-catalog.json di public/assets/audio/<slug>.mp3; jangan mengklaimnya sebagai rekaman asli.",
   umum: [
     { judul: "International Chronostratigraphic Chart (ICS)", url: "https://stratigraphy.org/chart", jenis: "Skala waktu geologi resmi" },
     { judul: "Paleobiology Database (PBDB)", url: "https://paleobiodb.org/", jenis: "Basis data paleontologi" },
     { judul: "Natural History Museum, London — Dino Directory", url: "https://www.nhm.ac.uk/discover/dino-directory/", jenis: "Museum" },
     { judul: "Wikipedia (bahasa Inggris) — artikel dinosaurus", url: "https://en.wikipedia.org/wiki/List_of_dinosaur_genera", jenis: "Ensiklopedia daring, CC BY-SA 4.0" },
     { judul: "Wikimedia Commons", url: "https://commons.wikimedia.org/", jenis: "Sumber gambar" },
+    { judul: "Freesound — efek suara CC0", url: "https://freesound.org/", jenis: "Basis data audio, CC0 (efek suara rekaan)" },
   ],
   items,
 };
@@ -150,9 +186,9 @@ const md = [
   `- Gambar utama/fosil tersedia: **${ok} dari ${list.length}** entri`,
   `- Gambar utama/fosil belum ditemukan (berkas kosong sudah dibuat): **${missingImg.length}**`,
   `- Rekonstruksi artistik tersedia: **${rekOk} dari ${list.length}** entri (termasuk entri yang gambar utamanya sudah merupakan rekonstruksi)`,
-  `- Audio tersedia: **${list.length - missingAudio.length}** · belum tersedia: **${missingAudio.length}** (semua berkas \`.mp3\` kosong dibuat sebagai placeholder)`,
+  `- Audio tersedia: **${list.length - missingAudio.length}** · belum tersedia: **${missingAudio.length}** ${missingAudio.length === 0 && Object.keys(audioCatalog.suara || {}).length ? "(efek suara rekaan CC0 bersama dari `scripts/audio-catalog.json`, bukan rekaman asli)" : "(berkas `.mp3` kosong dibuat sebagai placeholder)"}`,
   "",
-  "Cara mengganti: timpa berkas kosong dengan berkas asli bernama sama, lalu perbarui entri di `src/data/manifest.json` (status → `tersedia`, isi `source`, lisensi, atribusi) atau jalankan ulang skrip. Berkas rekonstruksi diletakkan di `public/assets/dinosaurs/rekonstruksi/<id>.webp`.",
+  "Cara mengganti: timpa berkas kosong dengan berkas asli bernama sama, lalu perbarui entri di `src/data/manifest.json` (status → `tersedia`, isi `source`, lisensi, atribusi) atau jalankan ulang skrip. Berkas rekonstruksi diletakkan di `public/assets/dinosaurs/rekonstruksi/<id>.webp`. Efek suara rekaan diatur di `scripts/audio-catalog.json` dan disimpan bersama di `public/assets/audio/<slug>.mp3`.",
   "",
   "## Gambar utama yang belum ditemukan",
   "",
@@ -165,9 +201,13 @@ const md = [
   "",
   "## Audio yang belum ditemukan",
   "",
-  "Tidak ditemukan audio berlisensi terbuka yang sesuai untuk entri berikut (dan perlu diingat: dinosaurus tidak punya rekaman asli; audio hanya bisa berupa efek/rekonstruksi yang diberi label).",
-  "",
-  ...missingAudio.map((d) => `- [ ] \`${d.id}\` → \`public/assets/audio/${d.id}.mp3\``),
+  ...(missingAudio.length === 0
+    ? ["Tidak ada. Semua entri memakai efek suara rekaan berlisensi CC0; dinosaurus tidak punya rekaman asli dan setiap pemutar memberi label rekaan."]
+    : [
+        "Entri berikut belum mendapat efek suara rekaan (dinosaurus tidak punya rekaman asli; audio hanya bisa berupa efek berlabel).",
+        "",
+        ...missingAudio.map((d) => `- [ ] \`${d.id}\` → \`public/assets/audio/${d.id}.mp3\``),
+      ]),
   "",
 ].join("\n");
 fs.mkdirSync("docs", { recursive: true });

@@ -4,13 +4,14 @@ Acuan: `AUDIT.md` (temuan 1–11) dan audit kedua (12 temuan, Fase 4). Urutan pe
 prioritas: benar → aman → teruji → cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu
 commit terpisah (bila diminta).
 
-**Status (2026-12-20):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
+**Status (2026-12-27):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
 selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di commit `5284315`; Fase 4 (tindak
 lanjut audit kedua, 12 temuan) selesai di commit `7837218`; Opsi B (foto fosil + rekonstruksi
-artistik) selesai di commit `7af1af7`.
-Pemeriksaan terakhir setelah Opsi B lolos: `npm run lint`, `npm run typecheck`,
-`npm run test:scripts` (4 test), `npm test` (4 test skrip + 17 test Playwright), `npm run build`
-(576,05 kB / 132,43 kB gzip), dan `npm audit` (0 kerentanan); `scripts/out/verify.txt` tidak
+artistik) selesai di commit `7af1af7`. **Opsi 1 (verifikasi fakta/gambar) dan Opsi 3 (audio CC0)
+selesai dikerjakan 2026-12-27, belum di-commit** (rincian di bagian "Tindak lanjut di luar rencana").
+Pemeriksaan terakhir setelah Opsi 1 dan 3 lolos: `npm run lint`, `npm run typecheck`,
+`npm run test:scripts` (5 test), `npm test` (5 test skrip + 18 test Playwright), `npm run build`
+(617,69 kB / 134,51 kB gzip), dan `npm audit` (0 kerentanan); `scripts/out/verify.txt` tidak
 memuat `<<` (7 selisih PBDB dijelaskan sebagai `catatan:`). Ringkasan lanjutan ada di `AGENTS.md`.
 
 ## Fase 1 — Harus diperbaiki (wajib lebih dulu)
@@ -272,10 +273,42 @@ Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
 
 ## Di luar rencana ini
 
-- Verifikasi ulang kebenaran seluruh fakta, lafal, ukuran, dan subjek gambar ke sumber luar.
-- Pengujian Firefox/WebKit dan hosting subpath.
-- Audio asli (semua placeholder kosong tetap dipertahankan sampai aset berlisensi tersedia).
+- [x] **Opsi 1 — Verifikasi ulang kebenaran fakta, lafal, ukuran, subjek gambar, dan lisensi ke
+  sumber luar** (dikerjakan 2026-12-27, belum di-commit). 117 artikel Wikipedia dan 224 sumber
+  gambar Commons diperiksa langsung; semua gambar berlisensi terbuka. Diperbaiki: `wiki`
+  Miragaia/Tawa/Saturnalia, `ilmiah` Ornithomimus (`edmontonicus`), gambar Miragaia menjadi foto
+  fosil CC BY-SA 3.0 (Ghedoghedo), umur Dilophosaurus `[196, 186]` dan Shunosaurus `[161, 157]`
+  (+`ragu`), ukuran Lesothosaurus `±1–2 m` (+`ragu`), arti Massospondylus, dan `ragu` sinonim
+  Miragaia. Tawa dan Saturnalia kini placeholder jujur karena tidak ada foto fosil layak →
+  total 8 placeholder gambar utama. Pemeriksaan PBDB memakai field `fea`/`lla`: 0 selisih liar,
+  tetap 7 `catatan:` terdokumentasi. Rincian di `AGENTS.md`.
+- [x] **Opsi 3 — Audio berlisensi terbuka** (dikerjakan 2026-12-27, belum di-commit). 10 efek
+  suara generik CC0 dari Freesound (total 2.082.914 byte) di `public/assets/audio/<slug>.mp3`,
+  dipetakan lewat `scripts/audio-catalog.json` (kelompok + 30 override per ID). Semua 117 entri
+  berstatus `tersedia` dengan label seragam "Efek suara rekaan — bukan rekaman asli hewan purba.";
+  tidak ada rekaman asli yang diklaim. 117 placeholder audio kosong lama dihapus; halaman Kredit
+  menampilkan tabel kredit audio per sumber; test katalog audio bersama ditambahkan. Rincian di
+  `AGENTS.md`.
+- [ ] **Opsi 4 — 8 gambar utama placeholder** (`cetiosaurus`, `shunosaurus`, `archaeopteryx`,
+  `anchiornis`, `minmi`, `leaellynasaura`, `tawa`, `saturnalia`): cari pengganti yang layak atau
+  pertahankan placeholder jujur.
+- [ ] **Opsi 6 — 5 rekonstruksi bertanda kurang akurat/usang**: tinjau ulang atau ganti.
+- [ ] Pengujian Firefox/WebKit dan hosting subpath.
 - **Selesai di luar rencana: Opsi B — foto fosil dan rekonstruksi artistik** (commit `7af1af7`).
   Skema manifest versi 2 diperluas (`image` + `rekonstruksi`, bidang `jenis`), 113 gambar
   rekonstruksi dikonversi ke WebP di `public/assets/dinosaurs/rekonstruksi/`, Detail/Kredit
   ditambahi, tes (17 Playwright) dan dokumen diperbarui (lihat `AGENTS.md`).
+
+## Tindak lanjut di luar rencana — 2026-12-27 (Opsi 1 dan 3, belum di-commit)
+
+- **Verifikasi (Opsi 1):** 117 entri Wikipedia + 224 halaman Commons + PBDB + NHM + Freesound
+  diperiksa dengan cache di `scripts/out/audit/` (diabaikan Git). Semua sumber gambar berlisensi
+  terbuka. Perbaikan data ada di `src/data/dinos-jura.ts`, `dinos-trias.ts`, `dinos-kapur-3.ts`,
+  `scripts/out/found.json` lokal, dan `src/data/manifest.json`.
+- **Audio (Opsi 3):** 10 MP3 CC0 Freesound bersama di `public/assets/audio/`; katalog di
+  `scripts/audio-catalog.json`; `scripts/build-manifest.mjs` memetakan katalog + override manual;
+  `src/pages/Credits.tsx` menampilkan tabel kredit audio; `src/lib/manifest.ts` mengekspor
+  `AudioSource`; `scripts/lib/parse-data.mjs` membaca `kelompok`.
+- **Pemeriksaan:** lint, typecheck, `test:scripts` 5 test, `npm test` (5 skrip + 18 Playwright),
+  build 617,69 kB / 134,51 kB gzip, `npm audit` 0; `manifest.json` 291.527 byte (audio 117/0,
+  gambar utama 109/8, rekonstruksi 117/0); `verify.txt` tanpa `<<` dengan 7 `catatan:`.

@@ -13,12 +13,16 @@ test("beranda, navigasi, dan pencarian ensiklopedia", async ({ page }) => {
   await expect(page.getByRole("link", { name: "Lihat detail Stegosaurus" })).toBeVisible();
 });
 
-test("detail: fakta ilmiah, cerita berlabel, dan audio placeholder", async ({ page }) => {
+test("detail: fakta ilmiah, cerita berlabel, dan audio efek rekaan", async ({ page }) => {
   await page.goto("/#/dino/tyrannosaurus-rex");
   await expect(page.getByRole("heading", { level: 1, name: "Tyrannosaurus rex" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Fakta ilmiah" })).toBeVisible();
   await expect(page.getByText("Hanya imajinasi — bukan fakta ilmiah")).toBeVisible();
-  await expect(page.getByText("Audio belum tersedia")).toBeVisible({ timeout: 8000 });
+  await expect(page.getByRole("button", { name: "Putar audio Tyrannosaurus rex" })).toBeVisible({ timeout: 8000 });
+  await expect(page.getByText("Efek suara rekaan — bukan rekaman asli hewan purba.")).toBeVisible();
+  await expect(page.getByText("Transkrip audio")).toBeVisible();
+  await page.getByRole("button", { name: "Putar audio Tyrannosaurus rex" }).click();
+  await expect(page.getByRole("button", { name: "Jeda audio Tyrannosaurus rex" })).toBeVisible();
   await expect(page.locator("figure img").first()).toHaveJSProperty("complete", true);
   await expect(page.locator("figure img").nth(1)).toHaveJSProperty("complete", true);
 });
@@ -164,9 +168,9 @@ test("kuis tidak menampilkan opsi arti nama yang kembar", async ({ page }) => {
   });
   const arti = rounds.filter((q) => q.teks.startsWith("Apa arti nama"));
   expect(arti).toHaveLength(1);
-  expect(arti[0].teks).toContain("Kentrosaurus");
+  expect(arti[0].teks).toContain("Tuojiangosaurus");
   expect(new Set(arti[0].opsi).size).toBe(arti[0].opsi.length);
-  expect(arti[0].opsi[arti[0].benar]).toBe("“kadal berduri”");
+  expect(arti[0].opsi[arti[0].benar]).toBe("“kadal dari Sungai Tuo”");
 });
 
 test("tautan beranda dan footer mengatur ulang filter ensiklopedia", async ({ page }) => {
@@ -193,6 +197,18 @@ test("tautan beranda dan footer mengatur ulang filter ensiklopedia", async ({ pa
   await page.getByRole("link", { name: "Jelajah Dino" }).first().click();
   await page.getByRole("link", { name: /^Mulai menjelajah/ }).click();
   await expect(status).toContainText("Menampilkan 112 dari 112 dinosaurus");
+});
+
+test("kredit: audio efek rekaan CC0 ditampilkan per sumber", async ({ page }) => {
+  await page.goto("/#/kredit");
+  await expect(page.getByRole("heading", { name: "Kredit audio" })).toBeVisible();
+  const tabel = page.getByRole("table", { name: "Daftar kredit audio" });
+  await expect(tabel.locator("tbody tr")).toHaveCount(10);
+  const baris = tabel.getByRole("row", { name: /dinosaur roar 1/ });
+  await expect(baris).toContainText("Logicogonist");
+  await expect(baris).toContainText("CC0 1.0");
+  await expect(baris.getByRole("link", { name: "Freesound" })).toHaveAttribute("href", "https://freesound.org/people/Logicogonist/sounds/810951/");
+  await expect(page.getByText(/bukan rekaman asli hewan purba/).first()).toBeVisible();
 });
 
 test("favorit membuang ID lama dan duplikat saat dimuat", async ({ page }) => {

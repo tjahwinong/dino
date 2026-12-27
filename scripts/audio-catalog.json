@@ -1,0 +1,172 @@
+{
+  "versi": 1,
+  "catatan": "Efek suara generik CC0 dari Freesound (pratinjau HQ MP3), dipakai bersama per kelompok. Bukan rekaman asli dinosaurus; label dan transkrip wajib dipertahankan.",
+  "suara": {
+    "theropod-roar": {
+      "url": "assets/audio/theropod-roar.mp3",
+      "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+      "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+      "source": {
+        "title": "dinosaur roar 1",
+        "author": "Logicogonist",
+        "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "theropod-snarl": {
+      "url": "assets/audio/theropod-snarl.mp3",
+      "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+      "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+      "source": {
+        "title": "Dinosaur Snarl",
+        "author": "LaurenPonder",
+        "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "raptor-growl": {
+      "url": "assets/audio/raptor-growl.mp3",
+      "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+      "transcript": "Geraman dan desisan beberapa kali, seperti suara predator kecil. Efek suara rekaan.",
+      "source": {
+        "title": "Velociraptor_Growls.aif",
+        "author": "crcavol",
+        "pageUrl": "https://freesound.org/people/crcavol/sounds/154637/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "bird-chirp": {
+      "url": "assets/audio/bird-chirp.mp3",
+      "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+      "transcript": "Cicitan bernada tinggi yang menyerupai suara burung. Efek suara rekaan.",
+      "source": {
+        "title": "bird dinosaur chirps sound",
+        "author": "Mastersoundboy2005",
+        "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "sauropod-call": {
+      "url": "assets/audio/sauropod-call.mp3",
+      "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+      "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+      "source": {
+        "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+        "author": "Mastersoundboy2005",
+        "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "herbivore-call": {
+      "url": "assets/audio/herbivore-call.mp3",
+      "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+      "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+      "source": {
+        "title": "grazer_call.wav",
+        "author": "slugzilla",
+        "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "stegosaur-call": {
+      "url": "assets/audio/stegosaur-call.mp3",
+      "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+      "transcript": "Suara bernada rendah yang bergetar, seperti geraman hewan berzirah. Efek suara rekaan.",
+      "source": {
+        "title": "Stegosaurus.mp3",
+        "author": "WASasquatch",
+        "pageUrl": "https://freesound.org/people/WASasquatch/sounds/372006/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "pterosaur-call": {
+      "url": "assets/audio/pterosaur-call.mp3",
+      "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+      "transcript": "Pekikan melengking dan bergetar, seperti suara reptil terbang. Efek suara rekaan.",
+      "source": {
+        "title": "pterodactyl.wav",
+        "author": "stomachache",
+        "pageUrl": "https://freesound.org/people/stomachache/sounds/53263/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "marine-roar": {
+      "url": "assets/audio/marine-roar.mp3",
+      "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+      "transcript": "Raungan dalam yang bergema, seperti suara hewan laut raksasa. Efek suara rekaan.",
+      "source": {
+        "title": "Sea Creature Roar",
+        "author": "Bikkit99",
+        "pageUrl": "https://freesound.org/people/Bikkit99/sounds/837799/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "synapsid-call": {
+      "url": "assets/audio/synapsid-call.mp3",
+      "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+      "transcript": "Lengkingan panjang bernada rendah, seperti suara hewan purba. Efek suara rekaan.",
+      "source": {
+        "title": "Wildlife Creature Warning Howl",
+        "author": "qubodup",
+        "pageUrl": "https://freesound.org/people/qubodup/sounds/743078/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    }
+  },
+  "kelompok": {
+    "Theropoda": "theropod-roar",
+    "Sauropodomorpha": "sauropod-call",
+    "Ornithischia awal": "herbivore-call",
+    "Stegosauria": "stegosaur-call",
+    "Ornithopoda": "herbivore-call",
+    "Ceratopsia": "herbivore-call",
+    "Ankylosauria": "herbivore-call",
+    "Pachycephalosauria": "herbivore-call",
+    "Dinosaurus awal": "theropod-snarl",
+    "Pterosauria": "pterosaur-call",
+    "Reptil laut": "marine-roar",
+    "Synapsida": "synapsid-call"
+  },
+  "khusus": {
+    "velociraptor": "raptor-growl",
+    "deinonychus": "raptor-growl",
+    "utahraptor": "raptor-growl",
+    "microraptor": "raptor-growl",
+    "troodon": "raptor-growl",
+    "compsognathus": "bird-chirp",
+    "archaeopteryx": "bird-chirp",
+    "anchiornis": "bird-chirp",
+    "sinosauropteryx": "bird-chirp",
+    "oviraptor": "bird-chirp",
+    "citipati": "bird-chirp",
+    "gallimimus": "bird-chirp",
+    "ornithomimus": "bird-chirp",
+    "dilophosaurus": "theropod-snarl",
+    "cryolophosaurus": "theropod-snarl",
+    "guanlong": "theropod-snarl",
+    "monolophosaurus": "theropod-snarl",
+    "ceratosaurus": "theropod-snarl",
+    "tawa": "theropod-snarl",
+    "therizinosaurus": "theropod-snarl",
+    "gigantoraptor": "theropod-snarl",
+    "deinocheirus": "theropod-snarl",
+    "baryonyx": "theropod-snarl",
+    "suchomimus": "theropod-snarl",
+    "australovenator": "theropod-snarl",
+    "carnotaurus": "theropod-snarl",
+    "majungasaurus": "theropod-snarl",
+    "eodromaeus": "theropod-snarl",
+    "coelophysis": "theropod-snarl",
+    "liliensternus": "theropod-snarl"
+  }
+}

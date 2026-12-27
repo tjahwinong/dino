@@ -18,9 +18,15 @@ npm run build          # build produksi -> dist/index.html (single-file) + dist/
 npm run preview        # menyajikan hasil build
 ```
 
-Catatan: aplikasi memuat gambar/audio dari jalur relatif `assets/dinosaurs/<id>.webp` dan `assets/audio/<id>.mp3`
-(berasal dari `public/assets/...`). Sajikan seluruh folder `dist/` agar gambar terlihat. Bila hanya `index.html` yang disajikan,
-aplikasi tetap berjalan dan menampilkan placeholder "Gambar belum tersedia".
+Catatan: aplikasi memuat gambar dari jalur relatif `assets/dinosaurs/<id>.webp` (serta
+`assets/dinosaurs/rekonstruksi/<id>.webp`) dan audio dari `assets/audio/<slug>.mp3` (berasal dari
+`public/assets/...`). Sajikan seluruh folder `dist/` agar gambar dan audio terlihat. Bila hanya
+`index.html` yang disajikan, aplikasi tetap berjalan dan menampilkan placeholder "Gambar belum
+tersedia" atau "Audio belum tersedia".
+
+Semua audio saat ini adalah **efek suara rekaan** berlisensi CC0 dari Freesound (bukan rekaman asli
+hewan purba), dipetakan ke entri lewat `scripts/audio-catalog.json` dan diberi label jelas di
+pemutar serta halaman kredit.
 
 Skrip riset aset (`node scripts/fetch-assets.mjs`) butuh koneksi jaringan dan perintah `convert` dari
 [ImageMagick](https://imagemagick.org/) di `PATH` untuk mengonversi gambar ke WebP. Di Windows, pastikan
@@ -35,6 +41,7 @@ pesan jelas bila `convert` tidak ditemukan.
 - `src/data/manifest.json` — **manifest aset terpusat** (jalur, alt text, transkrip, sumber, lisensi, atribusi, status, jenis; `rekonstruksi` untuk gambar rekonstruksi artistik di `public/assets/dinosaurs/rekonstruksi/<id>.webp`)
 - `src/pages/*` — Beranda, Ensiklopedia, Detail, Garis Waktu, Kuis, Favorit, Kredit
 - `scripts/fetch-assets.mjs` — riset gambar (Wikimedia Commons) + verifikasi (PBDB, NHM, Wikipedia)
+- `scripts/audio-catalog.json` — katalog efek suara rekaan CC0 bersama (kelompok + override per ID)
 - `scripts/build-manifest.mjs` — membuat manifest (metadata manual untuk berkas yang sudah ada dipertahankan), placeholder kosong, dan `docs/ASET_YANG_PERLU_DIGANTI.md`
 - `docs/` — laporan audit, rencana perbaikan, dan daftar aset yang perlu diganti
 - `AGENTS.md` — ringkasan status terkini, perintah pemeriksaan, dan hal penting untuk melanjutkan sesi
@@ -49,15 +56,20 @@ pesan jelas bila `convert` tidak ditemukan.
 
 ## Mengganti gambar atau audio
 
-1. Letakkan berkas dengan nama persis `public/assets/dinosaurs/<id>.webp` (foto fosil/utama), `public/assets/dinosaurs/rekonstruksi/<id>.webp` (rekonstruksi artistik), atau `public/assets/audio/<id>.mp3`
-   (timpa berkas kosong yang sudah disiapkan).
+1. Untuk gambar, letakkan berkas dengan nama persis `public/assets/dinosaurs/<id>.webp` (foto
+   fosil/utama) atau `public/assets/dinosaurs/rekonstruksi/<id>.webp` (rekonstruksi artistik).
+   Untuk audio, tambahkan efek suara di `public/assets/audio/<slug>.mp3` dan daftarkan di
+   `scripts/audio-catalog.json` (`suara`), lalu petakan lewat `kelompok` atau override `khusus`
+   per ID. Override manual per-ID (`public/assets/audio/<id>.mp3`, > 1000 byte) juga didukung.
 2. Perbarui entri `id` itu di `src/data/manifest.json`: ubah `status` menjadi `"tersedia"`, lalu isi `source`
    (pembuat, halaman sumber, lisensi, tautan lisensi), `alt` (teks alternatif), dan `jenis`; untuk rekonstruksi isi entri
-   `rekonstruksi` (path, url, alt, status, source). Untuk audio isi `transcript`, `label`
-   (mis. "Rekonstruksi suara — bukan rekaman asli"), serta `source`. Bila `node scripts/build-manifest.mjs` dijalankan
-   lagi, metadata manual untuk berkas yang valid (status `tersedia` dan `source` terisi) dipertahankan. Aplikasi memeriksa
-   berkas saat dimuat: berkas kosong/rusak otomatis memakai placeholder.
+   `rekonstruksi` (path, url, alt, status, source). Untuk audio isi `transcript` dan `label`
+   (mis. "Efek suara rekaan — bukan rekaman asli hewan purba."), serta `source`; bila memakai katalog,
+   cukup jalankan ulang `node scripts/build-manifest.mjs`. Metadata manual untuk berkas yang valid
+   (status `tersedia` dan `source` terisi) dipertahankan. Aplikasi memeriksa berkas saat dimuat:
+   berkas kosong/rusak otomatis memakai placeholder.
 3. Jangan memakai aset berlisensi NonCommercial/NoDerivatives atau yang lisensinya tidak jelas.
+   Jangan mengklaim efek suara sebagai rekaman asli hewan purba.
 
 ## Daftar aset yang perlu diganti
 

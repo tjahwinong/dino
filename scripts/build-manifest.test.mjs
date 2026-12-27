@@ -149,3 +149,62 @@ export const triasDinos = [
     fs.rmSync(tmp, { recursive: true, force: true });
   }
 });
+
+test("build-manifest memakai katalog audio bersama tanpa membuat placeholder per entri", () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "jelajah-dino-audio-"));
+  try {
+    fs.mkdirSync(path.join(tmp, "src/data"), { recursive: true });
+    fs.mkdirSync(path.join(tmp, "scripts/out"), { recursive: true });
+    fs.mkdirSync(path.join(tmp, "public/assets/dinosaurs"), { recursive: true });
+    fs.mkdirSync(path.join(tmp, "public/assets/audio"), { recursive: true });
+    fs.writeFileSync(path.join(tmp, "src/data/dinos-trias.ts"), `
+export const triasDinos = [
+  {
+    id: "bersama", nama: "Bersama", ilmiah: "Bersama contohus",
+    mya: [120, 100], ukuran: "Panjang 2 m", kelompok: "Theropoda",
+  },
+  {
+    id: "tanpa", nama: "Tanpa", ilmiah: "Tanpa contohus",
+    mya: [120, 100], ukuran: "Panjang 3 m", kelompok: "Kelompok Lain",
+  },
+];
+`);
+    const found = Object.fromEntries(["bersama", "tanpa"].map((id) => [id, {
+      wikiTitle: id, wikiOk: true, extract: "", nhm: false, image: null,
+      pbdb: { fea: 125, lla: 95 },
+    }]));
+    fs.writeFileSync(path.join(tmp, "scripts/out/found.json"), JSON.stringify(found));
+    fs.writeFileSync(path.join(tmp, "scripts/audio-catalog.json"), JSON.stringify({
+      versi: 1,
+      suara: {
+        raungan: {
+          url: "assets/audio/raungan.mp3",
+          label: "Efek suara rekaan",
+          transcript: "Raungan contoh.",
+          source: { title: "Raungan", author: "Pembuat", pageUrl: "https://audio.example/raungan", license: "CC0 1.0", licenseUrl: "https://lic.example/cc0" },
+        },
+      },
+      kelompok: { Theropoda: "raungan" },
+      khusus: {},
+    }));
+    fs.writeFileSync(path.join(tmp, "public/assets/audio/raungan.mp3"), Buffer.alloc(1200, 1));
+
+    execFileSync(process.execPath, [SCRIPT], { cwd: tmp, stdio: "pipe" });
+    const manifest = JSON.parse(fs.readFileSync(path.join(tmp, "src/data/manifest.json"), "utf8"));
+
+    const bersama = manifest.items.bersama.audio;
+    assert.equal(bersama.status, "tersedia");
+    assert.equal(bersama.url, "assets/audio/raungan.mp3");
+    assert.equal(bersama.label, "Efek suara rekaan");
+    assert.equal(bersama.transcript, "Raungan contoh.");
+    assert.equal(bersama.source.author, "Pembuat");
+    assert.equal(fs.existsSync(path.join(tmp, "public/assets/audio/bersama.mp3")), false);
+
+    const tanpa = manifest.items.tanpa.audio;
+    assert.equal(tanpa.status, "placeholder");
+    assert.equal(tanpa.source, null);
+    assert.equal(fs.statSync(path.join(tmp, "public/assets/audio/tanpa.mp3")).size, 0);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+});

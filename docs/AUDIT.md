@@ -13,6 +13,15 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > artistik ditampilkan bersama (commit `7af1af7`, 17 test Playwright lolos). Skema manifest versi 2
 > diperluas (`image` + `rekonstruksi`, bidang `jenis`), 113 gambar rekonstruksi dikonversi ke WebP,
 > `Detail`/`Kredit` ditambahi, dan tes serta dokumen diperbarui.
+>
+> **2026-12-27 (belum di-commit):** Opsi 1 dan 3 selesai. Seluruh 117 artikel Wikipedia dan 224
+> sumber gambar Commons diverifikasi langsung (semua lisensi terbuka); data, judul Wikipedia, dan
+> gambar Miragaia/Tawa/Saturnalia diperbaiki, termasuk penggantian gambar Miragaia dengan foto fosil
+> CC BY-SA 3.0 dan placeholder jujur untuk Tawa/Saturnalia (total 8 placeholder gambar utama).
+> Audio kini memakai 10 efek suara generik CC0 Freesound yang dipetakan lewat
+> `scripts/audio-catalog.json` untuk semua 117 entri, dengan label jelas "Efek suara rekaan — bukan
+> rekaman asli hewan purba." Pemeriksaan: lint, typecheck, 5 test skrip, 18 test Playwright, build
+> 617,69 kB / 134,51 kB gzip, audit 0; detail di `AGENTS.md` dan `PLAN.md`.
 
 ## Ringkasan
 

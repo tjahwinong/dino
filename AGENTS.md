@@ -3,9 +3,30 @@
 Dokumen ini untuk melanjutkan pekerjaan di sesi baru. Bahasa aplikasi, data, komentar, dan
 dokumentasi proyek adalah **Indonesia**.
 
-## Status per 2026-12-20
+## Status per 2026-12-27
 
-- Commit Fase 4: "Selesaikan Fase 4: tindak lanjut audit kedua" (working tree bersih). Commit
+- **Opsi 1 (verifikasi fakta/gambar) dan Opsi 3 (audio CC0) selesai dikerjakan, belum di-commit**
+  (working tree berisi perubahan; commit terakhir `a6c98ad`). Rincian di bagian
+  "Opsi 1 dan 3 — 2026-12-27". Ringkasnya:
+  - 117 artikel Wikipedia dan 224 sumber gambar Commons diperiksa langsung; semua lisensi gambar
+    tetap terbuka. Diperbaiki: `wiki` Miragaia/Tawa/Saturnalia, `ilmiah` Ornithomimus
+    (`edmontonicus`), gambar Miragaia (foto fosil CC BY-SA 3.0 Ghedoghedo), umur
+    Dilophosaurus/Shunosaurus, ukuran Lesothosaurus ±1–2 m, arti Massospondylus. Tawa dan
+    Saturnalia kini placeholder jujur (tidak ada foto fosil layak) → 8 placeholder gambar utama.
+  - Audio: 10 efek suara generik CC0 dari Freesound (total 2.082.914 byte) di
+    `public/assets/audio/<slug>.mp3`, dipetakan lewat `scripts/audio-catalog.json` (kelompok + 30
+    override `khusus`). Semua 117 entri berstatus `tersedia` memakai 10 berkas bersama; 117
+    placeholder audio kosong lama dihapus. Label seragam: "Efek suara rekaan — bukan rekaman asli
+    hewan purba."
+  - `parseEntries` kini membaca `kelompok`; `build-manifest.mjs` mendukung katalog audio bersama;
+    `Credits.tsx` menampilkan tabel kredit audio per sumber; `tests/app.spec.ts` memeriksa pemutar
+    audio rekaan dan halaman kredit.
+  - Pemeriksaan lolos: lint, typecheck, `test:scripts` 5 test, `npm test` (5 skrip + 18 Playwright),
+    build 617,69 kB / 134,51 kB gzip, `npm audit` 0. `scripts/out/verify.txt` tanpa `<<`, 7
+    `catatan:`. `manifest.json` 291.527 byte. Belum diuji Firefox/WebKit.
+
+- Status sebelumnya per 2026-12-20: commit Fase 4: "Selesaikan Fase 4: tindak lanjut audit kedua"
+  (working tree bersih saat itu). Commit
   sebelumnya: `3b4012f` — "Perbarui status dokumentasi setelah commit Fase 3" (setelah `5284315`
   Fase 3, `6435b5a` Fase 2, `7d68785` Fase 1, dan `f0df97e` dokumentasi).
 - **Fase 1 (Temuan 1–3) selesai** dan sudah di-commit:
@@ -58,7 +79,54 @@ dokumentasi proyek adalah **Indonesia**.
   (4 test), `npm test` (4 test skrip + 14 test Playwright Chromium), `npm run build`
   (502,89 kB / 122,40 kB gzip), `npm audit` (0 kerentanan).
 
-## Opsi B — 2026-12-20 (commit `7af1af7`, working tree bersih)
+## Opsi 1 dan 3 — 2026-12-27 (belum di-commit)
+
+- **Opsi 1 — verifikasi fakta, lafal, ukuran, subjek gambar, dan lisensi:**
+  - Cache `scripts/out/audit/` (`fix-cache.json`, `full-wiki.json`, `freesound-probe.json`,
+    `pbdb-report.json`, `refined.json`, `nhm.json`; diabaikan Git) dipakai untuk memeriksa 117
+    artikel Wikipedia, 224 halaman Commons, PBDB, NHM, dan Freesound. Semua sumber gambar berlisensi
+    terbuka (0 masalah lisensi/`pageUrl`/author).
+  - `scripts/out/found.json` lokal diperbarui: `wikiTitle`/`extract` Miragaia (`Miragaia
+    longicollum`), Tawa (`Tawa hallae`), Saturnalia (`Saturnalia tupiniquim`); gambar Miragaia
+    menjadi foto fosil; `image: null` untuk Tawa dan Saturnalia.
+  - Data: `dilophosaurus` `mya: [196, 186]` + `ragu`; `shunosaurus` `mya: [161, 157]` + `ragu`;
+    `lesothosaurus` ukuran `Panjang ±1–2 m (perkiraan)` + `ragu` (NHM 1 m); `massospondylus` arti
+    `"tulang belakang yang lebih panjang"`; `miragaia` `wiki` + `ragu` sinonim junior Dacentrurus;
+    `tawa`, `saturnalia` `wiki` ditambah; `ornithomimus` `ilmiah` `Ornithomimus edmontonicus`.
+  - Aset: `public/assets/dinosaurs/miragaia.webp` diganti foto
+    `File:Miragaia longicollum (fossil).jpg` (CC BY-SA 3.0, Ghedoghedo), WebP 800×444, 42.226 byte;
+    `tawa.webp` dan `saturnalia.webp` dikosongkan (0 byte). Placeholder gambar utama menjadi 8:
+    `cetiosaurus`, `shunosaurus`, `archaeopteryx`, `anchiornis`, `minmi`, `leaellynasaura`, `tawa`,
+    `saturnalia`.
+  - Verifikasi PBDB memakai field `fea`/`lla` (bukan `firstapp_max_ma`): 0 missing/error, tetap 7
+    selisih terdokumentasi (`tuojiangosaurus`, `microraptor`, `minmi`, `leaellynasaura`,
+    `dreadnoughtus`, `amargasaurus`, `gigantoraptor`). Ejaan `Mosasaurus hoffmannii` dipertahankan
+    (Wikipedia memakai `hoffmanni`; tidak diubah tanpa bukti typo).
+- **Opsi 3 — audio berlisensi terbuka:**
+  - 10 MP3 efek suara generik CC0 Freesound diunduh ke `public/assets/audio/`: `theropod-roar`,
+    `theropod-snarl`, `raptor-growl`, `bird-chirp`, `sauropod-call`, `herbivore-call`,
+    `stegosaur-call`, `pterosaur-call`, `marine-roar`, `synapsid-call` (total 2.082.914 byte).
+  - `scripts/audio-catalog.json` memuat `suara` (URL, label, transkrip, sumber CC0), `kelompok`
+    (pemetaan kategori → slug), dan `khusus` (30 override per ID). Label seluruh audio:
+    `Efek suara rekaan — bukan rekaman asli hewan purba.`
+  - `scripts/build-manifest.mjs`: `katalogAudio(d)` memetakan tiap entri ke slug katalog; override
+    manual per-ID (`assets/audio/<id>.mp3`, > 1000 byte, ber-`source`) tetap didukung; entri tanpa
+    pemetaan/manual mendapat placeholder kosong. 117 placeholder audio kosong lama dihapus.
+    `scripts/out/verify.txt`/`docs/ASET_YANG_PERLU_DIGANTI.md` kini melaporkan audio 117/0.
+  - `src/lib/manifest.ts` mengekspor `AudioSource`; `src/pages/Credits.tsx` menampilkan tabel kredit
+    audio per sumber (10 baris) + penjelasan efek rekaan; `build-manifest.mjs` menambah Freesound ke
+    `umum`.
+  - `scripts/lib/parse-data.mjs` kini membaca field `kelompok`; test parser/build-manifest
+    diperbarui (katalog audio bersama, tanpa placeholder per entri). Total `test:scripts` 5 test,
+    Playwright 18 test.
+  - Ukuran: `src/data/manifest.json` 247.595 → 291.527 byte (+43.932, metadata audio);
+    `dist/index.html` 576,05 → 617,69 kB; gzip 132,43 → 134,51 kB.
+- **Jebakan baru:** `fetch-assets.mjs` tetap tidak mengurus audio; menambah audio gunakan
+  `scripts/audio-catalog.json` (atau override manual per-ID) lalu jalankan `build-manifest.mjs`.
+  `build-manifest.mjs` tetap membutuhkan `scripts/out/found.json`; tanpa cache itu hentikan dengan
+  petunjuk. Docs `ASET_YANG_PERLU_DIGANTI.md` sekarang menyebut audio sebagai efek rekaan CC0.
+
+## Opsi B — 2026-12-20 (commit `7af1af7`, working tree bersih saat itu)
 - Foto fosil/utama dan rekonstruksi artistik ditampilkan bersama.
   - `src/lib/manifest.ts` + `src/data/manifest-data.ts`: skema `image` + `rekonstruksi`, bidang
     `jenis`, `pilihGaleri`; build selalu mempertahankan `items` dari manifest JSON.
@@ -131,8 +199,8 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
   dari sebelum Fase 4 bisa berisi `done: true` palsu (mis. NHM error atau unduhan gagal); hapus
   entri itu bila ingin mencoba ulang. Jalur jaringan/ImageMagick tidak diuji otomatis di sini.
 - Parser data ada di `scripts/lib/parse-data.mjs` dan dipakai kedua skrip. Entri dipisah pada batas
-  `id:`; field `nama`, `ilmiah`, `wiki`, `mya`, `ukuran`, dan `ragu` boleh ditulis di baris
-  terpisah. Tambah test di `scripts/parse-data.test.mjs` bila mengubah aturan parser.
+  `id:`; field `nama`, `ilmiah`, `wiki`, `kelompok`, `mya`, `ukuran`, dan `ragu` boleh ditulis di
+  baris terpisah. Tambah test di `scripts/parse-data.test.mjs` bila mengubah aturan parser.
 - Jangan menghapus atau mengosongkan `ragu` hanya untuk menghilangkan `<<`. Jika selisih PBDB nyata,
   jelaskan perbedaannya di `ragu` (sebut "PBDB") agar tercatat sebagai `catatan:`.
 - Keputusan Fase 1 yang perlu dipertahankan: `argentinosaurus` memakai `mya: [110, 106]` karena
@@ -151,8 +219,10 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
 
 ## Alur untuk sesi berikutnya
 
-1. Semua item `docs/PLAN.md` (Fase 1–4) serta Opsi B sudah selesai dan di-commit. Pekerjaan
-   berikutnya ada di bagian "Di luar rencana ini" pada `PLAN.md`.
+1. Semua item `docs/PLAN.md` (Fase 1–4), Opsi B, serta Opsi 1 dan 3 sudah selesai; Opsi 1 dan 3
+   belum di-commit per 2026-12-27. Pekerjaan berikutnya: Opsi 4 (8 gambar utama placeholder),
+   Opsi 6 (5 rekonstruksi bertanda kurang akurat/usang), lalu Firefox/WebKit dan hosting subpath
+   (lihat "Di luar rencana ini" pada `PLAN.md`).
 2. Perbarui checkbox dan baris status di `docs/PLAN.md` serta status di `docs/AUDIT.md` bila
    mengerjakan hal baru.
 3. Jalankan pemeriksaan: `npm run lint`, `npm run typecheck`, `npm run test:scripts`, `npm test`,

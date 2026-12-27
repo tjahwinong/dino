@@ -142,7 +142,7 @@ export const kapurDinos3: DinoRaw[] = [
     cerita: "Daspletosaurus menyentuh tanah dengan moncongnya, merasakan getaran langkah mangsa.",
   },
   {
-    id: "ornithomimus", nama: "Ornithomimus", ilmiah: "Ornithomimus edmonticus", lafal: "OR-nith-oh-MY-mus", arti: "“peniru burung”",
+    id: "ornithomimus", nama: "Ornithomimus", ilmiah: "Ornithomimus edmontonicus", lafal: "OR-nith-oh-MY-mus", arti: "“peniru burung”",
     periode: "kapur", mya: [76, 66], wilayah: ["Amerika Utara"], lokasi: "Alberta (Kanada), Colorado (AS)",
     makan: "Omnivor", ukuran: "Panjang ±3,5 m (perkiraan)", kelompok: "Theropoda",
     ciri: "Ramping, kaki panjang, paruh tanpa gigi.",

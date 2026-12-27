@@ -1,7 +1,7 @@
 {
  "versi": 2,
- "dibuat": "2026-12-20",
- "catatan": "Manifest aset terpusat. Ganti berkas di public/assets/dinosaurs/<id>.webp atau public/assets/audio/<id>.mp3 dengan nama yang sama, lalu perbarui entri ini (status, jenis, sumber, lisensi, atribusi).",
+ "dibuat": "2026-12-27",
+ "catatan": "Manifest aset terpusat. Ganti berkas di public/assets/dinosaurs/<id>.webp dengan nama yang sama, lalu perbarui entri ini (status, jenis, sumber, lisensi, atribusi). Audio memakai efek suara rekaan bersama dari scripts/audio-catalog.json di public/assets/audio/<slug>.mp3; jangan mengklaimnya sebagai rekaman asli.",
  "umum": [
   {
    "judul": "International Chronostratigraphic Chart (ICS)",
@@ -27,6 +27,11 @@
    "judul": "Wikimedia Commons",
    "url": "https://commons.wikimedia.org/",
    "jenis": "Sumber gambar"
+  },
+  {
+   "judul": "Freesound — efek suara CC0",
+   "url": "https://freesound.org/",
+   "jenis": "Basis data audio, CC0 (efek suara rekaan)"
   }
  ],
  "items": {
@@ -59,11 +64,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/dilophosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -112,11 +123,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/massospondylus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -165,11 +182,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/scelidosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -218,11 +241,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/lesothosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -271,11 +300,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/cryolophosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -324,11 +359,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/heterodontosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -378,11 +419,17 @@
     "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang."
    },
    "audio": {
-    "url": "assets/audio/lufengosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -431,11 +478,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/anchisaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -484,11 +537,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/megalosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -531,11 +590,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/cetiosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -578,11 +643,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/shunosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -631,11 +702,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/mamenchisaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -684,11 +761,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/yangchuanosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -737,11 +820,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/guanlong.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -790,11 +879,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/monolophosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -843,11 +938,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/allosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -896,11 +997,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/ceratosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -949,11 +1056,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/stegosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/stegosaur-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara bernada rendah yang bergetar, seperti geraman hewan berzirah. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Stegosaurus.mp3",
+     "author": "WASasquatch",
+     "pageUrl": "https://freesound.org/people/WASasquatch/sounds/372006/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1002,11 +1115,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/diplodocus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1055,11 +1174,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/apatosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1108,11 +1233,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/brontosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1156,11 +1287,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/brachiosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1209,11 +1346,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/giraffatitan.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1262,11 +1405,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/camarasaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1315,11 +1464,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/barosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1368,11 +1523,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/supersaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1421,11 +1582,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/kentrosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/stegosaur-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara bernada rendah yang bergetar, seperti geraman hewan berzirah. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Stegosaurus.mp3",
+     "author": "WASasquatch",
+     "pageUrl": "https://freesound.org/people/WASasquatch/sounds/372006/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1474,11 +1641,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/huayangosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/stegosaur-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara bernada rendah yang bergetar, seperti geraman hewan berzirah. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Stegosaurus.mp3",
+     "author": "WASasquatch",
+     "pageUrl": "https://freesound.org/people/WASasquatch/sounds/372006/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1527,11 +1700,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/tuojiangosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/stegosaur-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara bernada rendah yang bergetar, seperti geraman hewan berzirah. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Stegosaurus.mp3",
+     "author": "WASasquatch",
+     "pageUrl": "https://freesound.org/people/WASasquatch/sounds/372006/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1580,11 +1759,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/compsognathus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/bird-chirp.mp3",
+    "status": "tersedia",
+    "transcript": "Cicitan bernada tinggi yang menyerupai suara burung. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "bird dinosaur chirps sound",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1627,11 +1812,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/archaeopteryx.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/bird-chirp.mp3",
+    "status": "tersedia",
+    "transcript": "Cicitan bernada tinggi yang menyerupai suara burung. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "bird dinosaur chirps sound",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1674,11 +1865,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/anchiornis.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/bird-chirp.mp3",
+    "status": "tersedia",
+    "transcript": "Cicitan bernada tinggi yang menyerupai suara burung. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "bird dinosaur chirps sound",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1727,11 +1924,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/torvosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1780,11 +1983,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/camptosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1833,11 +2042,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/dryosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1886,11 +2101,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/europasaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -1914,15 +2135,15 @@
    "image": {
     "path": "public/assets/dinosaurs/miragaia.webp",
     "url": "assets/dinosaurs/miragaia.webp",
-    "alt": "Miragaia: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Mapa das Freguesias de Portugal",
-    "jenis": "lain",
+    "alt": "Miragaia: foto kerangka atau fosil dari Wikimedia Commons. Keterangan asli (bahasa Inggris): fossil Miragaia longicollum",
+    "jenis": "fosil",
     "status": "tersedia",
     "source": {
-     "file": "File:LocalFregPorto-Miragaia.svg",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:LocalFregPorto-Miragaia.svg",
-     "author": "By Rei-artur pt en Rei-artur blog",
+     "file": "File:Miragaia longicollum (fossil).jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Miragaia_longicollum_(fossil).jpg",
+     "author": "Ghedoghedo",
      "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    },
    "rekonstruksi": {
@@ -1939,16 +2160,22 @@
     }
    },
    "audio": {
-    "url": "assets/audio/miragaia.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/stegosaur-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara bernada rendah yang bergetar, seperti geraman hewan berzirah. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Stegosaurus.mp3",
+     "author": "WASasquatch",
+     "pageUrl": "https://freesound.org/people/WASasquatch/sounds/372006/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
-     "judul": "Wikipedia (bahasa Inggris): Miragaia",
-     "url": "https://en.wikipedia.org/wiki/Miragaia",
+     "judul": "Wikipedia (bahasa Inggris): Miragaia longicollum",
+     "url": "https://en.wikipedia.org/wiki/Miragaia_longicollum",
      "jenis": "Ensiklopedia daring, CC BY-SA 4.0"
     },
     {
@@ -1987,11 +2214,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/dicraeosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2040,11 +2273,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/tyrannosaurus-rex.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2093,11 +2332,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/triceratops.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2146,11 +2391,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/velociraptor.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/raptor-growl.mp3",
+    "status": "tersedia",
+    "transcript": "Geraman dan desisan beberapa kali, seperti suara predator kecil. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Velociraptor_Growls.aif",
+     "author": "crcavol",
+     "pageUrl": "https://freesound.org/people/crcavol/sounds/154637/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2199,11 +2450,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/spinosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2252,11 +2509,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/carnotaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2305,11 +2568,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/giganotosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2358,11 +2627,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/argentinosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2411,11 +2686,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/iguanodon.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2464,11 +2745,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/ankylosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2517,11 +2804,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/pachycephalosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2570,11 +2863,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/parasaurolophus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2623,11 +2922,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/edmontosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2676,11 +2981,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/maiasaura.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2729,11 +3040,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/corythosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2782,11 +3099,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/gallimimus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/bird-chirp.mp3",
+    "status": "tersedia",
+    "transcript": "Cicitan bernada tinggi yang menyerupai suara burung. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "bird dinosaur chirps sound",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2835,11 +3158,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/therizinosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2888,11 +3217,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/oviraptor.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/bird-chirp.mp3",
+    "status": "tersedia",
+    "transcript": "Cicitan bernada tinggi yang menyerupai suara burung. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "bird dinosaur chirps sound",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2941,11 +3276,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/protoceratops.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -2994,11 +3335,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/psittacosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3047,11 +3394,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/styracosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3100,11 +3453,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/albertosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3153,11 +3512,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/tarbosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3206,11 +3571,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/baryonyx.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3259,11 +3630,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/acrocanthosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3312,11 +3689,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/carcharodontosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3365,11 +3748,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/majungasaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3418,11 +3807,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/deinonychus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/raptor-growl.mp3",
+    "status": "tersedia",
+    "transcript": "Geraman dan desisan beberapa kali, seperti suara predator kecil. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Velociraptor_Growls.aif",
+     "author": "crcavol",
+     "pageUrl": "https://freesound.org/people/crcavol/sounds/154637/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3471,11 +3866,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/utahraptor.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/raptor-growl.mp3",
+    "status": "tersedia",
+    "transcript": "Geraman dan desisan beberapa kali, seperti suara predator kecil. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Velociraptor_Growls.aif",
+     "author": "crcavol",
+     "pageUrl": "https://freesound.org/people/crcavol/sounds/154637/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3524,11 +3925,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/troodon.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/raptor-growl.mp3",
+    "status": "tersedia",
+    "transcript": "Geraman dan desisan beberapa kali, seperti suara predator kecil. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Velociraptor_Growls.aif",
+     "author": "crcavol",
+     "pageUrl": "https://freesound.org/people/crcavol/sounds/154637/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3577,11 +3984,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/microraptor.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/raptor-growl.mp3",
+    "status": "tersedia",
+    "transcript": "Geraman dan desisan beberapa kali, seperti suara predator kecil. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Velociraptor_Growls.aif",
+     "author": "crcavol",
+     "pageUrl": "https://freesound.org/people/crcavol/sounds/154637/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3631,11 +4044,17 @@
     "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang."
    },
    "audio": {
-    "url": "assets/audio/sinosauropteryx.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/bird-chirp.mp3",
+    "status": "tersedia",
+    "transcript": "Cicitan bernada tinggi yang menyerupai suara burung. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "bird dinosaur chirps sound",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3672,11 +4091,17 @@
    },
    "rekonstruksi": null,
    "audio": {
-    "url": "assets/audio/euoplocephalus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3725,11 +4150,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/edmontonia.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3778,11 +4209,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/sauropelta.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3826,11 +4263,17 @@
     "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang/spesulatif."
    },
    "audio": {
-    "url": "assets/audio/minmi.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3879,11 +4322,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/muttaburrasaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3926,11 +4375,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/leaellynasaura.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -3979,11 +4434,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/patagotitan.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4032,11 +4493,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/dreadnoughtus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4073,11 +4540,17 @@
    },
    "rekonstruksi": null,
    "audio": {
-    "url": "assets/audio/saltasaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4126,11 +4599,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/rapetosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4174,11 +4653,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/nigersaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4227,11 +4712,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/amargasaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4280,11 +4771,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/alamosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4333,11 +4830,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/tenontosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4386,11 +4889,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/hypsilophodon.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4439,11 +4948,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/ouranosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4492,11 +5007,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/gigantoraptor.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4545,11 +5066,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/yutyrannus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4598,11 +5125,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/deinocheirus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4651,11 +5184,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/pachyrhinosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4705,11 +5244,17 @@
     "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang."
    },
    "audio": {
-    "url": "assets/audio/chasmosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4758,11 +5303,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/stegoceras.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4811,11 +5362,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/shantungosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4864,11 +5421,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/suchomimus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4917,11 +5480,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/gorgosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -4970,11 +5539,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/daspletosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "dinosaur roar 1",
+     "author": "Logicogonist",
+     "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5012,7 +5587,7 @@
    "rekonstruksi": {
     "path": "public/assets/dinosaurs/rekonstruksi/ornithomimus.webp",
     "url": "assets/dinosaurs/rekonstruksi/ornithomimus.webp",
-    "alt": "Rekonstruksi artistik Ornithomimus (Ornithomimus edmonticus) oleh TotalDino. Ornithomimus was a swift bipedal theropod which superficially resembled an ostrich. Several specimens have been found preserving evidence of feathers, and it was equipped with a small toothless beak that may indicate an omn",
+    "alt": "Rekonstruksi artistik Ornithomimus (Ornithomimus edmontonicus) oleh TotalDino. Ornithomimus was a swift bipedal theropod which superficially resembled an ostrich. Several specimens have been found preserving evidence of feathers, and it was equipped with a small toothless beak that may indicate an omn",
     "status": "tersedia",
     "source": {
      "file": "File:Ornithomimus TD.png",
@@ -5023,11 +5598,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/ornithomimus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/bird-chirp.mp3",
+    "status": "tersedia",
+    "transcript": "Cicitan bernada tinggi yang menyerupai suara burung. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "bird dinosaur chirps sound",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5076,11 +5657,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/citipati.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/bird-chirp.mp3",
+    "status": "tersedia",
+    "transcript": "Cicitan bernada tinggi yang menyerupai suara burung. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "bird dinosaur chirps sound",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5129,11 +5716,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/australovenator.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5182,11 +5775,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/centrosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/herbivore-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "grazer_call.wav",
+     "author": "slugzilla",
+     "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5235,11 +5834,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/eoraptor.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5288,11 +5893,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/herrerasaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5341,11 +5952,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/staurikosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5394,11 +6011,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/eodromaeus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5422,16 +6045,10 @@
    "image": {
     "path": "public/assets/dinosaurs/tawa.webp",
     "url": "assets/dinosaurs/tawa.webp",
-    "alt": "Tawa: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Disambiguation icon – gray scale version (author: Stephan Baum).",
-    "jenis": "lain",
-    "status": "tersedia",
-    "source": {
-     "file": "File:Disambig gray.svg",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:Disambig_gray.svg",
-     "author": "Stephan Baum (recolored by Mzajac , converted to SVG by Booyabazooka )",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-    }
+    "alt": "Gambar Tawa (belum ada gambar yang tersedia)",
+    "jenis": "fosil",
+    "status": "placeholder",
+    "source": null
    },
    "rekonstruksi": {
     "path": "public/assets/dinosaurs/rekonstruksi/tawa.webp",
@@ -5447,16 +6064,22 @@
     }
    },
    "audio": {
-    "url": "assets/audio/tawa.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
-     "judul": "Wikipedia (bahasa Inggris): Tawa",
-     "url": "https://en.wikipedia.org/wiki/Tawa",
+     "judul": "Wikipedia (bahasa Inggris): Tawa hallae",
+     "url": "https://en.wikipedia.org/wiki/Tawa_hallae",
      "jenis": "Ensiklopedia daring, CC BY-SA 4.0"
     },
     {
@@ -5495,11 +6118,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/coelophysis.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5548,11 +6177,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/plateosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5601,11 +6236,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/riojasaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5642,11 +6283,17 @@
    },
    "rekonstruksi": null,
    "audio": {
-    "url": "assets/audio/mussaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5670,16 +6317,10 @@
    "image": {
     "path": "public/assets/dinosaurs/saturnalia.webp",
     "url": "assets/dinosaurs/saturnalia.webp",
-    "alt": "Saturnalia: ilustrasi atau rekonstruksi dari Wikimedia Commons. Keterangan asli (bahasa Inggris): Saturnalia by Antoine Callet",
-    "jenis": "lain",
-    "status": "tersedia",
-    "source": {
-     "file": "File:Saturnalia by Antoine Callet.jpg",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:Saturnalia_by_Antoine_Callet.jpg",
-     "author": "Themadchopper, Antoine-François Callet",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    }
+    "alt": "Gambar Saturnalia (belum ada gambar yang tersedia)",
+    "jenis": "fosil",
+    "status": "placeholder",
+    "source": null
    },
    "rekonstruksi": {
     "path": "public/assets/dinosaurs/rekonstruksi/saturnalia.webp",
@@ -5696,16 +6337,22 @@
     "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang."
    },
    "audio": {
-    "url": "assets/audio/saturnalia.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
-     "judul": "Wikipedia (bahasa Inggris): Saturnalia",
-     "url": "https://en.wikipedia.org/wiki/Saturnalia",
+     "judul": "Wikipedia (bahasa Inggris): Saturnalia tupiniquim",
+     "url": "https://en.wikipedia.org/wiki/Saturnalia_tupiniquim",
      "jenis": "Ensiklopedia daring, CC BY-SA 4.0"
     },
     {
@@ -5732,11 +6379,17 @@
    },
    "rekonstruksi": null,
    "audio": {
-    "url": "assets/audio/panphagia.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5780,11 +6433,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/liliensternus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/theropod-snarl.mp3",
+    "status": "tersedia",
+    "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Dinosaur Snarl",
+     "author": "LaurenPonder",
+     "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5833,11 +6492,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/buriolestes.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/sauropod-call.mp3",
+    "status": "tersedia",
+    "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
+     "author": "Mastersoundboy2005",
+     "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5881,11 +6546,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/pteranodon.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/pterosaur-call.mp3",
+    "status": "tersedia",
+    "transcript": "Pekikan melengking dan bergetar, seperti suara reptil terbang. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "pterodactyl.wav",
+     "author": "stomachache",
+     "pageUrl": "https://freesound.org/people/stomachache/sounds/53263/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5924,11 +6595,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/mosasaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/marine-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan dalam yang bergema, seperti suara hewan laut raksasa. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Sea Creature Roar",
+     "author": "Bikkit99",
+     "pageUrl": "https://freesound.org/people/Bikkit99/sounds/837799/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -5967,11 +6644,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/plesiosaurus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/marine-roar.mp3",
+    "status": "tersedia",
+    "transcript": "Raungan dalam yang bergema, seperti suara hewan laut raksasa. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Sea Creature Roar",
+     "author": "Bikkit99",
+     "pageUrl": "https://freesound.org/people/Bikkit99/sounds/837799/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -6010,11 +6693,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/dimetrodon.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/synapsid-call.mp3",
+    "status": "tersedia",
+    "transcript": "Lengkingan panjang bernada rendah, seperti suara hewan purba. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "Wildlife Creature Warning Howl",
+     "author": "qubodup",
+     "pageUrl": "https://freesound.org/people/qubodup/sounds/743078/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {
@@ -6053,11 +6742,17 @@
     }
    },
    "audio": {
-    "url": "assets/audio/quetzalcoatlus.mp3",
-    "status": "placeholder",
-    "transcript": null,
-    "label": null,
-    "source": null
+    "url": "assets/audio/pterosaur-call.mp3",
+    "status": "tersedia",
+    "transcript": "Pekikan melengking dan bergetar, seperti suara reptil terbang. Efek suara rekaan.",
+    "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
+    "source": {
+     "title": "pterodactyl.wav",
+     "author": "stomachache",
+     "pageUrl": "https://freesound.org/people/stomachache/sounds/53263/",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
    },
    "sumber": [
     {

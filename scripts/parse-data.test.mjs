@@ -11,6 +11,7 @@ test("parseEntries membaca entri multi-baris dan wiki di baris terpisah", () => 
     nama: "Satu",
     ilmiah: "Satu contohus",
     wiki: "Satu contohus",
+    kelompok: "Theropoda",
     mya: [120, 100],
     ukuran: "Panjang 5 m (perkiraan)",
     ragu: "Umur lapisan masih diperdebatkan.",
@@ -28,6 +29,7 @@ test("parseEntries membaca entri multi-baris dan wiki di baris terpisah", () => 
       nama: "Satu",
       ilmiah: "Satu contohus",
       wiki: "Satu contohus",
+      kelompok: "Theropoda",
       non: false,
       mya: [120, 100],
       ukuran: "Panjang 5 m (perkiraan)",
@@ -36,9 +38,10 @@ test("parseEntries membaca entri multi-baris dan wiki di baris terpisah", () => 
     {
       id: "dua",
       nama: "Dua",
-      ilmiah: "Dua contohus",
-      wiki: undefined,
-      non: false,
+    ilmiah: "Dua contohus",
+    wiki: undefined,
+    kelompok: undefined,
+    non: false,
       mya: [90, 66],
       ukuran: "Panjang 2 m",
     },
@@ -71,6 +74,7 @@ test("semua berkas data saat ini terbaca lengkap dan unik", () => {
   assert.equal(new Set(entries.map((d) => d.id)).size, 117);
   for (const d of entries) {
     assert.ok(d.id && d.nama && d.ilmiah, `field wajib hilang pada ${d.id}`);
+    assert.ok(d.kelompok, `kelompok hilang pada ${d.id}`);
     assert.ok(Array.isArray(d.mya) && d.mya.length === 2, `mya hilang pada ${d.id}`);
   }
   const minmi = entries.find((d) => d.id === "minmi");

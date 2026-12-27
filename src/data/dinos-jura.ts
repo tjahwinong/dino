@@ -3,15 +3,16 @@ import type { DinoRaw } from "./types";
 export const juraDinos: DinoRaw[] = [
   {
     id: "dilophosaurus", nama: "Dilophosaurus", ilmiah: "Dilophosaurus wetherilli", lafal: "dy-LOH-foh-SOR-us", arti: "“kadal berjambul dua”",
-    periode: "jura", mya: [193, 190], wilayah: ["Amerika Utara"], lokasi: "Arizona, Amerika Serikat",
+    periode: "jura", mya: [196, 186], wilayah: ["Amerika Utara"], lokasi: "Arizona, Amerika Serikat",
     makan: "Karnivor", ukuran: "Panjang ±7 m (perkiraan)", kelompok: "Theropoda",
     ciri: "Pemburu berkaki dua dengan dua jambul tipis berbentuk setengah lingkaran di atas kepalanya.",
     hidup: "Salah satu pemangsa besar pada awal Jura; jambulnya mungkin dipakai untuk pamer, bukan bertarung.",
     fakta: "Dalam film, Dilophosaurus punya kerah lebar dan menyemburkan racun — itu rekaan film. Tidak ada bukti keduanya.",
+    ragu: "Umur Formasi Kayenta masih diperdebatkan: Wikipedia memperkirakan 196–186 juta tahun lalu (perkiraan lain 190–187), NHM sekitar 184 juta tahun lalu, dan PBDB 201,4–184,2 juta tahun lalu.",
     cerita: "Dilophosaurus menegakkan jambulnya pada pagi hari, seolah berkata, “Lihat, aku datang!” kepada teman-temannya.",
   },
   {
-    id: "massospondylus", nama: "Massospondylus", ilmiah: "Massospondylus carinatus", lafal: "MASS-oh-SPON-dih-lus", arti: "“tulang belakang besar”",
+    id: "massospondylus", nama: "Massospondylus", ilmiah: "Massospondylus carinatus", lafal: "MASS-oh-SPON-dih-lus", arti: "“tulang belakang yang lebih panjang”",
     periode: "jura", mya: [200, 183], wilayah: ["Afrika"], lokasi: "Afrika Selatan, Lesotho, Zimbabwe",
     makan: "Herbivor", ukuran: "Panjang ±4–6 m (perkiraan)", kelompok: "Sauropodomorpha",
     ciri: "Leher panjang, kepala kecil, dan cakar ibu jari besar.",
@@ -32,10 +33,11 @@ export const juraDinos: DinoRaw[] = [
   {
     id: "lesothosaurus", nama: "Lesothosaurus", ilmiah: "Lesothosaurus diagnosticus", lafal: "leh-SOO-too-SOR-us", arti: "“kadal dari Lesotho”",
     periode: "jura", mya: [201, 193], wilayah: ["Afrika"], lokasi: "Lesotho dan Afrika Selatan",
-    makan: "Herbivor", ukuran: "Panjang ±1 m (perkiraan)", kelompok: "Ornithischia awal",
+    makan: "Herbivor", ukuran: "Panjang ±1–2 m (perkiraan)", kelompok: "Ornithischia awal",
     ciri: "Kecil, ramping, dengan kaki belakang panjang.",
     hidup: "Pelari cepat pemakan tumbuhan yang mengandalkan kecepatan untuk lolos dari pemangsa.",
     fakta: "Dinamai dari negara Lesotho di Afrika bagian selatan.",
+    ragu: "Perkiraan panjang berbeda antar sumber: NHM 1 m; Wikipedia 1–2 m.",
     cerita: "Lesothosaurus berhenti sebentar, mengangkat kepala, lalu berlari lagi — kecepatan adalah kekuatan terbesarnya.",
   },
   {
@@ -98,11 +100,12 @@ export const juraDinos: DinoRaw[] = [
   },
   {
     id: "shunosaurus", nama: "Shunosaurus", ilmiah: "Shunosaurus lii", lafal: "SHOO-noh-SOR-us", arti: "“kadal dari Shu”, nama kuno Sichuan",
-    periode: "jura", mya: [168, 164], wilayah: ["Asia"], lokasi: "Sichuan, Tiongkok",
+    periode: "jura", mya: [161, 157], wilayah: ["Asia"], lokasi: "Sichuan, Tiongkok",
     makan: "Herbivor", ukuran: "Panjang ±9,5 m (perkiraan)", kelompok: "Sauropodomorpha",
     ciri: "Ujung ekornya berbentuk gada kecil dengan duri — jarang ditemukan pada sauropoda.",
     hidup: "Pemakan tumbuhan yang mungkin memakai ekor sebagai pertahanan.",
     fakta: "Banyak kerangka hampir lengkap ditemukan, sehingga bentuk tubuhnya dipahami dengan baik.",
+    ragu: "Umur lapisan berbeda antar sumber: Wikipedia 161–157 juta tahun lalu, NHM sekitar 170–160, dan PBDB 174,7–154,8 juta tahun lalu.",
     cerita: "Shunosaurus mengayunkan ekor gadanya pelan. Pemangsa itu lebih baik pergi sebelum ayunan berikutnya.",
   },
   {
@@ -341,12 +344,13 @@ export const juraDinos: DinoRaw[] = [
     cerita: "Europasaurus melihat ke arah laut. “Pulauku kecil, jadi tubuhku pun kecil,” katanya.",
   },
   {
-    id: "miragaia", nama: "Miragaia", ilmiah: "Miragaia longicollum", lafal: "MIR-ah-GY-uh", arti: "dari Miragaia, tempat penemuannya di Portugal",
+    id: "miragaia", nama: "Miragaia", ilmiah: "Miragaia longicollum", lafal: "MIR-ah-GY-uh", arti: "dari Miragaia, tempat penemuannya di Portugal", wiki: "Miragaia longicollum",
     periode: "jura", mya: [150, 145], wilayah: ["Eropa"], lokasi: "Lourinhã, Portugal",
     makan: "Herbivor", ukuran: "Panjang ±6,5 m (perkiraan)", kelompok: "Stegosauria",
     ciri: "Stegosaurus dengan leher lebih panjang dari kerabatnya, dengan sekitar 17 ruas tulang leher.",
     hidup: "Pemakan tumbuhan yang mungkin menjangkau daun lebih tinggi dibanding stegosaurus lain.",
     fakta: "Dinamai dari Miragaia, dekat lokasi penemuannya di Portugal.",
+    ragu: "Beberapa peneliti menganggap Miragaia sinonim junior Dacentrurus.",
     cerita: "Miragaia menjulurkan lehernya yang panjang untuk meraih pucuk muda — hal yang tidak bisa dilakukan sepupunya.",
   },
   {

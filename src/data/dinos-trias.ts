@@ -41,7 +41,7 @@ export const triasDinos: DinoRaw[] = [
     cerita: "Eodromaeus selalu menjadi yang pertama sampai di tepi danau. “Siapa cepat, dia dapat serangga!” katanya riang.",
   },
   {
-    id: "tawa", nama: "Tawa", ilmiah: "Tawa hallae", lafal: "TAH-wah", arti: "dari nama dewa matahari suku Hopi, Tawa",
+    id: "tawa", nama: "Tawa", ilmiah: "Tawa hallae", lafal: "TAH-wah", arti: "dari nama dewa matahari suku Hopi, Tawa", wiki: "Tawa hallae",
     periode: "trias", mya: [215, 213], wilayah: ["Amerika Utara"], lokasi: "Ghost Ranch, New Mexico, Amerika Serikat",
     makan: "Karnivor", ukuran: "Panjang ±2 m (perkiraan)", kelompok: "Theropoda",
     ciri: "Pemburu ramping berkaki dua dengan ekor panjang.",
@@ -89,7 +89,7 @@ export const triasDinos: DinoRaw[] = [
     cerita: "Mussaurus kecil menetas dan berkedip. Dunia terlihat besar sekali — dan ia pun bertekad tumbuh sebesar-besarnya.",
   },
   {
-    id: "saturnalia", nama: "Saturnalia", ilmiah: "Saturnalia tupiniquim", lafal: "SAT-ur-NAY-lee-uh", arti: "dari festival Romawi Saturnalia",
+    id: "saturnalia", nama: "Saturnalia", ilmiah: "Saturnalia tupiniquim", lafal: "SAT-ur-NAY-lee-uh", arti: "dari festival Romawi Saturnalia", wiki: "Saturnalia tupiniquim",
     periode: "trias", mya: [233, 227], wilayah: ["Amerika Selatan"], lokasi: "Rio Grande do Sul, Brasil",
     makan: "Belum pasti", ukuran: "Panjang ±1,5 m (perkiraan)", kelompok: "Sauropodomorpha",
     ciri: "Kecil, ramping, berkaki dua dengan leher cukup panjang.",

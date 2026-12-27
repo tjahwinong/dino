@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { allEntries } from "../data/catalog";
 import { manifest, getAssets, pilihGaleri } from "../lib/manifest";
+import type { AudioSource } from "../lib/manifest";
 import { Link } from "../lib/router";
 
 export function Credits() {
@@ -18,6 +19,15 @@ export function Credits() {
   const audioRows = allEntries.map((d) => ({ d, a: getAssets(d.id, d.nama) }));
   const withAudio = audioRows.filter((r) => r.a.audio.status === "tersedia" && r.a.audio.source);
   const noAudio = audioRows.length - withAudio.length;
+  const audioGroups = new Map<string, { source: AudioSource; nama: string[] }>();
+  for (const { d, a } of withAudio) {
+    const source = a.audio.source;
+    if (!source) continue;
+    const group = audioGroups.get(source.pageUrl) ?? { source, nama: [] };
+    group.nama.push(d.nama);
+    audioGroups.set(source.pageUrl, group);
+  }
+  const audioSumber = [...audioGroups.values()];
   const shown = showAll ? kredit : kredit.slice(0, 20);
 
   const jenisLabel = (jenis: string) => (jenis === "fosil" ? "Foto fosil / kerangka" : "Rekonstruksi artistik");
@@ -100,18 +110,45 @@ export function Credits() {
         {withAudio.length === 0 ? (
           <p className="mt-2 text-earth-700">Belum ada audio yang dipakai. Tidak ditemukan audio berlisensi terbuka yang sesuai, sehingga semua berkas audio masih berupa placeholder kosong dan aplikasi menampilkan “Audio belum tersedia”.</p>
         ) : (
-          <ul className="mt-2 list-disc space-y-1 pl-6">
-            {withAudio.map(({ d, a }) => (
-              <li key={d.id}>{d.nama}: {a.audio.source?.title} — {a.audio.source?.author}, <a className="text-forest-700 underline" href={a.audio.source?.pageUrl} target="_blank" rel="noopener noreferrer">{a.audio.source?.license}</a></li>
-            ))}
-          </ul>
+          <>
+            <p className="mt-2 text-earth-700">
+              Semua audio adalah <strong>efek suara rekaan</strong>, bukan rekaman asli hewan purba. Berkas berupa efek suara generik berlisensi CC0 dari <strong>Freesound</strong> (pratinjau MP3), dipakai bersama untuk beberapa entri sesuai kelompoknya. Setiap pemutar menampilkan label dan transkrip bahwa suaranya rekaan.
+            </p>
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full min-w-[40rem] border-collapse text-left text-sm">
+                <caption className="sr-only">Daftar kredit audio</caption>
+                <thead>
+                  <tr className="border-b-2 border-earth-200 text-earth-700">
+                    <th scope="col" className="py-2 pr-3">Suara</th>
+                    <th scope="col" className="py-2 pr-3">Pembuat</th>
+                    <th scope="col" className="py-2 pr-3">Halaman sumber</th>
+                    <th scope="col" className="py-2 pr-3">Lisensi</th>
+                    <th scope="col" className="py-2">Dipakai untuk</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {audioSumber.map(({ source, nama }) => (
+                    <tr key={source.pageUrl} className="border-b border-earth-100 align-top">
+                      <th scope="row" className="py-2 pr-3 font-bold">{source.title}</th>
+                      <td className="py-2 pr-3">{source.author}</td>
+                      <td className="py-2 pr-3"><a className="text-forest-700 underline" href={source.pageUrl} target="_blank" rel="noopener noreferrer">Freesound</a></td>
+                      <td className="py-2 pr-3"><a className="text-forest-700 underline" href={source.licenseUrl} target="_blank" rel="noopener noreferrer">{source.license}</a></td>
+                      <td className="py-2 text-earth-700">
+                        {nama.length} entri: {nama.slice(0, 4).join(", ")}{nama.length > 4 ? `, dan ${nama.length - 4} lainnya` : ""}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </>
         )}
       </section>
 
       <section className="mt-6 rounded-3xl border-2 border-sun-400 bg-sun-100 p-6">
         <h2 className="text-2xl font-bold text-sun-700">Aset yang perlu diganti</h2>
         <p className="mt-2">
-          Gambar utama/fosil belum tersedia untuk <strong>{noImg === 0 ? fosilHilang : noImg}</strong> entri, dan audio belum tersedia untuk <strong>{noAudio}</strong> entri. Aplikasi menampilkan placeholder yang jelas berlabel untuk aset tersebut. Rekonstruksi artistik tersedia untuk semua entri. Daftar lengkap ada di berkas <code>docs/ASET_YANG_PERLU_DIGANTI.md</code>.
+          Gambar utama/fosil belum tersedia untuk <strong>{noImg === 0 ? fosilHilang : noImg}</strong> entri{noAudio > 0 ? <> dan audio belum tersedia untuk <strong>{noAudio}</strong> entri</> : <>, sedangkan audio sudah tersedia untuk semua entri</>}. Aplikasi menampilkan placeholder yang jelas berlabel untuk aset yang belum tersedia. Rekonstruksi artistik tersedia untuk semua entri. Daftar lengkap ada di berkas <code>docs/ASET_YANG_PERLU_DIGANTI.md</code>.
         </p>
         {noImg > 0 && (
           <details className="mt-3">
