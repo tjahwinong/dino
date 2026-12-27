@@ -54,27 +54,34 @@ dokumentasi proyek adalah **Indonesia**.
   - Test Node baru `scripts/build-manifest.test.mjs`; `npm run test:scripts` menjalankan 4 test.
   - `Timeline.tsx` tidak lagi menyuruh memilih tab yang sudah dipilih; alias `@` dihapus dari
     `vite.config.ts`/`tsconfig.json`; `scripts/check-nhm.mjs` dihapus.
-- Pemeriksaan terakhir lolos: `npm run lint`, `npm run typecheck`, `npm run test:scripts` (4 test),
-  `npm test` (4 test skrip + 14 test Playwright Chromium), `npm run build`
+- Pemeriksaan setelah Fase 4 lolos: `npm run lint`, `npm run typecheck`, `npm run test:scripts`
+  (4 test), `npm test` (4 test skrip + 14 test Playwright Chromium), `npm run build`
   (502,89 kB / 122,40 kB gzip), `npm audit` (0 kerentanan).
 
-## Sesi lanjutan 2026-12-20 (belum di-commit)
-- Opsi B selesai diimplementasikan: foto fosil/utama dan rekonstruksi artistik ditampilkan bersama.
-  - `src/lib/manifest.ts` + `src/data/manifest-data.ts` (baru): skema `image` + `rekonstruksi`, bidang `jenis`, `pilihGaleri`; build selalu mempertahankan `items` dari manifest JSON.
-  - `src/data/manifest.json`: versi 2, `jenis` + `rekonstruksi` untuk 117 entri (113 gambar baru + 4 yang gambar utamanya sudah rekonstruksi).
-  - `public/assets/dinosaurs/rekonstruksi/`: 113 WebP (maks. 800 px, kualitas 78) dari staging `scripts/out/rekonstruksi/`; belum di-commit.
-  - `src/components/DinoImage.tsx`, `src/pages/Detail.tsx`, `src/pages/Credits.tsx`: tampilan ganda, label, kredit, dan peringatan rekonstruksi yang ditandai kurang akurat/usang.
-  - `scripts/build-manifest.mjs` + `tests/build-manifest.test.mjs`: skema baru dan tes jaga perilaku.
+## Opsi B — 2026-12-20 (commit `7af1af7`, working tree bersih)
+- Foto fosil/utama dan rekonstruksi artistik ditampilkan bersama.
+  - `src/lib/manifest.ts` + `src/data/manifest-data.ts`: skema `image` + `rekonstruksi`, bidang
+    `jenis`, `pilihGaleri`; build selalu mempertahankan `items` dari manifest JSON.
+  - `src/data/manifest.json`: versi 2, `jenis` + `rekonstruksi` untuk 117 entri (113 gambar baru +
+    4 yang gambar utamanya sudah rekonstruksi).
+  - `public/assets/dinosaurs/rekonstruksi/`: 113 WebP (maks. 800 px, kualitas 78) dari staging
+    `scripts/out/rekonstruksi/`; sudah di-commit.
+  - `src/components/DinoImage.tsx`, `src/pages/Detail.tsx`, `src/pages/Credits.tsx`: tampilan ganda,
+    label, kredit, dan peringatan rekonstruksi yang ditandai kurang akurat/usang.
+  - `scripts/build-manifest.mjs` + `scripts/build-manifest.test.mjs`: skema baru dan tes jaga
+    perilaku.
   - `tests/app.spec.ts`: tes Detail/Kartu rekonstruksi baru; tes placeholder cetiosaurus disesuaikan.
   - `docs/`: PLAN, AUDIT, README, ASET_YANG_PERLU_DIGANTI diperbarui.
-- Pemeriksaan akhir: lint, typecheck, test:scripts (4), build, preview + Playwright (16/17 lolos; tes kuis gagal hanya di preview karena impor modul sumber — batasan lingkungan, bukan regresi).
-- Siap di-commit: semua perubahan di atas serta `public/assets/dinosaurs/rekonstruksi/`.
+- Pemeriksaan akhir lolos: `npm run lint`, `npm run typecheck`, `npm run test:scripts` (4 test),
+  `npm test` (4 test skrip + 17 test Playwright Chromium, semua lolos), `npm run build`
+  (576,05 kB / 132,43 kB gzip), `npm audit` (0 kerentanan).
 - `scripts/out/verify.txt`: 117 entri, 0 tanda `<<`, 7 `catatan:` PBDB yang terdokumentasi di
   `ragu` (`tuojiangosaurus`, `microraptor`, `minmi`, `leaellynasaura`, `dreadnoughtus`,
   `amargasaurus`, `gigantoraptor`).
-- `src/data/manifest.json`: 167.186 byte; 117 entri; 111 gambar tersedia, 6 placeholder; audio masih
-  placeholder. Menjalankan ulang `build-manifest.mjs` sekarang mempertahankan metadata manual dan
-  hanya tanggal `dibuat` yang bisa berubah.
+- `src/data/manifest.json`: 247.595 byte; 117 entri; 111 gambar utama tersedia, 6 placeholder; 113
+  rekonstruksi tersedia (4 lainnya memakai gambar utama yang sudah berupa rekonstruksi); audio masih
+  117 placeholder. Menjalankan ulang `build-manifest.mjs` sekarang mempertahankan metadata manual
+  dan hanya tanggal `dibuat` yang bisa berubah.
 
 ## Peta dokumen
 
@@ -144,8 +151,8 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
 
 ## Alur untuk sesi berikutnya
 
-1. Semua item `docs/PLAN.md` (Fase 1–4) sudah selesai dan di-commit. Pekerjaan berikutnya ada di
-   bagian "Di luar rencana ini" pada `PLAN.md`.
+1. Semua item `docs/PLAN.md` (Fase 1–4) serta Opsi B sudah selesai dan di-commit. Pekerjaan
+   berikutnya ada di bagian "Di luar rencana ini" pada `PLAN.md`.
 2. Perbarui checkbox dan baris status di `docs/PLAN.md` serta status di `docs/AUDIT.md` bila
    mengerjakan hal baru.
 3. Jalankan pemeriksaan: `npm run lint`, `npm run typecheck`, `npm run test:scripts`, `npm test`,

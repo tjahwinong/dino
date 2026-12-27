@@ -10,9 +10,9 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > catatan audit awal. Ringkasan lanjutan untuk sesi baru ada di `AGENTS.md`.
 >
 > Setelah Fase 4, pekerjaan di luar rencana selesai: **Opsi B** — foto fosil dan rekonstruksi
-> artistik ditampilkan bersama. Skema manifest diperluas (`image` + `rekonstruksi`, bidang `jenis`),
-> 113 gambar rekonstruksi dikonversi ke WebP, `Detail`/`Kredit` ditambahi, dan tes serta dokumen
-> diperbarui.
+> artistik ditampilkan bersama (commit `7af1af7`, 17 test Playwright lolos). Skema manifest versi 2
+> diperluas (`image` + `rekonstruksi`, bidang `jenis`), 113 gambar rekonstruksi dikonversi ke WebP,
+> `Detail`/`Kredit` ditambahi, dan tes serta dokumen diperbarui.
 
 ## Ringkasan
 

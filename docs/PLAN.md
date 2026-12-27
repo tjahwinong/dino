@@ -6,11 +6,12 @@ commit terpisah (bila diminta).
 
 **Status (2026-12-20):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
 selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di commit `5284315`; Fase 4 (tindak
-lanjut audit kedua, 12 temuan) selesai dan sudah di-commit.
-Pemeriksaan terakhir lolos: `npm run lint`, `npm run typecheck`, `npm run test:scripts` (4 test),
-`npm test` (4 test skrip + 14 test Playwright), `npm run build` (502,89 kB / 122,40 kB gzip), dan
-`npm audit` (0 kerentanan); `scripts/out/verify.txt` tidak memuat `<<` (7 selisih PBDB dijelaskan
-sebagai `catatan:`). Ringkasan lanjutan ada di `AGENTS.md`.
+lanjut audit kedua, 12 temuan) selesai di commit `7837218`; Opsi B (foto fosil + rekonstruksi
+artistik) selesai di commit `7af1af7`.
+Pemeriksaan terakhir setelah Opsi B lolos: `npm run lint`, `npm run typecheck`,
+`npm run test:scripts` (4 test), `npm test` (4 test skrip + 17 test Playwright), `npm run build`
+(576,05 kB / 132,43 kB gzip), dan `npm audit` (0 kerentanan); `scripts/out/verify.txt` tidak
+memuat `<<` (7 selisih PBDB dijelaskan sebagai `catatan:`). Ringkasan lanjutan ada di `AGENTS.md`.
 
 ## Fase 1 — Harus diperbaiki (wajib lebih dulu)
 
@@ -254,23 +255,27 @@ Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
 - `src/data/manifest.json`: 195.082 → 167.186 byte (-27.896 byte)
 - `dist/index.html`: 527,94 → 502,89 kB (-25,05 kB); gzip 123,15 → 122,40 kB (-0,75 kB)
 
-## Pemeriksaan akhir (setelah semua fase)
+## Pemeriksaan akhir (setelah semua fase dan Opsi B)
 
 - [x] `npm run lint`
 - [x] `npm run typecheck`
 - [x] `npm run test:scripts` (4 test)
 - [x] `npm test` — termasuk test baru: storage diblokir (session/local), reset filter, data favorit
       lama/duplikat, alur periode Beranda→Garis Waktu, keunikan opsi kuis, penilaian skor,
-      filter/kategori, navigasi detail, dan manifest (4 skrip + 14 Playwright)
-- [x] `npm run build` — `dist/index.html` 502,89 kB; gzip 122,40 kB
+      filter/kategori, navigasi detail, tampilan foto + rekonstruksi, dan manifest
+      (4 skrip + 17 Playwright)
+- [x] `npm run build` — `dist/index.html` 576,05 kB; gzip 132,43 kB
 - [x] `npm audit` — 0 kerentanan
-- [x] `node scripts/build-manifest.mjs` — 117 entri, 111 gambar, 0 audio; `verify.txt` tanpa `<<`
-      (7 `catatan:`); manifest 167.186 byte
-- [x] commit Fase 4 selesai; working tree bersih
+- [x] `node scripts/build-manifest.mjs` — 117 entri, 111 gambar utama, 113 rekonstruksi, 0 audio;
+      `verify.txt` tanpa `<<` (7 `catatan:`); manifest 247.595 byte (versi 2)
+- [x] commit Opsi B selesai (`7af1af7`); working tree bersih
 
 ## Di luar rencana ini
 
 - Verifikasi ulang kebenaran seluruh fakta, lafal, ukuran, dan subjek gambar ke sumber luar.
 - Pengujian Firefox/WebKit dan hosting subpath.
 - Audio asli (semua placeholder kosong tetap dipertahankan sampai aset berlisensi tersedia).
-- **Selesai di luar rencana: Opsi B — foto fosil dan rekonstruksi artistik.** Skema manifest diperluas (`image` + `rekonstruksi`, bidang `jenis`), 113 gambar rekonstruksi dikonversi ke WebP, Detail/Kredit ditambahi, tes dan dokumen diperbarui (lihat `AGENTS.md`).
+- **Selesai di luar rencana: Opsi B — foto fosil dan rekonstruksi artistik** (commit `7af1af7`).
+  Skema manifest versi 2 diperluas (`image` + `rekonstruksi`, bidang `jenis`), 113 gambar
+  rekonstruksi dikonversi ke WebP di `public/assets/dinosaurs/rekonstruksi/`, Detail/Kredit
+  ditambahi, tes (17 Playwright) dan dokumen diperbarui (lihat `AGENTS.md`).
