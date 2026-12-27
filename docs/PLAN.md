@@ -8,7 +8,7 @@ commit terpisah (bila diminta).
 selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di commit `5284315`; Fase 4 (tindak
 lanjut audit kedua, 12 temuan) selesai di commit `7837218`; Opsi B (foto fosil + rekonstruksi
 artistik) selesai di commit `7af1af7`. **Opsi 1 (verifikasi fakta/gambar) dan Opsi 3 (audio CC0)
-selesai dikerjakan 2026-12-27, belum di-commit** (rincian di bagian "Tindak lanjut di luar rencana").
+selesai dikerjakan dan di-commit 2026-12-27 di `b9d7f12`** (rincian di bagian "Tindak lanjut di luar rencana").
 Pemeriksaan terakhir setelah Opsi 1 dan 3 lolos: `npm run lint`, `npm run typecheck`,
 `npm run test:scripts` (5 test), `npm test` (5 test skrip + 18 test Playwright), `npm run build`
 (617,69 kB / 134,51 kB gzip), dan `npm audit` (0 kerentanan); `scripts/out/verify.txt` tidak
@@ -274,7 +274,7 @@ Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
 ## Di luar rencana ini
 
 - [x] **Opsi 1 — Verifikasi ulang kebenaran fakta, lafal, ukuran, subjek gambar, dan lisensi ke
-  sumber luar** (dikerjakan 2026-12-27, belum di-commit). 117 artikel Wikipedia dan 224 sumber
+  sumber luar** (dikerjakan 2026-12-27, commit `b9d7f12`). 117 artikel Wikipedia dan 224 sumber
   gambar Commons diperiksa langsung; semua gambar berlisensi terbuka. Diperbaiki: `wiki`
   Miragaia/Tawa/Saturnalia, `ilmiah` Ornithomimus (`edmontonicus`), gambar Miragaia menjadi foto
   fosil CC BY-SA 3.0 (Ghedoghedo), umur Dilophosaurus `[196, 186]` dan Shunosaurus `[161, 157]`
@@ -282,7 +282,7 @@ Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
   Miragaia. Tawa dan Saturnalia kini placeholder jujur karena tidak ada foto fosil layak →
   total 8 placeholder gambar utama. Pemeriksaan PBDB memakai field `fea`/`lla`: 0 selisih liar,
   tetap 7 `catatan:` terdokumentasi. Rincian di `AGENTS.md`.
-- [x] **Opsi 3 — Audio berlisensi terbuka** (dikerjakan 2026-12-27, belum di-commit). 10 efek
+- [x] **Opsi 3 — Audio berlisensi terbuka** (dikerjakan 2026-12-27, commit `b9d7f12`). 10 efek
   suara generik CC0 dari Freesound (total 2.082.914 byte) di `public/assets/audio/<slug>.mp3`,
   dipetakan lewat `scripts/audio-catalog.json` (kelompok + 30 override per ID). Semua 117 entri
   berstatus `tersedia` dengan label seragam "Efek suara rekaan — bukan rekaman asli hewan purba.";
@@ -299,7 +299,7 @@ Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
   rekonstruksi dikonversi ke WebP di `public/assets/dinosaurs/rekonstruksi/`, Detail/Kredit
   ditambahi, tes (17 Playwright) dan dokumen diperbarui (lihat `AGENTS.md`).
 
-## Tindak lanjut di luar rencana — 2026-12-27 (Opsi 1 dan 3, belum di-commit)
+## Tindak lanjut di luar rencana — 2026-12-27 (Opsi 1 dan 3, commit `b9d7f12`)
 
 - **Verifikasi (Opsi 1):** 117 entri Wikipedia + 224 halaman Commons + PBDB + NHM + Freesound
   diperiksa dengan cache di `scripts/out/audit/` (diabaikan Git). Semua sumber gambar berlisensi

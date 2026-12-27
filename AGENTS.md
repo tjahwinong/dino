@@ -5,9 +5,9 @@ dokumentasi proyek adalah **Indonesia**.
 
 ## Status per 2026-12-27
 
-- **Opsi 1 (verifikasi fakta/gambar) dan Opsi 3 (audio CC0) selesai dikerjakan, belum di-commit**
-  (working tree berisi perubahan; commit terakhir `a6c98ad`). Rincian di bagian
-  "Opsi 1 dan 3 — 2026-12-27". Ringkasnya:
+- **Opsi 1 (verifikasi fakta/gambar) dan Opsi 3 (audio CC0) selesai di-commit `b9d7f12`**
+  ("Selesaikan Opsi 1 dan 3: verifikasi data serta audio efek suara CC0"); status dokumentasi ini
+  di-commit terpisah setelahnya. Rincian di bagian "Opsi 1 dan 3 — 2026-12-27". Ringkasnya:
   - 117 artikel Wikipedia dan 224 sumber gambar Commons diperiksa langsung; semua lisensi gambar
     tetap terbuka. Diperbaiki: `wiki` Miragaia/Tawa/Saturnalia, `ilmiah` Ornithomimus
     (`edmontonicus`), gambar Miragaia (foto fosil CC BY-SA 3.0 Ghedoghedo), umur
@@ -79,7 +79,7 @@ dokumentasi proyek adalah **Indonesia**.
   (4 test), `npm test` (4 test skrip + 14 test Playwright Chromium), `npm run build`
   (502,89 kB / 122,40 kB gzip), `npm audit` (0 kerentanan).
 
-## Opsi 1 dan 3 — 2026-12-27 (belum di-commit)
+## Opsi 1 dan 3 — 2026-12-27 (commit `b9d7f12`)
 
 - **Opsi 1 — verifikasi fakta, lafal, ukuran, subjek gambar, dan lisensi:**
   - Cache `scripts/out/audit/` (`fix-cache.json`, `full-wiki.json`, `freesound-probe.json`,
@@ -219,8 +219,8 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
 
 ## Alur untuk sesi berikutnya
 
-1. Semua item `docs/PLAN.md` (Fase 1–4), Opsi B, serta Opsi 1 dan 3 sudah selesai; Opsi 1 dan 3
-   belum di-commit per 2026-12-27. Pekerjaan berikutnya: Opsi 4 (8 gambar utama placeholder),
+1. Semua item `docs/PLAN.md` (Fase 1–4), Opsi B, serta Opsi 1 dan 3 sudah selesai dan di-commit
+   (`b9d7f12`; status dokumentasi diperbarui setelahnya). Pekerjaan berikutnya: Opsi 4 (8 gambar utama placeholder),
    Opsi 6 (5 rekonstruksi bertanda kurang akurat/usang), lalu Firefox/WebKit dan hosting subpath
    (lihat "Di luar rencana ini" pada `PLAN.md`).
 2. Perbarui checkbox dan baris status di `docs/PLAN.md` serta status di `docs/AUDIT.md` bila
