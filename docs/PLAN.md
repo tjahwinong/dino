@@ -4,15 +4,17 @@ Acuan: `AUDIT.md` (temuan 1–11) dan audit kedua (12 temuan, Fase 4). Urutan pe
 prioritas: benar → aman → teruji → cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu
 commit terpisah (bila diminta).
 
-**Status (2026-12-27):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
+**Status (2026-12-29):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
 selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di commit `5284315`; Fase 4 (tindak
 lanjut audit kedua, 12 temuan) selesai di commit `7837218`; Opsi B (foto fosil + rekonstruksi
-artistik) selesai di commit `7af1af7`. **Opsi 1 (verifikasi fakta/gambar) dan Opsi 3 (audio CC0)
-selesai dikerjakan dan di-commit 2026-12-27 di `b9d7f12`** (rincian di bagian "Tindak lanjut di luar rencana").
-Pemeriksaan terakhir setelah Opsi 1 dan 3 lolos: `npm run lint`, `npm run typecheck`,
-`npm run test:scripts` (5 test), `npm test` (5 test skrip + 18 test Playwright), `npm run build`
-(617,69 kB / 134,51 kB gzip), dan `npm audit` (0 kerentanan); `scripts/out/verify.txt` tidak
-memuat `<<` (7 selisih PBDB dijelaskan sebagai `catatan:`). Ringkasan lanjutan ada di `AGENTS.md`.
+artistik) selesai di commit `7af1af7`. Opsi 1 (verifikasi fakta/gambar) dan Opsi 3 (audio CC0)
+selesai dikerjakan dan di-commit 2026-12-27 di `b9d7f12`. **Opsi 6 (5 rekonstruksi bertanda kurang
+akurat/usang) selesai dikerjakan 2026-12-29** (rincian di bagian "Tindak lanjut di luar rencana —
+2026-12-29"). Pemeriksaan terakhir setelah Opsi 6 lolos: `npm run lint`,
+`npm run typecheck`, `npm run test:scripts` (5 test), `npm test` (5 test skrip + 19 test Playwright),
+`npm run build` (617,59 kB / 134,51 kB gzip), dan `npm audit` (0 kerentanan);
+`scripts/out/verify.txt` tidak memuat `<<` (7 selisih PBDB dijelaskan sebagai `catatan:`).
+Ringkasan lanjutan ada di `AGENTS.md`.
 
 ## Fase 1 — Harus diperbaiki (wajib lebih dulu)
 
@@ -292,7 +294,12 @@ Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
 - [ ] **Opsi 4 — 8 gambar utama placeholder** (`cetiosaurus`, `shunosaurus`, `archaeopteryx`,
   `anchiornis`, `minmi`, `leaellynasaura`, `tawa`, `saturnalia`): cari pengganti yang layak atau
   pertahankan placeholder jujur.
-- [ ] **Opsi 6 — 5 rekonstruksi bertanda kurang akurat/usang**: tinjau ulang atau ganti.
+- [x] **Opsi 6 — 5 rekonstruksi bertanda kurang akurat/usang** (dikerjakan 2026-12-29):
+  `sinosauropteryx` diganti dengan karya Conty (CC BY 3.0), `saturnalia` dengan karya
+  CaetaMS (CC BY-SA 4.0); `lufengosaurus`, `minmi`, dan `chasmosaurus` dipertahankan dengan
+  `catatan` yang diperjelas sesuai alasan flag. Dua WebP diganti dan test Playwright pengganti
+  ditambahkan (total 19 test). Rincian di `AGENTS.md` dan bagian "Tindak lanjut di luar rencana —
+  2026-12-29".
 - [ ] Pengujian Firefox/WebKit dan hosting subpath.
 - **Selesai di luar rencana: Opsi B — foto fosil dan rekonstruksi artistik** (commit `7af1af7`).
   Skema manifest versi 2 diperluas (`image` + `rekonstruksi`, bidang `jenis`), 113 gambar
@@ -312,3 +319,112 @@ Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
 - **Pemeriksaan:** lint, typecheck, `test:scripts` 5 test, `npm test` (5 skrip + 18 Playwright),
   build 617,69 kB / 134,51 kB gzip, `npm audit` 0; `manifest.json` 291.527 byte (audio 117/0,
   gambar utama 109/8, rekonstruksi 117/0); `verify.txt` tanpa `<<` dengan 7 `catatan:`.
+
+## Tindak lanjut di luar rencana — 2026-12-29 (Opsi 6)
+
+- **Pengganti:** `sinosauropteryx` memakai `File:Sinosauropteryx color pattern (feathers).JPG` karya
+  Conty (CC BY 3.0; WebP 800×412, 24.886 byte; pola warna berdasarkan Zhang dkk. 2010 dan
+  Smithwick dkk. 2017) dan `saturnalia` memakai `File:Saturnalia tupiniquim.jpg` karya CaetaMS
+  (CC BY-SA 4.0; WebP 800×510, 14.118 byte). Metadata `alt`/`source` di `src/data/manifest.json`
+  diperbarui dan `catatan` usang dihapus.
+- **Dipertahankan:** `lufengosaurus` (bentuk kepala keliru dan cakar tangan terlalu banyak),
+  `minmi` (sisa terfragmentasi dan gambar terutama didasarkan pada Kunbarrasaurus), dan
+  `chasmosaurus` (hiasan frill tidak sesuai dengan spesimen Chasmosaurus mana pun); ketiganya
+  diberi `catatan` yang lebih spesifik karena tidak ada pengganti layak di Commons.
+- **Test & pemeriksaan:** test `detail: rekonstruksi pengganti memakai kredit baru tanpa peringatan
+  usang` ditambahkan di `tests/app.spec.ts` (total 19 test Playwright); lint, typecheck,
+  `test:scripts` 5 test, `npm test` (5 skrip + 19 Playwright), build 617,59 kB / 134,51 kB gzip,
+  `npm audit` 0; `manifest.json` 291.416 byte, `verify.txt` tanpa `<<` dengan 7 `catatan:`.
+- **Aset:** `docs/ASET_YANG_PERLU_DIGANTI.md` dibuat ulang `build-manifest.mjs` (tanggal
+  2026-12-29); gambar utama 109/8, rekonstruksi 117/0, audio 117/0.
+
+## Usulan peningkatan — hasil tinjauan 2026-12-29 (belum dikerjakan)
+
+Disaring dari `docs/peningkatan/rekomendasi-peningkatan-jelajah-dino.md`. Saran yang tidak akurat
+atau tidak sesuai kondisi repo tidak dimasukkan; starter-kit lama dihapus. Urutan pengerjaan:
+kebenaran & keamanan → fitur → pengukuran. Angka yang dipakai: 112 dinosaurus + 5 hewan prasejarah
+lain = 117 entri.
+
+### Tahap 1 — Quick wins (dampak tinggi, risiko rendah)
+
+- [ ] **Migrasi ke URL bersih (History API) + pertahankan tautan lama.** Ganti router hash
+  (`#/...`) menjadi path `/dino/:id`, `/ensiklopedia`, dst.; redirect tautan hash lama di sisi
+  klien. Ini prasyarat canonical, sitemap, dan pratinjau berbagi; tanpa migrasi ini file HTML per
+  rute akan menampilkan Beranda saat JavaScript aktif.
+- [ ] **Meta per halaman dari satu sumber.** Tambah `src/lib/meta.ts` (judul, deskripsi, canonical,
+  OG/Twitter, gambar default) dan komponen `Seo`; JSON-LD: `WebSite` untuk beranda, `Article` +
+  `BreadcrumbList` untuk detail, `Quiz` hanya di `/kuis` (jangan di halaman detail).
+- [ ] **Head statis per rute setelah build.** Hasilkan HTML per rute nyata dengan `<head>` terisi
+  dan ringkasan `<noscript>`; jangan membuat halaman untuk rute yang belum ada (`/untuk-guru` baru
+  setelah halamannya dibuat). Canonical dan URL internal harus konsisten dengan URL bersih.
+- [ ] **OG image + file statis.** Buat kartu 1200×630 untuk seluruh 117 entri dan halaman statis
+  (beranda, ensiklopedia, garis waktu, kuis, kredit) ke `public/assets/og/`; tambahkan favicon SVG,
+  apple-touch-icon, manifest web, dan `404.html` nyata. Sertakan `robots.txt` + sitemap hanya untuk
+  rute yang ada; `lastmod` memakai tanggal konten, bukan tanggal build.
+- [ ] **Urutan build benar.** Generator yang menulis ke `public/` (sitemap, OG) dijalankan sebelum
+  `vite build`; suntik `<head>` ke `dist` sesudah build. Jangan menjalankan generator setelah build
+  untuk aset yang seharusnya ikut tersalin ke `dist`.
+- [ ] **Kontras hero ≥ 4,5:1.** Perbaiki teks hero yang saat ini hanya 2,38:1 di atas ilustrasi
+  (scrim/overlay, pindahkan ilustrasi, atau atur lapisan); verifikasi ulang dengan pengukuran.
+- [ ] **Header mobile ≤ 64 px.** Satu baris logo + tombol hamburger 44×44 px dengan `aria-expanded`,
+  `aria-controls`, dan `aria-label`; menu drawer/sheet dengan fokus terperangkap, `Esc` dan klik
+  luar menutup; pertimbangkan header statis di mobile.
+- [ ] **Selaraskan copy dengan fitur.** Ubah "dengarkan cerita imajinatifnya" menjadi "baca cerita
+  imajinatifnya" sampai narasi tersedia; ganti instruksi developer di halaman Kredit dengan kanal
+  kontak; tambahkan tanggal pembaruan konten di footer.
+
+### Tahap 2 — Fondasi teknis
+
+- [ ] **Pisahkan bundle & atur cache dengan benar.** Matikan `vite-plugin-singlefile`, keluarkan
+  CSS/JS ber-hash, dan code-splitting per rute. `Cache-Control: immutable` hanya untuk aset
+  ber-hash; gambar/audio publik yang nama berkasnya bisa dipakai ulang harus memakai cache yang
+  bisa direvalidasi. Evaluasi pemindahan data per entri ke JSON terpisah setelah mengukur hasil
+  code-splitting.
+- [ ] **Font.** Muat Nunito WOFF2 dengan `font-display: swap` + preload, atau hapus "Nunito" dari
+  token dan gunakan tumpukan font sistem secara jujur.
+- [ ] **Gambar responsif.** Buat varian 480/800 px, pakai `srcset`/`sizes`, `width`/`height`
+  eksplisit, dan `loading="lazy"` kecuali hero; AVIF opsional setelah diukur manfaatnya.
+- [ ] **Header keamanan setelah bundle dipecah.** Terapkan CSP, `X-Content-Type-Options`,
+  `Referrer-Policy`, `X-Frame-Options`/`frame-ancestors`, dan `Permissions-Policy`; uji tidak ada
+  error CSP di konsol. Nama file harus `_headers`/`_redirects` (bukan `.txt`) dan sesuai platform
+  hosting. HSTS preload hanya setelah yakin semua subdomain siap HTTPS.
+- [ ] **Aksesibilitas lanjutan.** Ringkas alt berbahasa Indonesia (sekitar ≤ 100 karakter) dan
+  pindahkan keterangan lengkap ke blok kredit; pada kuis tambah `role="status"` dan pindahkan fokus
+  ke umpan balik; jalankan axe/Lighthouse dan uji keyboard. Periksa emoji yang belum `aria-hidden`
+  (chip periode/makanan sudah aman).
+- [ ] **(Opsional) PWA/offline.** Manifest + service worker dengan strategi pembaruan yang jelas
+  untuk gambar/data, setelah kebutuhan penggunaan di kelas tanpa internet dikonfirmasi.
+
+### Tahap 3 — Nilai edukasi
+
+- [ ] **Narasi cerita.** Mulai dengan Web Speech API (`speechSynthesis`, `lang="id-ID"`) untuk
+  tombol "Bacakan cerita"; bila kualitas suara perangkat kurang, buat MP3 per entri dengan transkrip
+  dan lisensi jelas. Perpanjang cerita menjadi 3–5 kalimat (60–90 kata) dengan label imajinasi.
+- [ ] **Lafal gaya Indonesia.** Tambah `lafalId` dan `lafalEn` di data, tampilkan versi Indonesia
+  sebagai utama, dan pertahankan versi Inggris sebagai alternatif.
+- [ ] **Halaman `/untuk-guru`.** Sediakan lembar kerja cetak, kuis cetak + kunci, panduan kelas,
+  mode proyektor, dan QR per halaman; masukkan ke navigasi/sitemap hanya setelah halamannya siap.
+- [ ] **Navigasi jelajah.** Prev/next mengikuti urutan filter aktif, dinosaurus terkait, peta
+  penemuan fosil, pencarian sinonim/nama Indonesia dengan toleransi salah ketik, serta pemulihan
+  filter dan posisi scroll saat kembali dari detail.
+- [ ] **Kuis v2.** Perbesar bank soal (target ≥ 100 soal terverifikasi), ulasan jawaban + ulangi
+  yang salah, riwayat lokal, level, dan badge cetak. Pertahankan tanpa timer dan tanpa leaderboard.
+- [ ] **Kelengkapan konten secara jujur.** Tinjau 60 entri tanpa `ragu` dan isi hanya bila ada
+  ketidakpastian nyata yang bersumber (jangan memaksa 117/117); cari pengganti untuk 8 foto fosil
+  yang belum ada. Empat entri yang gambar utamanya rekonstruksi tidak dianggap kosong. Pertimbangkan
+  kartu memakai rekonstruksi secara konsisten, plus glosarium, halaman Tentang, dan changelog.
+
+### Tahap 4 — Pengukuran & perawatan
+
+- [ ] **Metrik & CI.** Ukur baseline lalu target: LCP p75 < 2 detik, CLS < 0,1, JS awal turun
+  setelah split, aksesibilitas Lighthouse ≥ 95, halaman terindeks, dan kartu berbagi untuk semua
+  URL. Tambah Lighthouse CI dan smoke test Playwright untuk seluruh 117 rute (tanpa console error,
+  gambar tidak rusak, judul unik).
+- [ ] **Pemeriksa aset yang benar.** Sesuaikan dengan `src/data/*.ts` + `src/data/manifest.json`;
+  periksa file benar-benar ada, atribusi gambar/audio lengkap, dan lisensi tampil di halaman Kredit.
+  Hitung status tersedia hanya setelah semua validasi lolos.
+- [ ] **Perawatan berkala.** Pantau tautan eksternal (Commons, PBDB, museum) dan perbarui aset yang
+  rusak. Analytics privasi (tanpa cookie) hanya boleh ditambah setelah copy "tanpa pelacakan"
+  diubah agar tetap jujur.
+- [ ] **Pertahankan prinsip.** Tanpa iklan, akun, atau cookie pelacak; favorit lokal; pemisahan
+  fakta vs cerita; label perkiraan dan "masih diperdebatkan"; kredit aset per gambar/audio.

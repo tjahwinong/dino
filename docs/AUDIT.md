@@ -22,6 +22,13 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > `scripts/audio-catalog.json` untuk semua 117 entri, dengan label jelas "Efek suara rekaan — bukan
 > rekaman asli hewan purba." Pemeriksaan: lint, typecheck, 5 test skrip, 18 test Playwright, build
 > 617,69 kB / 134,51 kB gzip, audit 0; detail di `AGENTS.md` dan `PLAN.md`.
+>
+> **2026-12-29:** Opsi 6 selesai. Dari lima rekonstruksi ber-flag Commons,
+> `sinosauropteryx` diganti dengan karya Conty (CC BY 3.0) dan `saturnalia` dengan karya CaetaMS
+> (CC BY-SA 4.0); `lufengosaurus`, `minmi`, dan `chasmosaurus` dipertahankan dengan `catatan`
+> peringatan yang lebih spesifik karena tidak ada pengganti layak. Test Playwright pengganti
+> ditambahkan (total 19 test); pemeriksaan lolos (lint, typecheck, 5 test skrip, 19 Playwright,
+> build 617,59 kB / 134,51 kB gzip, audit 0); detail di `AGENTS.md` dan `PLAN.md`.
 
 ## Ringkasan
 

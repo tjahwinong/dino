@@ -1,6 +1,6 @@
 {
  "versi": 2,
- "dibuat": "2026-12-27",
+ "dibuat": "2026-12-29",
  "catatan": "Manifest aset terpusat. Ganti berkas di public/assets/dinosaurs/<id>.webp dengan nama yang sama, lalu perbarui entri ini (status, jenis, sumber, lisensi, atribusi). Audio memakai efek suara rekaan bersama dari scripts/audio-catalog.json di public/assets/audio/<slug>.mp3; jangan mengklaimnya sebagai rekaman asli.",
  "umum": [
   {
@@ -416,7 +416,7 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
-    "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang."
+    "catatan": "Commons menandai rekonstruksi ini tidak akurat: bentuk kepala keliru dan cakar tangan terlalu banyak."
    },
    "audio": {
     "url": "assets/audio/sauropod-call.mp3",
@@ -4032,16 +4032,15 @@
    "rekonstruksi": {
     "path": "public/assets/dinosaurs/rekonstruksi/sinosauropteryx.webp",
     "url": "assets/dinosaurs/rekonstruksi/sinosauropteryx.webp",
-    "alt": "Rekonstruksi artistik Sinosauropteryx (Sinosauropteryx prima) oleh No machine-readable author provided. Dinoguy2 assumed (based on copyright claims).. Digital illustration of the coelurosaurian dinosaur Sinosauropteryx prima , based on the holotype specimen. Coloration and pattern follows Zhang et a",
+    "alt": "Rekonstruksi artistik Sinosauropteryx (Sinosauropteryx prima) oleh Conty. Ilustrasi dengan pola warna berdasarkan studi melanosom fosil (Zhang dkk. 2010; Smithwick dkk. 2017).",
     "status": "tersedia",
     "source": {
-     "file": "File:Sinosauropteryx mmartyniuk solosml.png",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:Sinosauropteryx_mmartyniuk_solosml.png",
-     "author": "No machine-readable author provided. Dinoguy2 assumed (based on copyright claims).",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang."
+     "file": "File:Sinosauropteryx color pattern (feathers).JPG",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Sinosauropteryx_color_pattern_(feathers).JPG",
+     "author": "Conty",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
    },
    "audio": {
     "url": "assets/audio/bird-chirp.mp3",
@@ -4260,7 +4259,7 @@
      "license": "Public domain",
      "licenseUrl": ""
     },
-    "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang/spesulatif."
+    "catatan": "Commons menandai rekonstruksi ini tidak akurat dan spekulatif: Minmi hanya diketahui dari sisa-sisa terfragmentasi dan gambar ini terutama didasarkan pada Kunbarrasaurus."
    },
    "audio": {
     "url": "assets/audio/herbivore-call.mp3",
@@ -5241,7 +5240,7 @@
      "license": "CC BY 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
-    "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang."
+    "catatan": "Commons menandai rekonstruksi ini tidak akurat: hiasan frill tidak sesuai dengan spesimen Chasmosaurus mana pun."
    },
    "audio": {
     "url": "assets/audio/herbivore-call.mp3",
@@ -6325,16 +6324,15 @@
    "rekonstruksi": {
     "path": "public/assets/dinosaurs/rekonstruksi/saturnalia.webp",
     "url": "assets/dinosaurs/rekonstruksi/saturnalia.webp",
-    "alt": "Rekonstruksi artistik Saturnalia (Saturnalia tupiniquim) oleh Levi bernardo. Restauration the S. tupiniquim",
+    "alt": "Rekonstruksi artistik Saturnalia (Saturnalia tupiniquim) oleh CaetaMS. Saturnalia tupiniquim life restoration.",
     "status": "tersedia",
     "source": {
-     "file": "File:Saturnalia2.jpg",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:Saturnalia2.jpg",
-     "author": "Levi bernardo",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    },
-    "catatan": "Commons menandai rekonstruksi ini tidak akurat/usang."
+     "file": "File:Saturnalia tupiniquim.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Saturnalia_tupiniquim.jpg",
+     "author": "CaetaMS",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
    },
    "audio": {
     "url": "assets/audio/sauropod-call.mp3",

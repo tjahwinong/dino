@@ -3,9 +3,26 @@
 Dokumen ini untuk melanjutkan pekerjaan di sesi baru. Bahasa aplikasi, data, komentar, dan
 dokumentasi proyek adalah **Indonesia**.
 
-## Status per 2026-12-27
+## Status per 2026-12-29
 
-- **Opsi 1 (verifikasi fakta/gambar) dan Opsi 3 (audio CC0) selesai di-commit `b9d7f12`**
+- **Opsi 6 (5 rekonstruksi bertanda kurang akurat/usang) selesai dikerjakan 2026-12-29.** Rincian
+  di bagian "Opsi 6 — 2026-12-29". Ringkasnya:
+  - `sinosauropteryx` diganti dengan `File:Sinosauropteryx color pattern (feathers).JPG` karya Conty
+    (CC BY 3.0; pola warna berdasarkan Zhang dkk. 2010 dan Smithwick dkk. 2017);
+    `saturnalia` diganti dengan `File:Saturnalia tupiniquim.jpg` karya CaetaMS (CC BY-SA 4.0).
+    Keduanya tanpa flag inaccurate di Commons dan kredit manifest sudah diperbarui.
+  - `lufengosaurus`, `minmi`, dan `chasmosaurus` dipertahankan karena tidak ada pengganti layak di
+    Commons; `catatan` peringatannya diperjelas sesuai alasan flag (bentuk kepala/cakar tangan
+    Lufengosaurus, sisa terfragmentasi/Kunbarrasaurus pada Minmi, ornamen frill Chasmosaurus).
+  - Berkas `public/assets/dinosaurs/rekonstruksi/sinosauropteryx.webp` (24.886 byte) dan
+    `saturnalia.webp` (14.118 byte) diganti; test Playwright baru memastikan kredit baru tampil
+    tanpa peringatan usang (total 19 test).
+  - Pemeriksaan lolos: lint, typecheck, `test:scripts` 5 test, `npm test` (5 skrip + 19 Playwright),
+    build 617,59 kB / 134,51 kB gzip, `npm audit` 0. `manifest.json` 291.416 byte; `verify.txt`
+    tanpa `<<` dengan 7 `catatan:`. `docs/ASET_YANG_PERLU_DIGANTI.md` tanggalnya kini 2026-12-29.
+
+- **Status per 2026-12-27: Opsi 1 (verifikasi fakta/gambar) dan Opsi 3 (audio CC0) selesai
+  di-commit `b9d7f12`**
   ("Selesaikan Opsi 1 dan 3: verifikasi data serta audio efek suara CC0"); status dokumentasi ini
   di-commit terpisah setelahnya. Rincian di bagian "Opsi 1 dan 3 — 2026-12-27". Ringkasnya:
   - 117 artikel Wikipedia dan 224 sumber gambar Commons diperiksa langsung; semua lisensi gambar
@@ -78,6 +95,30 @@ dokumentasi proyek adalah **Indonesia**.
 - Pemeriksaan setelah Fase 4 lolos: `npm run lint`, `npm run typecheck`, `npm run test:scripts`
   (4 test), `npm test` (4 test skrip + 14 test Playwright Chromium), `npm run build`
   (502,89 kB / 122,40 kB gzip), `npm audit` (0 kerentanan).
+
+## Opsi 6 — 2026-12-29
+
+- Lima rekonstruksi yang ditandai Commons kurang akurat/usang ditinjau ulang lewat halaman Commons:
+  - `sinosauropteryx`: pengganti `File:Sinosauropteryx color pattern (feathers).JPG` (Conty, CC BY
+    3.0, 800×412 WebP 24.886 byte); sumber lama `File:Sinosauropteryx mmartyniuk solosml.png`
+    ditandai tidak akurat. Alt/kredit/lisensi manifest diperbarui; `catatan` dihapus.
+  - `saturnalia`: pengganti `File:Saturnalia tupiniquim.jpg` (CaetaMS, CC BY-SA 4.0, 800×510 WebP
+    14.118 byte); sumber lama `File:Saturnalia2.jpg` ditandai tidak akurat. Alt/kredit/lisensi
+    manifest diperbarui; `catatan` dihapus.
+  - `lufengosaurus`: tetap `File:Lufengosaurus sketch2.jpg`; catatan kini menyebut bentuk kepala
+    keliru dan cakar tangan terlalu banyak. Tidak ada rekonstruksi lebih baik di Commons.
+  - `minmi`: tetap `File:Minmi paravertebra dinosauria.png`; catatan menyebut sisa terfragmentasi
+    dan gambar terutama didasarkan pada Kunbarrasaurus. Teks tetap memuat frasa yang dicari test.
+  - `chasmosaurus`: tetap `File:Chasmosaurus BW.jpg`; catatan menyebut hiasan frill tidak sesuai
+    dengan spesimen Chasmosaurus mana pun. Alternatif (sketsa PD, diagram skeletal, foto model)
+    dinilai belum layak.
+- Test `detail: rekonstruksi pengganti memakai kredit baru tanpa peringatan usang` ditambahkan di
+  `tests/app.spec.ts`; total Playwright 19 test.
+- Pemeriksaan: `npm run lint`, `npm run typecheck`, `npm run test:scripts` (5 test), `npm test`
+  (5 skrip + 19 Playwright), `npm run build` (617,59 kB / 134,51 kB gzip), `npm audit` (0).
+- Konversi WebP memakai `ffmpeg` (`libwebp`, q78, lebar maks. 800 px) karena ImageMagick tidak
+  terpasang di mesin ini. `node scripts/build-manifest.mjs` dijalankan dan mempertahankan metadata
+  rekonstruksi yang diedit manual.
 
 ## Opsi 1 dan 3 — 2026-12-27 (commit `b9d7f12`)
 
@@ -215,13 +256,17 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
   `audio.path`, `audio.needsReplacement`). Jangan menuliskannya lagi di `build-manifest.mjs`; field
   asalnya tetap dibaca dari `found.json` untuk membentuk `alt` dan laporan. Alias `@` dan
   `scripts/check-nhm.mjs` sudah dihapus pada Fase 4; jangan dikembalikan.
+- Jangan mengembalikan rekonstruksi lama untuk `sinosauropteryx` dan `saturnalia` (keduanya ditandai
+  tidak akurat di Commons); `lufengosaurus`, `minmi`, dan `chasmosaurus` masih memakai gambar
+  ber-flag dengan `catatan` yang sudah diperjelas sampai ada pengganti layak.
 - Jangan commit perubahan kecuali diminta secara eksplisit.
 
 ## Alur untuk sesi berikutnya
 
 1. Semua item `docs/PLAN.md` (Fase 1–4), Opsi B, serta Opsi 1 dan 3 sudah selesai dan di-commit
-   (`b9d7f12`; status dokumentasi diperbarui setelahnya). Pekerjaan berikutnya: Opsi 4 (8 gambar utama placeholder),
-   Opsi 6 (5 rekonstruksi bertanda kurang akurat/usang), lalu Firefox/WebKit dan hosting subpath
+   (`b9d7f12`; status dokumentasi diperbarui setelahnya). Opsi 6 selesai dikerjakan 2026-12-29
+   (lihat status di atas). Pekerjaan berikutnya: Opsi 4 (8 gambar utama placeholder), usulan
+   peningkatan di bagian "Usulan peningkatan" `PLAN.md`, lalu Firefox/WebKit dan hosting subpath
    (lihat "Di luar rencana ini" pada `PLAN.md`).
 2. Perbarui checkbox dan baris status di `docs/PLAN.md` serta status di `docs/AUDIT.md` bila
    mengerjakan hal baru.

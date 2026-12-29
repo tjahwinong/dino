@@ -40,6 +40,16 @@ test("detail: rekonstruksi yang ditandai Commons kurang akurat/usang tampil cata
   await expect(page.getByText(/Commons menandai rekonstruksi ini tidak akurat/)).toBeVisible();
 });
 
+test("detail: rekonstruksi pengganti memakai kredit baru tanpa peringatan usang", async ({ page }) => {
+  await page.goto("/#/dino/saturnalia");
+  await expect(page.locator("figcaption").filter({ hasText: "CaetaMS" })).toBeVisible();
+  await expect(page.getByText(/Commons menandai rekonstruksi ini/)).toHaveCount(0);
+
+  await page.goto("/#/dino/sinosauropteryx");
+  await expect(page.locator("figcaption").filter({ hasText: "Conty" })).toBeVisible();
+  await expect(page.getByText(/Commons menandai rekonstruksi ini/)).toHaveCount(0);
+});
+
 test("detail: tautan sebelumnya/berikutnya tetap dalam kategori yang sama", async ({ page }) => {
   await page.goto("/#/dino/dilophosaurus");
   const navDino = page.locator('nav[aria-label="Dinosaurus lain"]');
