@@ -43,7 +43,7 @@ pesan jelas bila `convert` tidak ditemukan.
 - `scripts/fetch-assets.mjs` — riset gambar (Wikimedia Commons) + verifikasi (PBDB, NHM, Wikipedia)
 - `scripts/audio-catalog.json` — katalog efek suara rekaan CC0 bersama (kelompok + override per ID)
 - `scripts/build-manifest.mjs` — membuat manifest (metadata manual untuk berkas yang sudah ada dipertahankan), placeholder kosong, dan `docs/ASET_YANG_PERLU_DIGANTI.md`
-- `docs/` — laporan audit, rencana perbaikan, dan daftar aset yang perlu diganti
+- `docs/` — laporan audit, rencana perbaikan, daftar aset yang perlu diganti, dan registri sitasi audio (`peningkatan/sitasi.json`)
 - `AGENTS.md` — ringkasan status terkini, perintah pemeriksaan, dan hal penting untuk melanjutkan sesi
 
 ## Menambah dinosaurus

@@ -29,6 +29,11 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > peringatan yang lebih spesifik karena tidak ada pengganti layak. Test Playwright pengganti
 > ditambahkan (total 19 test); pemeriksaan lolos (lint, typecheck, 5 test skrip, 19 Playwright,
 > build 617,59 kB / 134,51 kB gzip, audit 0); detail di `AGENTS.md` dan `PLAN.md`.
+>
+> **2026-12-29 (lanjutan):** kredit sumber audio per pemutar ditambahkan di commit `9ed930b`
+> (`Suara: … · platform · lisensi`; tautan penulis, platform, dan lisensi). Rencana berikutnya yang
+> dipilih adalah **Opsi 7 — infrastruktur audio aman** (belum dikerjakan; rincian di `PLAN.md`).
+> `docs/peningkatan/` kini hanya berisi `sitasi.json`; artefak perencanaan lain sudah dihapus.
 
 ## Ringkasan
 

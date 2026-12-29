@@ -1,0 +1,84 @@
+{
+  "revisi": 3,
+  "tanggal": "2026-12-29",
+  "catatan": "Satu-satunya sumber kebenaran untuk sitasi audio. Katalog, manifest, dan teks aplikasi wajib merujuk id di sini, bukan menulis sitasi bebas. Setiap entri yang dicabut masuk daftar 'dicabut' dan frasanya dilarang muncul di katalog, manifest, atau dokumen.",
+  "sitasi": {
+    "yoshida2023": {
+      "penulis": "Yoshida, J.; Kobayashi, Y.; Norell, M.A.",
+      "tahun": 2023,
+      "judul": "An ankylosaur larynx provides insights for bird-like vocalization in non-avian dinosaurs",
+      "wadah": "Communications Biology",
+      "volume_halaman": "6: 152",
+      "doi": "10.1038/s42003-023-04513-x",
+      "status": "terverifikasi-crossref",
+      "dipakai_untuk": "Laring fosil Pinacosaurus: besar & kinetik mirip burung → kemungkinan bersuara keras. Dasar slot ankylosaur-rattle."
+    },
+    "senter2008": {
+      "penulis": "Senter, P.",
+      "tahun": 2008,
+      "judul": "Voices of the past: a review of Paleozoic and Mesozoic animal sounds",
+      "wadah": "Historical Biology",
+      "volume_halaman": "20(4): 255-287 (terbit daring 2009)",
+      "doi": "10.1080/08912960903033327",
+      "status": "terverifikasi-crossref",
+      "dipakai_untuk": "Tidak ada bukti anatomis kemampuan vokal pada archosaur jalur-burung di bawah Ornithothoraces; display akustik dinosaurus non-aviari kemungkinan non-vokal."
+    },
+    "riede2016": {
+      "penulis": "Riede, T.; Eliason, C.M.; Miller, E.H.; Goller, F.; Clarke, J.A.",
+      "tahun": 2016,
+      "judul": "Coos, booms, and hoots: The evolution of closed-mouth vocal behavior in birds",
+      "wadah": "Evolution",
+      "volume_halaman": "70(8): 1734-1746",
+      "doi": "10.1111/evo.12988",
+      "status": "terverifikasi-crossref",
+      "dipakai_untuk": "Vokalisasi mulut-tertutup menghasilkan frekuensi rendah, berevolusi >=16 kali pada burung berbadan besar, kemungkinan dimiliki sebagian dinosaurus non-aviari."
+    },
+    "weishampel1981": {
+      "penulis": "Weishampel, D.B.",
+      "tahun": 1981,
+      "judul": "Acoustic analyses of potential vocalization in lambeosaurine dinosaurs (Reptilia: Ornithischia)",
+      "wadah": "Paleobiology",
+      "volume_halaman": "7(2): 252-261",
+      "doi": "10.1017/S0094837300004036",
+      "status": "terverifikasi-crossref",
+      "catatan_angka": "Kisaran frekuensi BERBEDA antarsumber sekunder (mis. 48-240 Hz vs 55-720 Hz). Jangan menulis satu angka pasti; tulis 'puluhan sampai ratusan Hz'.",
+      "dipakai_untuk": "Jambul berongga lambeosaurin berperan sebagai ruang resonansi."
+    },
+    "diegert1998": {
+      "penulis": "Diegert, C.F.; Williamson, T.E.",
+      "tahun": 1998,
+      "judul": "A digital acoustic model of the lambeosaurine hadrosaur Parasaurolophus tubicen",
+      "wadah": "Journal of Vertebrate Paleontology",
+      "volume_halaman": "18(3, Suppl.): 38A (abstrak SVP)",
+      "doi": null,
+      "status": "belum-terverifikasi-crossref",
+      "catatan": "Abstrak konferensi, tidak terindeks Crossref; tidak diverifikasi independen. Angka resonansi utama ~30 Hz adalah KELUARAN MODEL, bukan pengukuran, dan bergantung pada asumsi organ vokal. Siaran pers Sandia Labs 5 Des 1997 hanya konteks, bukan sitasi ilmiah. Bila situs ingin hanya memakai sumber terverifikasi-Crossref, hapus angka 30 Hz dan gunakan Weishampel (1981) saja.",
+      "dipakai_untuk": "Resonansi rendah jambul P. tubicen (opsional, dengan kualifikasi)."
+    }
+  },
+  "dicabut": [
+    {
+      "klaim": "Anjuran ahli mirip aligator/ostrich bersuara rendah (Li & Senter, 2018)",
+      "alasan": "Sumber aslinya blog mahasiswa, bukan publikasi ilmiah.",
+      "pengganti": ["senter2008", "riede2016"]
+    },
+    {
+      "klaim": "Diegert & Williamson (Sandia, 1997)",
+      "alasan": "Tahun salah: publikasinya 1998.",
+      "pengganti": ["diegert1998"]
+    },
+    {
+      "klaim": "P. walkeri ~55 Hz sebagai angka tunggal dan juvenil ~872 Hz",
+      "alasan": "Angka tidak seragam antarsumber sekunder; 872 Hz berasal dari blog, bukan publikasi.",
+      "pengganti": ["weishampel1981"]
+    }
+  ],
+  "pola_terlarang": [
+    "Li & Senter",
+    "wawancara Li",
+    "Sandia 1997",
+    "1997)",
+    "55 Hz",
+    "872 Hz"
+  ]
+}

@@ -16,6 +16,10 @@ akurat/usang) selesai dikerjakan 2026-12-29** (rincian di bagian "Tindak lanjut 
 `scripts/out/verify.txt` tidak memuat `<<` (7 selisih PBDB dijelaskan sebagai `catatan:`).
 Ringkasan lanjutan ada di `AGENTS.md`.
 
+**Rencana berikutnya (dipilih 2026-12-29, belum dikerjakan):** Opsi 7 — infrastruktur audio aman
+(hanya skema opsional, normalisasi katalog, pemilihan varian deterministik, fallback, dan test;
+10 audio lama tidak diubah). Rincian di bagian "Opsi 7 — Infrastruktur audio aman" di bawah.
+
 ## Fase 1 — Harus diperbaiki (wajib lebih dulu)
 
 ### [x] 1. Lindungi akses `sessionStorage` (Temuan 1)
@@ -77,9 +81,6 @@ Ringkasan lanjutan ada di `AGENTS.md`.
 (lint, typecheck, 9 test Playwright, dan `npm run build` lolos).
 
 ## Fase 2 — Sebaiknya diperbaiki
-
-**Berikutnya:** mulai dari item 4. Lihat `AGENTS.md` untuk status, perintah, dan jebakan teknis
-terkini.
 
 ### [x] 4. Parser data yang tahan format (Temuan 4)
 
@@ -338,12 +339,81 @@ Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
 - **Aset:** `docs/ASET_YANG_PERLU_DIGANTI.md` dibuat ulang `build-manifest.mjs` (tanggal
   2026-12-29); gambar utama 109/8, rekonstruksi 117/0, audio 117/0.
 
+## Opsi 7 — Infrastruktur audio aman (dipilih 2026-12-29, belum dikerjakan)
+
+**Keputusan:** kerjakan fondasi yang kompatibel mundur lebih dulu. Tidak ada produksi suara baru,
+tidak mengganti 10 MP3 CC0 yang ada, dan tidak memetakan ulang 117 entri. **Kode belum diubah**;
+bagian ini adalah rencana kerja. Baris kredit audio di pemutar sudah selesai di commit `9ed930b`.
+
+**Berkas yang akan disentuh:** `src/lib/manifest.ts`, `scripts/build-manifest.mjs`,
+`scripts/audio-catalog.json` (hanya normalisasi; pemetaan lama dipertahankan),
+`src/components/AudioPlayer.tsx`, `tests/app.spec.ts`; tahap lanjutan opsional
+`scripts/check-audio.mjs` dan `package.json`. Registri sitasi:
+`docs/peningkatan/sitasi.json`.
+
+### [ ] 7.1 Skema audio opsional dan normalisasi katalog
+
+- Tambah field opsional pada `AudioAsset`: `fallbackUrl`, `durasi`, `alasan`, `sitasi`, `slot`, dan
+  `varian`; seluruh field lama (`url`, `status`, `label`, `transcript`, `source`) tetap berperilaku
+  sama. Setiap varian menyimpan `url`, `fallbackUrl`, `durasi`, `label`, `transcript`, dan `source`
+  sendiri agar kredit tidak meminjam sumber varian lain.
+- Di `katalogAudio()` pada `scripts/build-manifest.mjs`, normalisasi `file` baru dan `url` lama,
+  `fallback` opsional, serta `kelompok` berupa string atau array; `khusus` tetap menang atas
+  `kelompok`. Tidak mengubah pemetaan 10 suara yang sekarang.
+- `build-manifest.mjs` menulis field baru hanya bila tersedia (atau `null` konsisten dengan tipe),
+  mempertahankan metadata manual yang sudah ada, dan memvalidasi id `sitasi` terhadap
+  `docs/peningkatan/sitasi.json` bila diisi.
+- Jangan menulis `alasan`/`sitasi` karangan sendiri; isi hanya dari data terverifikasi. Semua
+  sitasi yang tercabut di `sitasi.json` (`pola_terlarang`) dilarang masuk.
+
+### [ ] 7.2 Resolusi audio satu pintu
+
+- Pertahankan `getAssets()` sebagai satu-satunya pintu akses. Tambah fungsi privat
+  `resolveAudio(id, audio)`; pilih varian dengan hash deterministik ID
+  (`hash(id) % jumlah varian`), bukan `Map` atau state di level modul.
+- Fungsi itu mengembalikan objek varian utuh (termasuk `source`) agar kredit/label/transcript selalu
+  ikut varian yang diputar; tanpa API ekspor baru.
+- Pertahankan jalur fallback `getAssets` yang ada; jangan menyalin potongan contoh kode dari
+  dokumen rancangan mentah tanpa menyesuaikan nama helper dan tipe.
+
+### [ ] 7.3 Pemutar dan tampilan
+
+- Pertahankan `preload="metadata"` dan baris kredit `Suara: … · platform · lisensi` yang sudah ada.
+- Tambah dukungan `<source>` fallback Opus lalu MP3 hanya bila `fallbackUrl` tersedia; untuk 10 MP3
+  sekarang perilaku tetap satu sumber dan tanpa perubahan visual. Uji urutan/MIME di browser.
+- Tampilkan `alasan` di bawah pemutar hanya jika field itu ada. Tanpa autoplay.
+
+### [ ] 7.4 Test dan batas selesai
+
+- Tambah test untuk: katalog lama dengan `url` dan `kelompok` string tetap menghasilkan audio yang
+  sama; `khusus` menang; `kelompok` array memilih varian deterministik dan sama setelah render
+  ulang; kredit mengikuti `source` varian; `fallbackUrl` dan `alasan` hanya tampil bila ada; 117
+  halaman tetap memutar audio lama tanpa error konsol.
+- Jalankan `npm run lint`, `npm run typecheck`, `npm run test:scripts`, `npm test`, `npm run build`,
+  dan `npm audit`; catat perubahan ukuran bundel/manifest.
+- Selesai bila perilaku audio yang ada tidak berubah, tidak ada aset audio baru yang ditambahkan,
+  dan seluruh pemeriksaan hijau.
+
+### [ ] 7.5 QA lanjutan (setelah metadata 10 audio lama dilengkapi)
+
+- Tambah `scripts/check-audio.mjs` untuk memeriksa katalog/manifest: field wajib, berkas ada,
+  `source` lengkap (author/license/pageUrl), izin lisensi, id sitasi dikenal, dan guard frasa
+  tercabut; daftarkan `check:audio` di `package.json`.
+- Jangan jadikan `--strict` gate CI sebelum 10 entri katalog lama memiliki `sitasi` dan `alasan`,
+  atau sebelum aturan legacy dibuat eksplisit, karena skrip akan menolak kondisi sekarang.
+
+**Sengaja ditunda / di luar cakupan:** produksi 33 slot dan varian baru, penggantian pemetaan 117
+entri, penghapusan 10 audio lama, halaman `/suara-dinosaurus`, serta angka 30 Hz dari Diegert &
+Williamson (1998) yang belum terverifikasi Crossref—jangan tampilkan sebagai fakta publik sebelum
+keputusan diambil. Empat sitasi terverifikasi tetap menjadi acuan: `yoshida2023`, `senter2008`,
+`riede2016`, dan `weishampel1981`.
+
 ## Usulan peningkatan — hasil tinjauan 2026-12-29 (belum dikerjakan)
 
-Disaring dari `docs/peningkatan/rekomendasi-peningkatan-jelajah-dino.md`. Saran yang tidak akurat
-atau tidak sesuai kondisi repo tidak dimasukkan; starter-kit lama dihapus. Urutan pengerjaan:
-kebenaran & keamanan → fitur → pengukuran. Angka yang dipakai: 112 dinosaurus + 5 hewan prasejarah
-lain = 117 entri.
+Disaring dari tinjauan 2026-12-29; dokumen sumber sudah dihapus setelah isinya dipilah ke sini.
+Saran yang tidak akurat atau tidak sesuai kondisi repo tidak dimasukkan; starter-kit lama sudah
+dihapus. Urutan pengerjaan: kebenaran & keamanan → fitur → pengukuran. Angka yang dipakai: 112
+dinosaurus + 5 hewan prasejarah lain = 117 entri.
 
 ### Tahap 1 — Quick wins (dampak tinggi, risiko rendah)
 
