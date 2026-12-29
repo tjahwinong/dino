@@ -33,7 +33,15 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > **2026-12-29 (lanjutan):** kredit sumber audio per pemutar ditambahkan di commit `9ed930b`
 > (`Suara: … · platform · lisensi`; tautan penulis, platform, dan lisensi). Rencana berikutnya yang
 > dipilih adalah **Opsi 7 — infrastruktur audio aman** (belum dikerjakan; rincian di `PLAN.md`).
-> `docs/peningkatan/` kini hanya berisi `sitasi.json`; artefak perencanaan lain sudah dihapus.
+> Pada tahap itu `docs/peningkatan/` hanya berisi `sitasi.json`; artefak perencanaan lain sudah
+> dihapus.
+>
+> **2026-12-29 (lanjutan):** footer dedikasi ditambahkan di commit `35f66ce`. Naskah cerita fiksi
+> Revisi 2 diterapkan ke 117 entri (`cerita-baru.md` disinkronkan, `scripts/cerita.test.mjs`
+> menjaga format dan pelunakan klaim, `tests/app.spec.ts` memeriksa naskah baru di halaman detail);
+> `cerita-baru.json` dan `check-cerita.mjs` sementara dihapus setelah integrasi. Pemeriksaan lolos:
+> lint, typecheck, 7 test skrip, 20 test Playwright, build 665,00 kB / 147,59 kB gzip, audit 0.
+> `docs/peningkatan/` kini berisi `sitasi.json`, `cerita-baru.md`, dan `catatan-fact-check.md`.
 
 ## Ringkasan
 

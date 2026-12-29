@@ -12,7 +12,7 @@ npm install
 npm run dev            # pengembangan
 npm run lint           # ESLint
 npm run typecheck      # tsc --noEmit
-npm run test:scripts   # test parser data & build-manifest (node --test)
+npm run test:scripts   # test parser data, build-manifest & cerita (node --test)
 npm test               # test skrip + Playwright; butuh `npx playwright install chromium` sekali
 npm run build          # build produksi -> dist/index.html (single-file) + dist/assets/*
 npm run preview        # menyajikan hasil build
@@ -43,7 +43,7 @@ pesan jelas bila `convert` tidak ditemukan.
 - `scripts/fetch-assets.mjs` — riset gambar (Wikimedia Commons) + verifikasi (PBDB, NHM, Wikipedia)
 - `scripts/audio-catalog.json` — katalog efek suara rekaan CC0 bersama (kelompok + override per ID)
 - `scripts/build-manifest.mjs` — membuat manifest (metadata manual untuk berkas yang sudah ada dipertahankan), placeholder kosong, dan `docs/ASET_YANG_PERLU_DIGANTI.md`
-- `docs/` — laporan audit, rencana perbaikan, daftar aset yang perlu diganti, dan registri sitasi audio (`peningkatan/sitasi.json`)
+- `docs/` — laporan audit, rencana perbaikan, daftar aset yang perlu diganti, naskah cerita fiksi + catatan fact-check (`peningkatan/`), dan registri sitasi audio (`peningkatan/sitasi.json`)
 - `AGENTS.md` — ringkasan status terkini, perintah pemeriksaan, dan hal penting untuk melanjutkan sesi
 
 ## Menambah dinosaurus

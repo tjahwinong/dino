@@ -9,7 +9,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Salah satu pemangsa besar pada awal Jura; jambulnya mungkin dipakai untuk pamer, bukan bertarung.",
     fakta: "Dalam film, Dilophosaurus punya kerah lebar dan menyemburkan racun — itu rekaan film. Tidak ada bukti keduanya.",
     ragu: "Umur Formasi Kayenta masih diperdebatkan: Wikipedia memperkirakan 196–186 juta tahun lalu (perkiraan lain 190–187), NHM sekitar 184 juta tahun lalu, dan PBDB 201,4–184,2 juta tahun lalu.",
-    cerita: "Dilophosaurus menegakkan jambulnya pada pagi hari, seolah berkata, “Lihat, aku datang!” kepada teman-temannya.",
+    cerita: "Dua jambul tipis melengkung di atas kepala Dilophosaurus, dan ia memamerkannya setiap pagi di tepi sungai Jura. Ia berjalan dengan kepala sedikit diangkat, bukan karena sombong, tetapi karena cahaya pagi membuat jambul itu terlihat lebar. Dalam film ia digambarkan punya kerah dan racun — tidak ada bukti untuk itu. Yang nyata: tubuhnya ringan, cakarnya kuat, dan ia cukup cepat untuk mengejutkan hewan yang sedang minum.",
   },
   {
     id: "massospondylus", nama: "Massospondylus", ilmiah: "Massospondylus carinatus", lafal: "MASS-oh-SPON-dih-lus", arti: "“tulang belakang yang lebih panjang”",
@@ -19,7 +19,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Memakan tumbuhan; kemungkinan kadang juga makan hewan kecil.",
     fakta: "Telur berisi embrio Massospondylus yang berusia sekitar 190 juta tahun ditemukan di Afrika Selatan — termasuk telur dinosaurus tertua yang diketahui dengan embrio.",
     ragu: "Cara berjalan dan makanan pastinya masih dipelajari.",
-    cerita: "Di dalam telur, Massospondylus kecil mendengar suara induknya dari luar. Ia mengetuk cangkang pelan: “Aku siap keluar!”",
+    cerita: "Musim kering membuat tanah Afrika purba mengeras, jadi Massospondylus memilih pasir lembut. Ia menggali lubang, menata telur dengan hati-hati, lalu menutupnya kembali dengan daun. Selama berminggu-minggu ia kembali untuk memeriksa suhu tanah. Kelak, hampir dua ratus juta tahun kemudian, embrio di dalam telur-telur itu ditemukan masih tersusun rapi — bukti bahwa induk berleher panjang ini sudah punya cara mengasuh sebelum dinosaurus raksasa ada.",
   },
   {
     id: "scelidosaurus", nama: "Scelidosaurus", ilmiah: "Scelidosaurus harrisonii", lafal: "SKEL-ih-doh-SOR-us", arti: "“kadal tungkai”",
@@ -28,7 +28,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Tubuhnya dilindungi deretan benjolan tulang yang tertanam di kulit.",
     hidup: "Pemakan tumbuhan berkaki empat dengan pertahanan zirah ringan.",
     fakta: "Kerabat awal dinosaurus berlapis baja seperti Ankylosaurus.",
-    cerita: "Scelidosaurus berjalan tenang di tepi pantai. Zirah kecilnya berkilau seperti batu-batu basah.",
+    cerita: "Ketika bayangan pemangsa melintas, Scelidosaurus tidak berlari. Ia hanya menunduk dan memiringkan tubuh, memperlihatkan deretan benjolan tulang yang tertanam di kulitnya. Di Eropa Jura, cara itu berhasil lebih sering daripada kecepatan. Tubuhnya yang rendah dan berat membuatnya sulit dibalikkan, dan duri kecil di sepanjang punggung memberi peringatan yang jelas. Ia salah satu kerabat awal garis ankylosaurus — bertahan dengan zirah, bukan dengan gigi.",
   },
   {
     id: "lesothosaurus", nama: "Lesothosaurus", ilmiah: "Lesothosaurus diagnosticus", lafal: "leh-SOO-too-SOR-us", arti: "“kadal dari Lesotho”",
@@ -38,7 +38,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pelari cepat pemakan tumbuhan yang mengandalkan kecepatan untuk lolos dari pemangsa.",
     fakta: "Dinamai dari negara Lesotho di Afrika bagian selatan.",
     ragu: "Perkiraan panjang berbeda antar sumber: NHM 1 m; Wikipedia 1–2 m.",
-    cerita: "Lesothosaurus berhenti sebentar, mengangkat kepala, lalu berlari lagi — kecepatan adalah kekuatan terbesarnya.",
+    cerita: "Lesothosaurus tidak pernah menjadi besar, dan tidak perlu. Dengan kaki belakang panjang dan tubuh ringan, ia bisa berbelok tajam di antara semak Afrika selatan purba. Pagi itu ia menggigit daun muda, lalu mendengar kerikil bergeser. Ia tidak menunggu untuk melihat siapa yang datang. Dua lompatan, satu putaran, dan ia sudah di balik batu. Di dunia yang penuh pemangsa, keahlian menghilang adalah bentuk keberanian yang paling sering berhasil.",
   },
   {
     id: "cryolophosaurus", nama: "Cryolophosaurus", ilmiah: "Cryolophosaurus ellioti", lafal: "KRY-oh-LOF-oh-SOR-us", arti: "“kadal berjambul beku”",
@@ -48,7 +48,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pada masa itu Antartika lebih hangat dan berhutan, sehingga bisa dihuni dinosaurus.",
     fakta: "Dinosaurus pemakan daging pertama yang ditemukan di Antartika.",
     ragu: "Fungsi jambulnya diduga untuk pamer, tetapi belum dipastikan.",
-    cerita: "Cryolophosaurus menegakkan jambulnya di antara pepohonan Antartika purba. Di bawah kakinya, tanah tidak sedingin sekarang.",
+    cerita: "Antartika pada zaman Jura belum bersalju seperti sekarang, tetapi musim gelapnya panjang. Cryolophosaurus berjalan di hutan conifer yang temaram, jambul melintang di dahinya seperti sisir yang dibalik. Ia pemakan daging pertama yang kelak ditemukan di benua itu, dan untuk bertahan ia bergantung pada pendengaran dan ingatan: setiap lembah, setiap akar besar, setiap arah angin. Ketika matahari akhirnya kembali, ia memanjat batu dan membiarkan cahaya menghangatkan jambulnya.",
   },
   {
     id: "heterodontosaurus", nama: "Heterodontosaurus", ilmiah: "Heterodontosaurus tucki", lafal: "HET-er-oh-DON-toh-SOR-us", arti: "“kadal bergigi berbeda”",
@@ -58,7 +58,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Kemungkinan pemakan tumbuhan yang kadang juga makan serangga atau hewan kecil.",
     fakta: "Taringnya mungkin dipakai untuk pamer atau bertahan, bukan untuk berburu.",
     ragu: "Makanannya adalah dugaan (herbivor atau omnivor).",
-    cerita: "Heterodontosaurus kecil menyeringai memperlihatkan taringnya — tetapi hanya untuk mengusir tamu yang terlalu dekat.",
+    cerita: "Hewan ini aneh sejak dari mulutnya: gigi seri untuk memotong, gigi pipi untuk mengunyah, dan sepasang taring yang terlalu besar untuk makan. Heterodontosaurus mungkin memakai taringnya untuk pamer — menunduk dan menyamping agar terlihat lebih besar di depan saingan. Di semak Afrika purba ia berjalan dengan dua kaki, mengunyah daun keras. Ketika taring tidak diperlukan, ia kembali menjadi hewan kecil biasa yang menyelinap di antara pakis.",
   },
   {
     id: "lufengosaurus", nama: "Lufengosaurus", ilmiah: "Lufengosaurus huenei", lafal: "loo-FUNG-oh-SOR-us", arti: "“kadal dari Lufeng”",
@@ -67,7 +67,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Leher cukup panjang, kepala kecil, tubuh besar, dan cakar ibu jari besar.",
     hidup: "Pemakan tumbuhan yang mungkin berjalan dengan dua atau empat kaki.",
     fakta: "Dinamai dari Lufeng di Yunnan, daerah yang kaya fosil dinosaurus awal.",
-    cerita: "Lufengosaurus mengangkat lehernya hingga setinggi dahan muda, lalu meraihnya dengan puas.",
+    cerita: "Di Lufeng, Tiongkok selatan, tanah menyimpan tulang berlapis-lapis. Lufengosaurus tidak tahu itu; ia hanya tahu daun di puncak conifer paling muda terasa paling lembut. Lehernya cukup panjang untuk meraihnya tanpa menggeser tubuh beratnya. Sore itu hujan turun pelan, dan ia berdiri diam membiarkan air mengalir di punggung. Berjuta tahun kemudian, tulang-tulang yang sama ditemukan bertumpuk di lembah yang pernah menjadi rumah banyak hewan raksasa.",
   },
   {
     id: "anchisaurus", nama: "Anchisaurus", ilmiah: "Anchisaurus polyzelus", lafal: "AN-kih-SOR-us", arti: "“mendekati kadal”",
@@ -76,7 +76,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Ramping dengan leher agak panjang dan tubuh kecil dibanding sauropodomorf lain.",
     hidup: "Pemakan tumbuhan yang berjalan dengan dua atau empat kaki.",
     fakta: "Fosilnya ditemukan pada 1818 di Connecticut, salah satu temuan dinosaurus awal di Amerika Utara — meski saat itu belum dikenali sebagai dinosaurus.",
-    cerita: "Anchisaurus mengunyah daun muda di tepi sungai, tak peduli bahwa ratusan juta tahun kemudian tulangnya akan menarik perhatian orang.",
+    cerita: "Sebelum kata dinosaurus ada, tulang Anchisaurus sudah ditemukan di Connecticut. Hewan itu sendiri hidup dengan cara sederhana: tubuh kecil, leher agak panjang, kaki yang bisa berjalan dua atau empat. Ia menyusuri tepi danau Jura, memotong pakis rendah dengan gigi kecilnya. Ketika air pasang naik, ia menyeberang ke tanah yang lebih tinggi. Tidak ada yang istimewa dari sore itu — kecuali bahwa jejaknya akan bertahan jauh lebih lama daripada hutan di sekelilingnya.",
   },
   {
     id: "megalosaurus", nama: "Megalosaurus", ilmiah: "Megalosaurus bucklandii", lafal: "MEG-uh-loh-SOR-us", arti: "“kadal besar”",
@@ -86,7 +86,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemangsa puncak di pulau-pulau Eropa pada Jura Tengah.",
     fakta: "Dinosaurus pertama yang diberi nama ilmiah resmi (1824, oleh William Buckland).",
     ragu: "Ukurannya sulit dipastikan karena fosilnya terpisah-pisah.",
-    cerita: "Megalosaurus menyusuri tepi laut dangkal mencari makan, tanpa tahu namanya akan tercatat sebagai yang pertama dalam sejarah.",
+    cerita: "Megalosaurus adalah dinosaurus pertama yang diberi nama ilmiah resmi, tetapi ia tidak pernah tahu itu. Di Inggris Jura, ia hanya pemburu besar dengan rahang kuat dan gigi bergerigi. Suatu pagi ia menemukan bangkai di tepi sungai dan berhenti untuk makan perlahan, menjaga satu mata tetap waspada. Ketika pemakan daging lain mendekat, ia hanya menegakkan tubuh dan membuka mulut lebar — tidak ada bukti hewan seperti ini benar-benar mengaum. Nama besarnya datang belakangan; yang nyata hanyalah rasa lapar di pagi berkabut.",
   },
   {
     id: "cetiosaurus", nama: "Cetiosaurus", ilmiah: "Cetiosaurus oxoniensis", lafal: "SEE-tee-oh-SOR-us", arti: "“kadal paus”",
@@ -96,7 +96,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemakan tumbuhan besar yang hidup di daratan Eropa Jura Tengah.",
     fakta: "Namanya “kadal paus” karena ilmuwan pada 1841 mengira ia adalah makhluk laut raksasa.",
     ragu: "Beberapa spesies yang pernah dimasukkan ke genus ini kini ditempatkan di tempat lain.",
-    cerita: "Cetiosaurus melangkah di tepi pantai, dan seorang ilmuwan masa depan akan mengira ia berenang seperti paus.",
+    cerita: "Ilmuwan abad ke-19 pernah mengira tulang Cetiosaurus milik seekor paus raksasa. Wajar saja: hewan ini memang sebesar kapal kecil. Di Eropa Jura, ia berjalan pelan dengan tulang yang padat, bukan berongga seperti sauropoda lain, dan menyisir tumbuhan rendah dengan gigi sederhana. Ia tidak bisa mengangkat leher tinggi; itu tidak perlu. Ketika hewan lain berlarian, ia hanya melanjutkan langkahnya yang berat dan lambat, seperti kapal yang tidak terburu-buru sampai ke pelabuhan.",
   },
   {
     id: "shunosaurus", nama: "Shunosaurus", ilmiah: "Shunosaurus lii", lafal: "SHOO-noh-SOR-us", arti: "“kadal dari Shu”, nama kuno Sichuan",
@@ -106,7 +106,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemakan tumbuhan yang mungkin memakai ekor sebagai pertahanan.",
     fakta: "Banyak kerangka hampir lengkap ditemukan, sehingga bentuk tubuhnya dipahami dengan baik.",
     ragu: "Umur lapisan berbeda antar sumber: Wikipedia 161–157 juta tahun lalu, NHM sekitar 170–160, dan PBDB 174,7–154,8 juta tahun lalu.",
-    cerita: "Shunosaurus mengayunkan ekor gadanya pelan. Pemangsa itu lebih baik pergi sebelum ayunan berikutnya.",
+    cerita: "Sauropoda biasanya mengandalkan ukuran, tetapi Shunosaurus punya kejutan lain: ujung ekornya menggembung dengan dua duri. Ketika seekor pemangsa mendekat dari belakang, ia tidak berlari — ia memutar ekornya seperti cambuk pendek dan mengayunkan gadanya. Di Tiongkok Jura, banyak kerangkanya ditemukan hampir lengkap, sehingga kita tahu bentuknya dengan jelas. Tubuhnya besar, tetapi cara bertahannya mirip ankylosaurus: beri peringatan, jangan mengalah.",
   },
   {
     id: "mamenchisaurus", nama: "Mamenchisaurus", ilmiah: "Mamenchisaurus constructus", lafal: "mah-MEN-chee-SOR-us", arti: "“kadal dari Mamenchi”, nama tempat penyeberangan di Sichuan",
@@ -116,7 +116,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemakan tumbuhan tinggi yang berjalan perlahan dengan empat kaki.",
     fakta: "Salah satu dinosaurus dengan leher terpanjang jika dibandingkan dengan tubuhnya.",
     ragu: "Ukuran tiap spesies berbeda dan sebagian berupa perkiraan.",
-    cerita: "Mamenchisaurus menjulurkan leher sampai ujung hutan, dan dari sana ia melihat sungai yang berkilau di kejauhan.",
+    cerita: "Leher Mamenchisaurus adalah salah satu yang terpanjang di antara semua dinosaurus: kira-kira separuh panjang tubuhnya, tersusun dari sekitar sembilan belas ruas tulang. Dengan leher itu ia tidak perlu berjalan jauh untuk makan. Ia hanya berdiri di satu titik, lalu menyapu area luas seperti derek yang bergerak lambat. Di Tiongkok Jura, ia menjadi menara hidup di antara conifer. Ketika angin bertiup, lehernya bergerak sedikit, dan seluruh tubuhnya mengikuti dengan sabar.",
   },
   {
     id: "yangchuanosaurus", nama: "Yangchuanosaurus", ilmiah: "Yangchuanosaurus shangyouensis", lafal: "YANG-chwan-oh-SOR-us", arti: "“kadal dari Yongchuan”",
@@ -125,7 +125,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Pemangsa besar dengan kepala besar, gigi tajam, dan tangan bercakar.",
     hidup: "Pemburu puncak di lingkungan tempat hidup sauropoda dan stegosaurus Tiongkok.",
     fakta: "Salah satu theropoda besar paling terkenal dari Jura Tiongkok.",
-    cerita: "Yangchuanosaurus mengendus udara dan menoleh ke arah suara langkah berat. Sebuah sauropoda lewat — terlalu besar untuk hari ini.",
+    cerita: "Yangchuanosaurus berjalan di hutan Jura Tiongkok dengan kepala besar dan tangan bercakar. Ia tidak perlu bersuara, dan mungkin ia memang tidak bisa mengaum seperti di film. Suatu pagi ia mengikuti suara kunyahan basah di balik pohon — seekor sauropoda muda yang terpisah dari kawanannya. Ia menunggu sampai hewan itu melangkah terlalu dekat ke semak, lalu melesat singkat. Perburuan selesai sebelum matahari tinggi. Sisa hari ia habiskan membersihkan cakar di lumut.",
   },
   {
     id: "guanlong", nama: "Guanlong", ilmiah: "Guanlong wucaii", lafal: "GWAN-long", arti: "“naga bermahkota”",
@@ -135,7 +135,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemburu lincah yang mungkin berbulu halus.",
     fakta: "Kerabat awal dan jauh dari Tyrannosaurus rex yang masih berukuran kecil.",
     ragu: "Warna dan penutup tubuhnya belum diketahui pasti.",
-    cerita: "Guanlong mengangkat jambulnya seperti mahkota kecil dan berjalan penuh percaya diri di antara pakis.",
+    cerita: "Namanya berarti raja berjambul, dan memang ada mahkota tipis di atas kepalanya. Tetapi Guanlong masih kecil — hanya sepanjang tiga meter — jauh sebelum kerabatnya menjadi Tyrannosaurus yang mengerikan. Ia berburu di Tiongkok Jura dengan tangan panjang bercakar tiga, mengejar hewan kecil di antara pakis. Jambulnya lebih sering dipakai untuk pamer di depan kerabatnya sendiri. Kadang sejarah berjalan lucu: raja-raja besar dimulai sebagai pemburu ramping yang harus cepat.",
   },
   {
     id: "monolophosaurus", nama: "Monolophosaurus", ilmiah: "Monolophosaurus jiangi", lafal: "MON-oh-LOF-oh-SOR-us", arti: "“kadal berjambul tunggal”",
@@ -145,7 +145,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemburu berukuran sedang di dataran Asia Jura Tengah.",
     fakta: "Jambulnya berongga di dalam, tetapi fungsi pastinya belum diketahui.",
     ragu: "Perkiraan umur berbeda antar sumber: PBDB sekitar 165–161 juta tahun lalu; NHM 180–159 juta tahun lalu.",
-    cerita: "Monolophosaurus menggoyang kepala, menampakkan jambulnya yang tegak — pesan untuk calon pasangan.",
+    cerita: "Satu jambul memanjang di atas moncongnya, dan sampai sekarang tidak ada yang tahu pasti untuk apa. Sebagian peneliti menduga jambul itu ikut memperbesar suaranya, tetapi dugaan itu belum diuji. Monolophosaurus berjalan di tepi danau Jura Tiongkok, menundukkan kepala ke air untuk minum, lalu mengangkatnya cepat ketika mendengar keributan. Ia pemangsa berukuran sedang yang harus menghindari saingan lebih besar. Setiap kelebihan kecil, termasuk jambul aneh itu, bisa berarti satu hari lagi.",
   },
   {
     id: "allosaurus", nama: "Allosaurus", ilmiah: "Allosaurus fragilis", lafal: "AL-uh-SOR-us", arti: "“kadal yang berbeda”",
@@ -154,7 +154,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Kepala besar dengan gigi tajam bergerigi, lengan pendek bercakar tiga, dan ekor panjang seimbang.",
     hidup: "Pemangsa puncak yang memburu herbivor besar, mungkin kadang berburu bersama.",
     fakta: "Puluhan individu ditemukan di Cleveland-Lloyd Quarry, Utah — salah satu situs fosil dinosaurus terkaya di dunia.",
-    cerita: "Allosaurus mengintai sauropoda muda dari semak-semak. Ia sabar, menunggu saat yang tepat.",
+    cerita: "Allosaurus tidak menutup rahang dengan menggigit kuat-kuat seperti tyrannosaurus. Ia membuka lebar, menusukkan gigi bergerigi, lalu menarik kepalanya ke belakang seperti kapak. Cara itu cocok untuk menjatuhkan Stegosaurus yang besar tanpa harus berkelahi lama. Di Amerika Utara Jura, puluhan Allosaurus pernah terkumpul di satu tempat — mungkin karena mangsa yang sama. Ia berjalan dengan ekor lurus sebagai penyeimbang. Ketika ia lewat, yang lain berhenti mengunyah.",
   },
   {
     id: "ceratosaurus", nama: "Ceratosaurus", ilmiah: "Ceratosaurus nasicornis", lafal: "seh-RAT-oh-SOR-us", arti: "“kadal bertanduk”",
@@ -163,7 +163,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Tanduk di hidung dan gerigi kecil di atas mata; gigi sangat panjang.",
     hidup: "Pemburu yang hidup berdampingan dengan Allosaurus dan Stegosaurus.",
     fakta: "Tanduk hidungnya hampir pasti dipakai untuk pamer, bukan untuk bertarung.",
-    cerita: "Ceratosaurus menyundul semak dengan tanduk kecilnya, lalu menggeleng seolah malu ketahuan.",
+    cerita: "Ada tanduk kecil di hidungnya dan gerigi di atas mata, tetapi Ceratosaurus hampir pasti tidak memakainya untuk bertarung. Tanduk itu untuk pamer: cukup untuk membuat saingan berpikir dua kali di tepi sungai. Giginya sangat panjang dan tubuhnya ramping, sehingga ia pemburu yang gesit di Jura Amerika Utara. Suatu sore ia dan seekor Allosaurus bertemu di bangkai yang sama. Tidak ada perkelahian. Ceratosaurus menunduk, mengambil bagiannya, dan pergi lebih dulu.",
   },
   {
     id: "stegosaurus", nama: "Stegosaurus", ilmiah: "Stegosaurus stenops", lafal: "STEG-oh-SOR-us", arti: "“kadal beratap”",
@@ -173,7 +173,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemakan tumbuhan rendah; otaknya kecil dibanding tubuh.",
     fakta: "Duri ekornya sangat mungkin dipakai untuk bertahan dari pemangsa seperti Allosaurus.",
     ragu: "Fungsi lempeng punggung masih diperdebatkan: pertahanan, pamer, mengenali sesama, atau mengatur suhu tubuh.",
-    cerita: "Stegosaurus berdiri berhadapan dengan Allosaurus. Ia mengayun ekornya — dan pemangsa itu mundur.",
+    cerita: "Lempeng di punggungnya mungkin tidak seheboh yang dibayangkan orang: lebih sering untuk pamer dan mengenali kerabat. Senjata sebenarnya ada di ekor — empat duri panjang yang bisa diayunkan cepat. Ketika Allosaurus mendekat, Stegosaurus memutar tubuhnya sehingga ekor menghadap pemangsa, lalu menunggu. Satu ayunan tepat di kaki sudah cukup. Di Amerika Utara Jura, bertahan bukan soal menjadi cepat, tetapi soal tahu bagian mana yang harus dilindungi dan bagian mana yang bisa dipakai menyerang.",
   },
   {
     id: "diplodocus", nama: "Diplodocus", ilmiah: "Diplodocus carnegii", lafal: "dih-PLOD-uh-kus", arti: "“balok ganda”, dari tulang di bawah ekornya",
@@ -182,7 +182,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Sangat panjang dengan leher dan ekor panjang seperti cambuk, serta gigi seperti pensil di bagian depan mulut.",
     hidup: "Menyisir dedaunan seperti sisir, mungkin menggoyang ekornya sebagai tanda atau pertahanan.",
     fakta: "Replikanya berada di banyak museum dunia berkat donasi Andrew Carnegie.",
-    cerita: "Diplodocus menggoyang ekornya yang panjang seperti cambuk. Burung-burung kecil sampai terkejut.",
+    cerita: "Ekor Diplodocus panjang seperti cambuk, dan gigi di bagian depan mulutnya kecil seperti pensil — cocok untuk menyisir daun, bukan mengunyah ranting. Ia berjalan di dataran Amerika Utara Jura, kadang dalam kelompok yang bergerak lambat. Ketika pemangsa mendekat, mungkin yang dewasa berdiri di antara yang muda, dan ekor panjang mereka bergerak seperti pagar hidup — itu dugaan, bukan bukti. Salah satu kerangkanya menjadi terkenal karena disumbangkan ke banyak museum dunia. Namun yang penting baginya sederhana: makan banyak, berjalan jauh, jangan panik.",
   },
   {
     id: "apatosaurus", nama: "Apatosaurus", ilmiah: "Apatosaurus ajax", lafal: "uh-PAT-oh-SOR-us", arti: "“kadal penipu”",
@@ -191,7 +191,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Leher tebal dan kuat, ekor panjang, dan tubuh besar dengan empat kaki kokoh.",
     hidup: "Pemakan dedaunan yang mungkin hidup dalam kelompok.",
     fakta: "Selama puluhan tahun, kerangkanya dipasang di museum dengan kepala yang salah (kepala Camarasaurus).",
-    cerita: "Apatosaurus melangkah pelan; setiap langkahnya meninggalkan jejak dalam yang kelak menjadi fosil.",
+    cerita: "Selama puluhan tahun, kerangka Apatosaurus dipajang di museum dengan kepala milik dinosaurus lain. Hewan aslinya tidak peduli. Ia berjalan di Amerika Utara Jura dengan leher tebal dan kaki seperti pilar, memakan tumbuhan rendah yang tidak bisa dijangkau pemakan lain. Ekornya yang panjang mungkin dipakai untuk memberi tanda kepada kawanan. Ketika badai datang, ia hanya menunduk dan menunggu. Kadang kesalahan besar bukan di tubuh hewan, melainkan pada cara manusia melihatnya.",
   },
   {
     id: "brontosaurus", nama: "Brontosaurus", ilmiah: "Brontosaurus excelsus", lafal: "BRON-toh-SOR-us", arti: "“kadal guntur”",
@@ -201,7 +201,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemakan tumbuhan besar yang mungkin hidup berkelompok.",
     fakta: "Dulu dianggap sama dengan Apatosaurus. Studi pada 2015 menyatakan Brontosaurus adalah genus tersendiri.",
     ragu: "Sebagian ilmuwan masih berbeda pendapat apakah Brontosaurus dan Apatosaurus perlu dipisahkan.",
-    cerita: "Brontosaurus berjalan melintasi tanah lapang, dan getarannya terasa seperti guntur kecil.",
+    cerita: "Selama hampir seabad, nama Brontosaurus dianggap tidak sah — dianggap sama dengan Apatosaurus. Pada 2015, penelitian membawa namanya kembali. Hewan itu sendiri, di Amerika Utara Jura, hanya tahu bahwa lehernya tebal, kakinya besar, dan hidupnya mungkin lebih tenang jika berjalan bersama kerabatnya. Ia menyisir pakis di tepi danau, mengangkat kepala ketika mendengar gemuruh jauh. Namanya sempat hilang, tetapi langkahnya tidak pernah benar-benar pergi dari hutan itu.",
   },
   {
     id: "brachiosaurus", nama: "Brachiosaurus", ilmiah: "Brachiosaurus altithorax", lafal: "BRAK-ee-oh-SOR-us", arti: "“kadal lengan”",
@@ -210,7 +210,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Kaki depannya lebih panjang dari kaki belakang, sehingga punggungnya miring dan lehernya menjulang tinggi.",
     hidup: "Pemakan dedaunan pohon tinggi.",
     fakta: "Kerangkanya yang terkenal di museum Berlin sebenarnya milik kerabat dekat, Giraffatitan.",
-    cerita: "Brachiosaurus menjulurkan leher ke pucuk pohon. “Kamu sampai tidak perlu memanjat,” katanya kepada burung yang bertengger.",
+    cerita: "Kaki depannya lebih panjang daripada kaki belakang, sehingga punggungnya miring dan lehernya menjulang seperti menara. Brachiosaurus bisa meraih daun yang tidak bisa dijangkau sauropoda lain. Di Amerika Utara Jura, ia berjalan perlahan di antara conifer tinggi, tubuhnya bergoyang berat setiap langkah. Ukurannya membuat pemangsa berpikir panjang, dan yang muda mungkin berjalan dekat yang dewasa. Ketika matahari terbenam, ia hanya memperlambat langkahnya; sampai sekarang tidak ada yang tahu bagaimana sauropoda sebesar ini tidur.",
   },
   {
     id: "giraffatitan", nama: "Giraffatitan", ilmiah: "Giraffatitan brancai", lafal: "jih-RAF-uh-TY-tan", arti: "“raksasa jerapah”",
@@ -219,7 +219,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Leher sangat panjang dan menjulang, kaki depan panjang.",
     hidup: "Pemakan dedaunan tinggi di hutan Afrika Jura.",
     fakta: "Kerangka yang dipajang di Museum für Naturkunde, Berlin, termasuk kerangka dinosaurus terpasang tertinggi di dunia.",
-    cerita: "Giraffatitan menjulang di atas pepohonan. Dari tempatnya, ia bisa melihat hutan membentang sejauh mata memandang.",
+    cerita: "Di Afrika Jura, Giraffatitan menjulang lebih tinggi daripada hampir semua makhluk lain. Kaki depannya panjang, lehernya tegak, dan kepalanya kecil dibandingkan tubuhnya. Ia meraih pucuk conifer dengan gerakan lambat, lalu mengunyah tanpa terburu-buru. Ketika pemangsa melintas, ia tidak perlu berlari — cukup berdiri, dan tubuh sebesar itu sendiri sudah menjadi dinding. Kerangkanya yang dipajang di Berlin termasuk yang paling megah yang pernah disusun manusia.",
   },
   {
     id: "camarasaurus", nama: "Camarasaurus", ilmiah: "Camarasaurus supremus", lafal: "KAM-ah-rah-SOR-us", arti: "“kadal berkamar”, dari ruang berongga di tulang belakangnya",
@@ -228,7 +228,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Kepala pendek dan tinggi dengan gigi seperti sendok kuat untuk memotong tumbuhan keras.",
     hidup: "Salah satu sauropoda paling umum di Formasi Morrison, mungkin hidup berkelompok.",
     fakta: "Beberapa kerangkanya hampir lengkap, termasuk tengkorak, yang jarang pada sauropoda.",
-    cerita: "Camarasaurus mengunyah pakis dengan giginya yang kuat. “Bagian ini keras,” katanya, “tapi aku suka.”",
+    cerita: "Tidak seperti sauropoda lain yang bergigi pensil, Camarasaurus punya kepala pendek dan tinggi dengan gigi seperti sendok. Gigi itu kuat untuk memotong tumbuhan keras, dan itu penting di Amerika Utara Jura yang kadang kering. Ia mungkin berjalan dalam kelompok kecil, memakan apa yang tersedia tanpa memilih-milih. Ketika musim berganti dan dedaunan mengeras, ia tetap makan. Kadang yang bertahan bukan yang paling besar, melainkan yang paling bisa menerima menu apa adanya.",
   },
   {
     id: "barosaurus", nama: "Barosaurus", ilmiah: "Barosaurus lentus", lafal: "BAR-oh-SOR-us", arti: "“kadal berat”",
@@ -238,7 +238,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemakan tumbuhan tinggi yang berjalan lambat.",
     fakta: "Di American Museum of Natural History, New York, kerangkanya dipasang berdiri dengan dua kaki seolah melindungi anaknya.",
     ragu: "Pose berdiri itu hanya dugaan seniman, bukan perilaku yang terbukti.",
-    cerita: "Barosaurus menegakkan leher panjang untuk mengawasi sekeliling. Di bawah kakinya, anak kecil bersembunyi.",
+    cerita: "Barosaurus mirip Diplodocus, hanya lehernya lebih panjang. Di museum New York, kerangkanya pernah dipasang berdiri dengan ekor menyentuh lantai, seolah sedang membela anaknya dari pemangsa — pose dramatis yang sebenarnya perkiraan. Di alam, ia hanya berjalan di dataran Amerika Utara Jura, menyapu dedaunan dari pepohonan tinggi. Leher panjangnya bukan untuk gagah-gagahan; ia hanya alat supaya hewan sebesar itu tidak perlu berjalan terlalu sering.",
   },
   {
     id: "supersaurus", nama: "Supersaurus", ilmiah: "Supersaurus vivianae", lafal: "SOO-per-SOR-us", arti: "“kadal super”",
@@ -248,7 +248,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemakan tumbuhan yang mungkin menjangkau dedaunan sangat tinggi.",
     fakta: "Salah satu dinosaurus terpanjang yang diketahui.",
     ragu: "Panjangnya perkiraan; fosilnya belum lengkap.",
-    cerita: "Supersaurus melangkah di hutan, dan butuh beberapa detik sebelum ekornya ikut melewati titik yang sama.",
+    cerita: "Salah satu dinosaurus terpanjang yang diketahui, dan tubuhnya justru langsing seperti Diplodocus. Supersaurus bergerak perlahan di Amerika Utara Jura, ekornya menyapu tanah dan lehernya mengayun pelan. Untuk makan, ia tidak perlu berpindah jauh; satu pohon bisa memberinya makan sepanjang pagi. Ketika kawanan menyeberang sungai, tubuh-tubuh panjang itu tampak seperti deretan batang kayu yang berjalan. Ukuran sebesar itu membuatnya hampir tidak punya musuh saat dewasa.",
   },
   {
     id: "kentrosaurus", nama: "Kentrosaurus", ilmiah: "Kentrosaurus aethiopicus", lafal: "KEN-troh-SOR-us", arti: "“kadal berduri”",
@@ -257,7 +257,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Lempeng kecil di bagian depan punggung dan duri panjang di pinggul serta ekor.",
     hidup: "Pemakan tumbuhan rendah yang bertahan dengan duri.",
     fakta: "Sejumlah kerangkanya dipajang di museum Berlin, Jerman.",
-    cerita: "Kentrosaurus memutar tubuhnya dan duri-durinya berkilat. Pemangsa itu mundur dan mencari makan lain.",
+    cerita: "Berbeda dari Stegosaurus, punggung depan Kentrosaurus hanya berlempeng kecil — senjata utamanya duri panjang di pinggul dan ekor. Di Afrika Jura, ia berjalan rendah di antara semak, dan duri itu membuat pemangsa sulit menemukan sudut untuk menggigit. Ketika terdesak, ia memutar tubuh dan mengayunkan ekornya. Ukurannya tidak besar, tetapi bentuknya jelas: seperti kuas berduri yang tidak ingin disentuh. Banyak kerangkanya kini dipajang di museum Berlin, Jerman.",
   },
   {
     id: "huayangosaurus", nama: "Huayangosaurus", ilmiah: "Huayangosaurus taibaii", lafal: "hwah-YANG-oh-SOR-us", arti: "“kadal dari Huayang”, nama kuno Sichuan",
@@ -266,7 +266,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Stegosaurus awal yang kecil dengan duri di bahu serta gigi kecil di bagian depan rahang atas.",
     hidup: "Pemakan tumbuhan rendah.",
     fakta: "Salah satu stegosaurus tertua yang diketahui.",
-    cerita: "Huayangosaurus berjalan di antara pakis, kecil namun berani dengan duri bahunya.",
+    cerita: "Sebelum lempeng besar menjadi mode, Huayangosaurus sudah memakainya dalam ukuran kecil. Duri di bahunya memberi perlindungan tambahan, dan gigi kecil di depan rahang atas membantunya memotong tumbuhan. Di Tiongkok Jura, ia berjalan di dataran yang lembap, kadang berendam di tepi rawa. Ia salah satu stegosaurus tertua yang diketahui, dan seperti banyak pelopor, bentuknya belum sempurna — tetapi cukup untuk bertahan sampai lempeng-lempeng besar muncul di generasi berikutnya.",
   },
   {
     id: "tuojiangosaurus", nama: "Tuojiangosaurus", ilmiah: "Tuojiangosaurus multispinus", lafal: "TWO-jee-ANG-oh-SOR-us", arti: "“kadal dari Sungai Tuo”",
@@ -276,7 +276,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemakan tumbuhan rendah, bertahan dari pemangsa dengan duri ekor.",
     fakta: "Salah satu stegosaurus paling lengkap yang ditemukan di Tiongkok.",
     ragu: "Perkiraan umur berbeda antar sumber: PBDB 168,2–161,5 juta tahun lalu; NHM 157–154; Wikipedia hanya menyebut Oxfordian–Kimmeridgian.",
-    cerita: "Tuojiangosaurus menyeberangi sungai dengan tenang, lempeng-lempengnya berkilau ditimpa matahari.",
+    cerita: "Lempeng di punggungnya tinggi dan berbentuk seperti daun, tersusun rapi dari leher sampai ekor. Tuojiangosaurus berjalan pelan di Tiongkok Jura, dan duri di ujung ekornya adalah peringatan yang tidak perlu diulang. Suatu sore seekor pemangsa mendekat, lalu berhenti ketika ekor itu terangkat. Ia tidak mengejar; ia hanya menunggu sampai pemangsa memutuskan pergi. Salah satu stegosaurus paling lengkap yang pernah ditemukan, dan tubuhnya menunjukkan bahwa bertahan bisa dilakukan dengan tenang.",
   },
   {
     id: "compsognathus", nama: "Compsognathus", ilmiah: "Compsognathus longipes", lafal: "komp-sog-NAY-thus", arti: "“rahang yang elok”",
@@ -285,7 +285,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Seukuran ayam besar: ramping, kaki panjang, ekor panjang.",
     hidup: "Pemburu kadal dan hewan kecil di pulau-pulau tropis Eropa kuno.",
     fakta: "Salah satu fosilnya menyimpan sisa kadal kecil di perutnya — bukti langsung makanannya.",
-    cerita: "Compsognathus mengendap-endap di antara bebatuan, mengejar kadal yang ternyata lebih gesit. Besok ia coba lagi.",
+    cerita: "Compsognathus hanya sepanjang lengan orang dewasa, tetapi ia pemburu yang efisien. Kaki panjang, ekor panjang, dan tubuh ringan membuatnya cepat di antara pakis Eropa Jura. Salah satu fosilnya menyimpan kadal kecil di perutnya — bukti menu yang sesungguhnya. Ia berburu serangga dan hewan kecil, dan harus waspada terhadap hampir semua yang lebih besar. Di dunia yang penuh raksasa, menjadi kecil dan gesit berarti bisa makan tanpa pernah menjadi makanan.",
   },
   {
     id: "archaeopteryx", nama: "Archaeopteryx", ilmiah: "Archaeopteryx lithographica", lafal: "AR-kee-OP-ter-iks", arti: "“sayap kuno”",
@@ -295,7 +295,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Mungkin bisa meluncur atau terbang pendek.",
     fakta: "Ditemukan pada 1861, hanya dua tahun setelah teori evolusi Darwin terbit, sehingga sangat terkenal. Ia termasuk dinosaurus kerabat burung.",
     ragu: "Seberapa baik ia terbang masih diteliti. Ahli juga berbeda pendapat tentang posisinya dalam pohon keluarga burung.",
-    cerita: "Archaeopteryx melompat dari dahan, mengepakkan sayap, dan meluncur sebentar. Dari udara, laguna terlihat sangat indah.",
+    cerita: "Ditemukan hanya dua tahun setelah teori evolusi dipublikasikan, dan sejak itu ia menjadi bahan perdebatan panjang. Archaeopteryx punya bulu dan sayap, tetapi juga gigi, cakar di sayap, dan ekor bertulang panjang. Di laguna Eropa Jura, ia mungkin lebih sering meluncur daripada terbang jauh, berpindah dari cabang ke cabang di atas air. Ketika angin laut datang, ia membuka sayap dan membiarkan tubuh ringannya terangkat sebentar. Ia bukan burung sepenuhnya, bukan pula dinosaurus biasa.",
   },
   {
     id: "anchiornis", nama: "Anchiornis", ilmiah: "Anchiornis huxleyi", lafal: "AN-kee-OR-nis", arti: "“hampir burung”",
@@ -305,7 +305,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemburu hewan kecil di hutan, mungkin bisa meluncur pendek.",
     fakta: "Ilmuwan bisa merekonstruksi warna bulunya (abu-abu kehitaman dengan jambul merah kecokelatan) dari struktur pigmen mikroskopis di fosil.",
     ragu: "Warna hasil rekonstruksi; detailnya masih dipelajari.",
-    cerita: "Anchiornis mengibaskan bulu-bulu hitam-putihnya dan melompat dari batang ke batang.",
+    cerita: "Berkat fosil yang terawetkan sangat baik, para ilmuwan bisa membaca warna bulunya: abu-abu kehitaman dengan jambul kemerahan. Anchiornis kecil hidup di Tiongkok Jura, berbulu panjang di lengan dan kaki, mungkin memakai bulunya untuk meluncur di antara pohon. Ia berburu serangga dan hewan kecil, dan tubuhnya ringan seperti daun kering. Ketika ia melompat dari dahan, bulu di keempat tungkainya membuka seperti parasut kecil. Warna itu hilang 160 juta tahun, lalu muncul kembali di laboratorium.",
   },
   {
     id: "torvosaurus", nama: "Torvosaurus", ilmiah: "Torvosaurus tanneri", lafal: "TOR-voh-SOR-us", arti: "“kadal buas”",
@@ -314,7 +314,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Tubuh kekar dengan kepala besar, gigi sangat besar, dan lengan pendek kuat.",
     hidup: "Pemangsa puncak yang memburu sauropoda dan herbivor besar lainnya.",
     fakta: "Salah satu pemangsa darat terbesar pada zaman Jura.",
-    cerita: "Torvosaurus berdiri di tepi hutan. Seluruh hutan tiba-tiba hening.",
+    cerita: "Torvosaurus termasuk pemangsa darat terbesar pada zamannya: tubuh kekar, kepala besar, gigi sangat besar, dan lengan pendek yang kuat. Di Amerika Utara dan Eropa Jura, ia tidak perlu berlari cepat; cukup mendekat tanpa diketahui. Suatu pagi ia menemukan sauropoda muda yang terjebak di lumpur tepi sungai. Ia menunggu sampai hewan itu lelah, lalu melangkah maju. Setelah selesai, ia menarik tubuhnya ke tempat teduh dan tidur lama sekali. Kekuatan memang membuat hidup lebih mudah.",
   },
   {
     id: "camptosaurus", nama: "Camptosaurus", ilmiah: "Camptosaurus dispar", lafal: "KAMP-toh-SOR-us", arti: "“kadal lentur”",
@@ -323,7 +323,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Berbadan kokoh dengan paruh seperti burung dan kaki belakang kuat; bisa berjalan dengan dua atau empat kaki.",
     hidup: "Pemakan tumbuhan yang berkelana di dataran Morrison.",
     fakta: "Kerabat awal dari Iguanodon.",
-    cerita: "Camptosaurus berdiri tegak untuk melihat sekeliling, lalu kembali merunduk dan makan.",
+    cerita: "Camptosaurus punya paruh seperti burung dan kaki belakang yang kuat, tetapi juga bisa berjalan dengan empat kaki saat ingin santai. Fleksibilitas itu berguna di Amerika Utara Jura: berdiri dua kaki untuk meraih daun tinggi, dan berlari dua kaki saat bahaya datang. Ia hidup bersama Stegosaurus dan Allosaurus di dataran yang sama, dan bertahan dengan membaca situasi. Ketika kawanan sauropoda lewat, ia memakai tubuh mereka sebagai tameng. Kadang yang paling aman adalah berada di tengah.",
   },
   {
     id: "dryosaurus", nama: "Dryosaurus", ilmiah: "Dryosaurus altus", lafal: "DRY-oh-SOR-us", arti: "“kadal pohon ek”",
@@ -332,7 +332,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Ramping dengan kaki belakang panjang untuk berlari.",
     hidup: "Pemakan tumbuhan cepat yang mengandalkan kecepatan untuk kabur.",
     fakta: "Anak-anak Dryosaurus sudah memiliki kaki panjang seperti pelari.",
-    cerita: "Dryosaurus berlari secepat angin saat bayangan besar muncul. Saat aman, ia pun mengunyah lagi.",
+    cerita: "Anak-anak Dryosaurus sudah punya kaki panjang seperti pelari dewasa — tanda bahwa kecepatan adalah segalanya bagi hewan ini. Di Amerika Utara dan Afrika, ia hidup di tepi hutan terbuka, memakan tumbuhan rendah dan berlari cepat ketika bayangan melintas. Tubuhnya ringan, ekornya kaku sebagai penyeimbang. Ketika pemangsa muncul, ia tidak bersembunyi; ia memilih jarak dan berlari lurus. Bagi Dryosaurus, keselamatan adalah sesuatu yang harus dijaga satu langkah lebih jauh.",
   },
   {
     id: "europasaurus", nama: "Europasaurus", ilmiah: "Europasaurus holgeri", lafal: "yoo-ROH-pah-SOR-us", arti: "“kadal Eropa”",
@@ -341,7 +341,7 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Sauropoda kecil dengan leher panjang — sangat kecil dibanding kerabatnya.",
     hidup: "Hidup di pulau-pulau di laut dangkal Eropa dengan sumber makanan terbatas.",
     fakta: "Dijuluki “kerdil pulau”, ukuran kecilnya diduga akibat keterbatasan makanan di pulau tempat tinggalnya.",
-    cerita: "Europasaurus melihat ke arah laut. “Pulauku kecil, jadi tubuhku pun kecil,” katanya.",
+    cerita: "Ketika laut memisahkan Eropa menjadi pulau-pulau kecil, sauropoda di sana tidak punya banyak makanan. Maka Europasaurus mengecil — hanya sekitar enam meter, sangat kecil untuk ukuran kerabatnya. Ia dijuluki kerdil pulau, dan tubuhnya adalah jawaban alam atas ruang yang terbatas. Di Jerman purba, ia berjalan di antara conifer rendah, memakan tumbuhan yang tumbuh di tanah berbatu. Ketika pulau itu tenggelam, kisahnya ikut terkubur, lalu ditemukan kembali sebagai keajaiban kecil.",
   },
   {
     id: "miragaia", nama: "Miragaia", ilmiah: "Miragaia longicollum", lafal: "MIR-ah-GY-uh", arti: "dari Miragaia, tempat penemuannya di Portugal", wiki: "Miragaia longicollum",
@@ -351,7 +351,7 @@ export const juraDinos: DinoRaw[] = [
     hidup: "Pemakan tumbuhan yang mungkin menjangkau daun lebih tinggi dibanding stegosaurus lain.",
     fakta: "Dinamai dari Miragaia, dekat lokasi penemuannya di Portugal.",
     ragu: "Beberapa peneliti menganggap Miragaia sinonim junior Dacentrurus.",
-    cerita: "Miragaia menjulurkan lehernya yang panjang untuk meraih pucuk muda — hal yang tidak bisa dilakukan sepupunya.",
+    cerita: "Stegosaurus biasanya berleher pendek, tetapi Miragaia memilih lain: lehernya jauh lebih panjang daripada kerabatnya. Di Eropa Jura, itu berarti ia bisa meraih daun yang tidak bisa dijangkau stegosaurus lain. Duri di bahu dan lempeng di punggung tetap ada, menjaga sisi tubuhnya. Ia berjalan pelan di dataran pesisir, kadang berhenti lama hanya untuk mengunyah. Bentuk tubuhnya terdengar seperti lelucon evolusi, tetapi jelas bekerja: ia bertahan di tempat yang sama selama jutaan tahun.",
   },
   {
     id: "dicraeosaurus", nama: "Dicraeosaurus", ilmiah: "Dicraeosaurus hansemanni", lafal: "DY-kray-oh-SOR-us", arti: "“kadal bercabang dua”, dari duri tulang belakangnya",
@@ -360,6 +360,6 @@ export const juraDinos: DinoRaw[] = [
     ciri: "Leher lebih pendek dari sauropoda lain dengan duri tulang belakang bercabang dua.",
     hidup: "Pemakan tumbuhan rendah di hutan Afrika Jura.",
     fakta: "Tidak semua sauropoda berleher sangat panjang; Dicraeosaurus punya leher yang relatif pendek.",
-    cerita: "Dicraeosaurus makan tumbuhan yang tumbuh dekat tanah, sementara Giraffatitan menjangkau pucuk-pucuk pohon.",
+    cerita: "Leher Dicraeosaurus lebih pendek daripada sauropoda lain, tetapi leher itu punya hiasan: duri tulang bercabang di sepanjang punggung dan lehernya. Ia berjalan di Afrika Jura, memakan tumbuhan rendah yang tumbuh rapat di tepi rawa. Ukurannya sedang, sehingga ia tetap harus waspada. Ketika pemangsa besar mendekat, ia memilih masuk ke antara pepohonan rapat, tempat tubuhnya yang lebar justru menyulitkan pengejar. Kadang perlindungan terbaik adalah tempat yang tidak muat untuk yang lain.",
   },
 ];

@@ -5,15 +5,17 @@ dokumentasi proyek adalah **Indonesia**.
 
 ## Status per 2026-12-29
 
-- **Status terbaru (2026-12-29): commit `9ed930b`** — `AudioPlayer` menampilkan kredit sumber di
-  bawah pemutar (`Suara: … · platform · lisensi`; tautan penulis, platform, dan lisensi diambil
-  dari `audio.source`). Pemeriksaan setelah perubahan lolos: lint, typecheck, `test:scripts` 5
-  test, `npm test` (5 skrip + 19 Playwright), build 618,49 kB / 134,70 kB gzip, `npm audit` 0.
+- **Status terbaru (2026-12-29):** footer dedikasi ditambahkan di commit `35f66ce`. Naskah cerita
+  fiksi Revisi 2 (117 cerita) sudah diterapkan ke `src/data/`, `docs/peningkatan/cerita-baru.md`
+  disinkronkan, validasi cerita dipindah ke `scripts/cerita.test.mjs`, dan dokumen diperbarui;
+  perubahan cerita/test/dokumen ini **belum di-commit**. Pemeriksaan lolos: lint, typecheck,
+  `test:scripts` 7 test, `npm test` (7 skrip + 20 Playwright), build 665,00 kB / 147,59 kB gzip,
+  `npm audit` 0. Kredit sumber audio di pemutar tetap seperti commit `9ed930b`.
 - **Rencana berikutnya yang dipilih (belum dikerjakan): Opsi 7 — infrastruktur audio aman.** Hanya
   skema opsional, normalisasi katalog, varian deterministik, fallback, dan test; 10 audio lama
   tidak diubah. Rincian di `docs/PLAN.md` bagian "Opsi 7 — Infrastruktur audio aman".
-  `docs/peningkatan/` kini hanya berisi `sitasi.json`; artefak perencanaan lain sudah dihapus
-  2026-12-29.
+  `docs/peningkatan/` kini berisi `sitasi.json`, `cerita-baru.md`, dan `catatan-fact-check.md`;
+  `cerita-baru.json` dan `check-cerita.mjs` sementara sudah dihapus setelah integrasi.
 - **Opsi 6 (5 rekonstruksi bertanda kurang akurat/usang) selesai dikerjakan 2026-12-29.** Rincian
   di bagian "Opsi 6 — 2026-12-29". Ringkasnya:
   - `sinosauropteryx` diganti dengan `File:Sinosauropteryx color pattern (feathers).JPG` karya Conty
@@ -209,7 +211,11 @@ dokumentasi proyek adalah **Indonesia**.
   atas.
 - `docs/ASET_YANG_PERLU_DIGANTI.md` — dibuat otomatis oleh `build-manifest.mjs`.
 - `docs/peningkatan/sitasi.json` — registri sitasi audio (empat sumber terverifikasi Crossref dan
-  satu abstrak belum terverifikasi); satu-satunya berkas yang tersisa di folder itu.
+  satu abstrak belum terverifikasi).
+- `docs/peningkatan/cerita-baru.md` — naskah 117 cerita fiksi Revisi 2 (versi baca; sumber di
+  aplikasi adalah field `cerita` di `src/data/`).
+- `docs/peningkatan/catatan-fact-check.md` — catatan fact-check cerita, sumber, dan aturan
+  pelunakan yang kini dijaga `scripts/cerita.test.mjs`.
 - `README.md` — gambaran aplikasi, cara menjalankan, dan struktur proyek.
 
 ## Perintah
@@ -221,7 +227,7 @@ npm install
 npm run dev
 npm run lint
 npm run typecheck
-npm run test:scripts     # test parser data & build-manifest (node --test)
+npm run test:scripts     # test parser data, build-manifest & cerita (node --test)
 npm test                 # test skrip + Playwright; butuh `npx playwright install chromium` sekali
 npm run build            # dist/index.html single-file + dist/assets/*
 node scripts/build-manifest.mjs
@@ -271,20 +277,27 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
 - Jangan mengembalikan rekonstruksi lama untuk `sinosauropteryx` dan `saturnalia` (keduanya ditandai
   tidak akurat di Commons); `lufengosaurus`, `minmi`, dan `chasmosaurus` masih memakai gambar
   ber-flag dengan `catatan` yang sudah diperjelas sampai ada pengganti layak.
-- `docs/peningkatan/` sengaja hanya menyisakan `sitasi.json`; jangan membuat ulang `build.py`, CSV
-  slot/mapping, `old-audio.json`, atau rencana 33 slot tanpa permintaan. Opsi 7 di `PLAN.md` adalah
-  satu-satunya rencana audio yang disetujui untuk dikerjakan; jangan menambah aset audio baru,
-  mengganti pemetaan 117 entri, atau menampilkan angka 30 Hz Diegert & Williamson (1998) sebagai
-  fakta publik tanpa keputusan eksplisit.
+- Cerita fiksi Revisi 2 sudah diterapkan ke seluruh 117 entri; jangan mengembalikan naskah lama
+  (mis. Brachiosaurus "tidur berdiri", Megalosaurus "mengaum", atau Triceratops "berubah warna").
+  `scripts/cerita.test.mjs` menjaga panjang, format, status non-dinosaurus, frasa terlarang, dan
+  pelunakan klaim keras/superlatif; jalankan lewat `npm run test:scripts`. Naskah baca ada di
+  `docs/peningkatan/cerita-baru.md`; `cerita-baru.json` dan `check-cerita.mjs` sementara sudah
+  dihapus setelah integrasi.
+- `docs/peningkatan/` hanya berisi `sitasi.json`, `cerita-baru.md`, dan `catatan-fact-check.md`;
+  jangan membuat ulang `build.py`, CSV slot/mapping, `old-audio.json`, atau rencana 33 slot tanpa
+  permintaan. Opsi 7 di `PLAN.md` adalah satu-satunya rencana audio yang disetujui untuk dikerjakan;
+  jangan menambah aset audio baru, mengganti pemetaan 117 entri, atau menampilkan angka 30 Hz
+  Diegert & Williamson (1998) sebagai fakta publik tanpa keputusan eksplisit.
 - Jangan commit perubahan kecuali diminta secara eksplisit.
 
 ## Alur untuk sesi berikutnya
 
 1. Semua item `docs/PLAN.md` (Fase 1–4), Opsi B, serta Opsi 1 dan 3 sudah selesai dan di-commit
    (`b9d7f12`; status dokumentasi diperbarui setelahnya). Opsi 6 selesai dikerjakan 2026-12-29,
-   lalu kredit audio di pemutar selesai di commit `9ed930b`. **Pekerjaan berikutnya yang sudah
-   dipilih: Opsi 7 — infrastruktur audio aman** (belum dikerjakan; lihat `PLAN.md`). Setelah itu:
-   Opsi 4 (8 gambar utama placeholder), usulan peningkatan di bagian "Usulan peningkatan"
+   kredit audio di pemutar selesai di commit `9ed930b`, footer dedikasi di commit `35f66ce`, dan
+   cerita fiksi Revisi 2 sudah diimplementasikan (belum di-commit). **Pekerjaan berikutnya yang
+   sudah dipilih: Opsi 7 — infrastruktur audio aman** (belum dikerjakan; lihat `PLAN.md`). Setelah
+   itu: Opsi 4 (8 gambar utama placeholder), usulan peningkatan di bagian "Usulan peningkatan"
    `PLAN.md`, lalu Firefox/WebKit dan hosting subpath (lihat "Di luar rencana ini" pada `PLAN.md`).
 2. Perbarui checkbox dan baris status di `docs/PLAN.md` serta status di `docs/AUDIT.md` bila
    mengerjakan hal baru.

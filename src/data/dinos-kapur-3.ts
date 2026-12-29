@@ -9,7 +9,7 @@ export const kapurDinos3: DinoRaw[] = [
     hidup: "Pemakan tumbuhan rendah.",
     fakta: "Duri lehernya sangat tinggi dan unik.",
     ragu: "Fungsi duri (pamer, pertahanan, atau layar) masih diperdebatkan. Umur lapisan: Wikipedia 130–120 juta tahun lalu; PBDB 125,8–121,4.",
-    cerita: "Amargasaurus menegakkan duri lehernya. Teman-temannya mengagumi barisan duri itu.",
+    cerita: "Dua baris duri tinggi menjulang di leher dan punggungnya, dan tidak ada yang tahu pasti untuk apa. Mungkin untuk pamer, mungkin untuk pertahanan, mungkin keduanya. Amargasaurus hidup di Amerika Selatan Kapur, memakan tumbuhan rendah, dan duri itu membuatnya mudah dikenali dari jauh. Suatu pagi ia berdiri di tepi sungai, duri-durinya basah oleh embun. Ketika dua jantan bertemu, mereka saling memiringkan leher, seperti dua kapal yang mencoba mengukur siapa yang lebih tinggi.",
   },
   {
     id: "alamosaurus", nama: "Alamosaurus", ilmiah: "Alamosaurus sanjuanensis", lafal: "AL-uh-moh-SOR-us", arti: "“kadal dari Ojo Alamo”",
@@ -18,7 +18,7 @@ export const kapurDinos3: DinoRaw[] = [
     ciri: "Titanosaurus besar dengan leher dan ekor panjang.",
     hidup: "Pemakan tumbuhan besar.",
     fakta: "Titanosaurus terbesar yang dikenal dari Amerika Utara pada Kapur Akhir.",
-    cerita: "Alamosaurus berjalan melintasi dataran Texas purba, bayangannya panjang di tanah.",
+    cerita: "Alamosaurus adalah titanosaurus terbesar yang dikenal dari Amerika Utara pada akhir Kapur — ketika dinosaurus raksasa berleher panjang sudah jarang di sana. Ia berjalan di dataran yang kini menjadi Texas, mengunyah tumbuhan keras, dan pemangsa besar seperti Tyrannosaurus harus berpikir dua kali. Suatu sore ia berdiri di bawah langit oranye, tubuh sepanjang dua puluh meter, dan seluruh lembah menjadi sunyi. Tidak banyak hewan yang bisa membuat dunia terasa kecil hanya dengan berdiri diam.",
   },
   {
     id: "tenontosaurus", nama: "Tenontosaurus", ilmiah: "Tenontosaurus tilletti", lafal: "teh-NON-toh-SOR-us", arti: "“kadal tendon”",
@@ -27,7 +27,7 @@ export const kapurDinos3: DinoRaw[] = [
     ciri: "Ekor panjang dan kaku dengan tendon mengeras.",
     hidup: "Pemakan tumbuhan.",
     fakta: "Fosilnya sering ditemukan bersama Deinonychus, mungkin sebagai mangsanya.",
-    cerita: "Tenontosaurus mengayunkan ekornya, memberi jarak dari pemangsa yang gesit.",
+    cerita: "Ekor Tenontosaurus panjang dan kaku karena tendon yang mengeras, dan fosilnya sering ditemukan bersama Deinonychus — kemungkinan sebagai mangsa. Ia herbivor di Amerika Utara Kapur, memakan tumbuhan rendah dan bergerak dalam kelompok. Ketika raptor mendekat, ia mungkin memilih bertahan di tengah kelompok, bukan lari sendirian. Suatu pagi seekor yang muda tertinggal terlalu jauh. Yang lain berhenti, ragu, lalu melanjutkan. Di dunia itu, kawanan bertahan dengan memilih, dan pilihan itu tidak selalu mudah.",
   },
   {
     id: "hypsilophodon", nama: "Hypsilophodon", ilmiah: "Hypsilophodon foxii", lafal: "HIP-sih-LOH-foh-don", arti: "“gigi punggung tinggi”",
@@ -36,7 +36,7 @@ export const kapurDinos3: DinoRaw[] = [
     ciri: "Kecil, lincah dengan kaki belakang panjang.",
     hidup: "Pelari cepat pemakan tumbuhan.",
     fakta: "Dulu dikira hidup di pohon, tetapi penelitian menunjukkan ia hidup di darat.",
-    cerita: "Hypsilophodon berlari zig-zag di semak-semak sambil menertawakan pemangsa yang ketinggalan.",
+    cerita: "Dulu orang mengira Hypsilophodon hidup di pohon, tetapi penelitian kemudian menunjukkan ia hidup di tanah. Tubuhnya kecil dan lincah, dengan kaki belakang panjang untuk berlari cepat di antara semak Eropa Kapur. Ia memakan tumbuhan dan sesekali hewan kecil. Suatu siang seekor pemangsa muncul di tepi area terbuka, dan ia langsung berbelok ke jalur sempit di antara pakis. Hewan kecil seperti ini bertahan bukan dengan zirah atau tanduk, tetapi dengan mengenal setiap celah di lingkungannya.",
   },
   {
     id: "ouranosaurus", nama: "Ouranosaurus", ilmiah: "Ouranosaurus nigeriensis", lafal: "oo-RAH-noh-SOR-us", arti: "“kadal pemberani”",
@@ -46,7 +46,7 @@ export const kapurDinos3: DinoRaw[] = [
     hidup: "Pemakan tumbuhan di Afrika Kapur Awal.",
     fakta: "Kerabat Iguanodon dengan layar punggung.",
     ragu: "Bentuk punggungnya (layar atau punuk) dan fungsinya belum pasti. PBDB mencatat rentang lebih lebar (121,4–66 juta tahun lalu), termasuk koleksi yang lebih muda.",
-    cerita: "Ouranosaurus mengibaskan punggungnya di bawah terik matahari seperti kipas raksasa.",
+    cerita: "Di punggung Ouranosaurus ada duri-duri tinggi yang mungkin membentuk layar, mungkin punuk — tidak ada yang tahu pasti. Ia kerabat Iguanodon dengan paruh lebar, hidup di Afrika Kapur yang panas. Kalau itu layar, mungkin untuk mengatur suhu tubuh atau pamer; kalau punuk, mungkin menyimpan cadangan. Suatu siang ia berjalan di dataran terbuka, dan angin lewat di antara duri-durinya. Ia berhenti lama sekali, seolah sedang memutuskan apakah akan tetap di sini atau mencari tempat yang lebih teduh.",
   },
   {
     id: "gigantoraptor", nama: "Gigantoraptor", ilmiah: "Gigantoraptor erlianensis", lafal: "jy-GAN-toh-RAP-tor", arti: "“pencuri raksasa”",
@@ -56,7 +56,7 @@ export const kapurDinos3: DinoRaw[] = [
     hidup: "Kemungkinan memakan tumbuhan atau makanan campuran.",
     fakta: "Oviraptorosauria terbesar yang diketahui.",
     ragu: "Umur Iren Dabasu diperdebatkan: PBDB 83,6–72,2 juta tahun lalu, penanggalan U–Pb 95,8 ± 6,2, dan Holtz menyarankan sekitar 95–80. Makanannya juga belum pasti; penutup bulu hanya dugaan dari kerabatnya.",
-    cerita: "Gigantoraptor melangkah anggun di padang, tubuh raksasa dengan paruh mungil.",
+    cerita: "Gigantoraptor adalah oviraptorosauria terbesar yang diketahui: tubuhnya besar, paruhnya tanpa gigi, kaki panjang. Ia hidup di Asia Kapur, dan meski kerabatnya sering digambarkan sebagai pencuri telur, ia sendiri mungkin pengasuh sarang yang baik. Suatu pagi ia berjalan di tepi danau, leher tegak, memperhatikan kawanan kecil di kejauhan. Ketika angin membawa bau sesuatu yang tidak dikenal, ia berhenti dan menunggu lama. Tubuh besar tidak selalu berarti berbahaya; kadang hanya berarti lebih hati-hati.",
   },
   {
     id: "yutyrannus", nama: "Yutyrannus", ilmiah: "Yutyrannus huali", lafal: "YOO-tih-RAN-us", arti: "“tiran berbulu”",
@@ -65,7 +65,7 @@ export const kapurDinos3: DinoRaw[] = [
     ciri: "Tyrannosauroid besar dengan jejak bulu panjang di tubuh.",
     hidup: "Pemangsa puncak di Tiongkok Kapur Awal.",
     fakta: "Dinosaurus berbulu terbesar yang diketahui dari bukti fosil langsung.",
-    cerita: "Yutyrannus mengibaskan bulu-bulunya di udara dingin. Ia merasa nyaman.",
+    cerita: "Yutyrannus adalah dinosaurus berbulu terbesar yang diketahui dari bukti fosil langsung — tubuhnya panjangnya sekitar sembilan meter dan ditutupi jejak bulu panjang. Ia tyrannosauroid, kerabat jauh Tyrannosaurus, hidup di Asia Kapur ketika iklimnya lebih dingin. Bulu itu mungkin menghangatkan tubuhnya. Suatu pagi dingin, ia berjalan di lembah yang berkabut, dan bulunya basah oleh embun. Ketika ia mengibaskan tubuhnya, seluruh lapisan kabut bergerak seperti ombak kecil.",
   },
   {
     id: "deinocheirus", nama: "Deinocheirus", ilmiah: "Deinocheirus mirificus", lafal: "DY-noh-KY-rus", arti: "“tangan mengerikan”",
@@ -74,7 +74,7 @@ export const kapurDinos3: DinoRaw[] = [
     ciri: "Lengan panjang dengan cakar besar, punuk di punggung, dan paruh bebek.",
     hidup: "Memakan tumbuhan dan ikan; ditemukan sisik ikan di perutnya.",
     fakta: "Lengannya ditemukan pada 1965, tubuh utuhnya baru dipahami setelah penemuan fosil baru pada 2014.",
-    cerita: "Deinocheirus mencelup paruhnya ke danau dan membawa pulang ikan dan tanaman air.",
+    cerita: "Lengan Deinocheirus ditemukan pada 1965, dan selama puluhan tahun tidak ada yang tahu tubuh seperti apa pemiliknya. Baru setelah penemuan lengkap, hewan itu terungkap: berleher panjang, berpunuk, berparuh bebek, dengan cakar besar. Ia omnivor di Asia Kapur, memakan tumbuhan, ikan, dan apa pun yang tersedia di lahan basah. Suatu sore ia berdiri di rawa, menunduk ke air dengan tenang. Selama puluhan tahun manusia menebak-nebak wajahnya; ia sendiri tidak pernah merasa perlu menjelaskan.",
   },
   {
     id: "pachyrhinosaurus", nama: "Pachyrhinosaurus", ilmiah: "Pachyrhinosaurus lakustai", lafal: "PAK-ee-RY-noh-SOR-us", arti: "“kadal berhidung tebal”",
@@ -83,7 +83,7 @@ export const kapurDinos3: DinoRaw[] = [
     ciri: "Benjolan tulang tebal di hidung sebagai pengganti tanduk dan perisai leher berhias.",
     hidup: "Hidup berkelompok dan fosilnya ditemukan dalam jumlah besar.",
     fakta: "Beberapa fosilnya berasal dari Alaska, yang saat itu berada dekat kutub utara.",
-    cerita: "Pachyrhinosaurus menyundul sedikit dengan benjolan hidungnya, bersaing sopan dengan temannya.",
+    cerita: "Alih-alih tanduk, Pachyrhinosaurus punya benjolan tulang tebal di hidung, ditambah perisai leher berhias. Ia hidup di Amerika Utara Kapur jauh di utara, dekat kutub, tempat musim dingin panjang dan gelap. Ratusan individu pernah terkubur bersama di satu tempat, jadi mungkin mereka bergerak dalam kawanan besar; apakah mereka bermigrasi, belum diketahui. Suatu malam musim dingin, ratusan hewan berdiri rapat di tepi air beku, napas mereka mengepul. Benjolan di hidung mereka memantulkan cahaya bulan — seperti sekumpulan bayangan yang saling menjaga.",
   },
   {
     id: "chasmosaurus", nama: "Chasmosaurus", ilmiah: "Chasmosaurus belli", lafal: "KAZ-moh-SOR-us", arti: "“kadal celah”",
@@ -92,7 +92,7 @@ export const kapurDinos3: DinoRaw[] = [
     ciri: "Perisai leher lebar dengan lubang besar dan dua tanduk di dahi.",
     hidup: "Pemakan tumbuhan yang hidup berkelompok.",
     fakta: "Lubang pada perisainya tertutup kulit.",
-    cerita: "Chasmosaurus menunjukkan perisai lebarnya kepada sekawanan. Tanda: “aku di sini.”",
+    cerita: "Perisai leher Chasmosaurus lebar dengan dua lubang besar yang tertutup kulit — ringan, tetapi tetap mengesankan. Dua tanduk kecil di dahi melengkapi penampilannya. Ia herbivor di Amerika Utara Kapur, dan beberapa individunya pernah ditemukan berdekatan di dataran yang berubah musim. Suatu sore dua jantan berdiri berhadapan, memiringkan perisai mereka ke arah cahaya, seperti dua layar yang saling menilai. Tidak ada yang menyerang. Setelah beberapa saat, keduanya berbalik dan kembali makan, dan lembah kembali tenang.",
   },
   {
     id: "stegoceras", nama: "Stegoceras", ilmiah: "Stegoceras validum", lafal: "steh-GOS-er-us", arti: "“tanduk atap”",
@@ -102,7 +102,7 @@ export const kapurDinos3: DinoRaw[] = [
     hidup: "Pemakan tumbuhan kecil.",
     fakta: "Salah satu pachycephalosaurus yang paling dikenal.",
     ragu: "Fungsi kubahnya (adu kepala atau pamer) belum pasti.",
-    cerita: "Stegoceras menyundul pelan sahabatnya, mengajak bermain.",
+    cerita: "Stegoceras punya kubah tulang tebal di kepala dan berjalan dengan dua kaki — pachycephalosaurus kecil yang lincah. Kubah itu mungkin untuk pamer atau dorongan ringan, bukan untuk menabrak dengan keras. Di Amerika Utara Kapur, ia memakan tumbuhan dan serangga di tepi hutan terbuka. Suatu pagi seekor jantan muda menemukan betina di jalur yang sama dan menunduk, menunggu. Tidak ada jawaban, jadi ia berjalan lebih dulu. Kadang keberanian hanya berarti berhenti sejenak dan memberi jalan.",
   },
   {
     id: "shantungosaurus", nama: "Shantungosaurus", ilmiah: "Shantungosaurus giganteus", lafal: "shan-TUNG-oh-SOR-us", arti: "“kadal dari Shandong”",
@@ -111,7 +111,7 @@ export const kapurDinos3: DinoRaw[] = [
     ciri: "Hadrosaurid raksasa dengan paruh lebar.",
     hidup: "Pemakan tumbuhan yang hidup dalam kelompok.",
     fakta: "Salah satu hadrosaurid terbesar yang diketahui.",
-    cerita: "Shantungosaurus mengunyah dedaunan dengan paruh lebarnya, besar namun ramah.",
+    cerita: "Shantungosaurus adalah salah satu hadrosaurid terbesar yang diketahui — panjangnya bisa melebihi empat belas meter, jauh lebih besar daripada kerabatnya di Amerika Utara. Paruhnya lebar dan giginya ratusan, tersusun seperti kikir untuk mengunyah tumbuhan keras. Di Asia Kapur, kawanan besar bergerak perlahan melintasi dataran. Suatu siang, ketika pemangsa muncul, mungkin yang dewasa berdiri mengapit anak-anak. Tubuh besar mereka menjadi dinding hidup, dan pemangsa memilih jalur lain.",
   },
   {
     id: "suchomimus", nama: "Suchomimus", ilmiah: "Suchomimus tenerensis", lafal: "SOO-koh-MY-mus", arti: "“peniru buaya”",
@@ -121,7 +121,7 @@ export const kapurDinos3: DinoRaw[] = [
     hidup: "Pemakan ikan.",
     fakta: "Kerabat Spinosaurus dan Baryonyx.",
     ragu: "PBDB mencatat rentang 121,4–100,5 juta tahun lalu; Wikipedia menyebut sekitar 112 juta tahun lalu (Aptian–Albian).",
-    cerita: "Suchomimus menangkap ikan besar dengan moncongnya dan menikmati santapan di tepi sungai.",
+    cerita: "Moncong Suchomimus panjang seperti buaya, dengan layar rendah di punggung dan cakar besar di tangan. Ia kerabat Spinosaurus, dan seperti kerabatnya, ia lebih sering berada di dekat air. Di Afrika Kapur, ia mencelupkan moncong panjangnya ke sungai dan menunggu tanpa bergerak, kadang sangat lama. Ikan besar yang lewat tidak punya banyak kesempatan. Suatu sore ia berdiri di bawah matahari yang miring, air menetes dari giginya. Di sungai itu, ia bukan hewan tercepat, tetapi paling sabar.",
   },
   {
     id: "gorgosaurus", nama: "Gorgosaurus", ilmiah: "Gorgosaurus libratus", lafal: "GOR-goh-SOR-us", arti: "“kadal garang”",
@@ -130,7 +130,7 @@ export const kapurDinos3: DinoRaw[] = [
     ciri: "Tyrannosaurid ramping dengan lengan kecil.",
     hidup: "Pemburu di Amerika Utara, sebelum T. rex.",
     fakta: "Fosilnya menunjukkan bekas luka dan penyakit.",
-    cerita: "Gorgosaurus berlari menyusuri pesisir, tahu bahwa ini wilayahnya.",
+    cerita: "Beberapa fosil Gorgosaurus menunjukkan bekas luka dan penyakit tulang — tanda hidup yang tidak mudah. Ia tyrannosaurid ramping dengan lengan kecil, hidup di Amerika Utara Kapur bersama banyak pemangsa besar lain. Suatu musim kering, ia berburu di lembah yang sama dengan kerabatnya, dan makanan tidak selalu cukup. Ia berjalan dengan sedikit pincang, tetapi tetap memangsa. Di dunia itu, bertahan bukan soal tubuh yang sempurna; kadang hanya soal bangun lagi setiap pagi.",
   },
   {
     id: "daspletosaurus", nama: "Daspletosaurus", ilmiah: "Daspletosaurus torosus", lafal: "dah-SPLEE-toh-SOR-us", arti: "“kadal menakutkan”",
@@ -139,7 +139,7 @@ export const kapurDinos3: DinoRaw[] = [
     ciri: "Tyrannosaurid kekar dengan tengkorak besar.",
     hidup: "Pemangsa puncak.",
     fakta: "Studi pada 2017 menunjukkan moncong tyrannosaurid mungkin sangat peka terhadap sentuhan.",
-    cerita: "Daspletosaurus menyentuh tanah dengan moncongnya, merasakan getaran langkah mangsa.",
+    cerita: "Studi pada 2017 menyebut bahwa moncong tyrannosaurid mungkin sangat peka — penuh ujung saraf, seperti ujung jari. Daspletosaurus, tyrannosaurid kekar dengan tengkorak besar, mungkin memakai moncongnya untuk meraba dan menilai sesuatu sebelum menggigit. Ia hidup di Amerika Utara Kapur, berburu herbivor besar. Suatu malam ia menunduk ke bangkai dan menyentuhnya berulang kali sebelum makan. Mungkin itu cara memeriksa apakah masih ada bahaya di sekitar.",
   },
   {
     id: "ornithomimus", nama: "Ornithomimus", ilmiah: "Ornithomimus edmontonicus", lafal: "OR-nith-oh-MY-mus", arti: "“peniru burung”",
@@ -148,7 +148,7 @@ export const kapurDinos3: DinoRaw[] = [
     ciri: "Ramping, kaki panjang, paruh tanpa gigi.",
     hidup: "Pelari yang mungkin memakan tumbuhan dan hewan kecil.",
     fakta: "Fosil menunjukkan jejak bulu pada lengan.",
-    cerita: "Ornithomimus berlari ringan dengan lengan berbulu terentang seperti burung.",
+    cerita: "Beberapa fosil Ornithomimus menunjukkan jejak bulu pada lengan — bulu yang mungkin dipakai untuk kehangatan atau pamer, bukan untuk terbang. Tubuhnya ramping dengan kaki panjang dan paruh tanpa gigi, seperti burung unta kecil. Di Amerika Utara Kapur, ia berlari cepat di dataran terbuka dan memakan apa saja: tumbuhan, serangga, telur. Suatu pagi ia berhenti di tengah dataran, mengangkat kepala, dan berlari ke arah yang belum pernah ia datangi. Kadang rasa ingin tahu juga cara bertahan.",
   },
   {
     id: "citipati", nama: "Citipati", ilmiah: "Citipati osmolskae", lafal: "sih-tih-PAH-tee", arti: "“penguasa api pemakaman” (istilah Tibet)",
@@ -158,7 +158,7 @@ export const kapurDinos3: DinoRaw[] = [
     hidup: "Ditemukan dalam posisi mengerami telur seperti burung.",
     fakta: "Fosil induk yang terkubur di atas sarangnya, menunjukkan perilaku mengerami.",
     ragu: "Makanannya belum diketahui pasti.",
-    cerita: "Citipati duduk tenang di atas sarangnya, menyelimuti telurnya dengan lengan berbulu.",
+    cerita: "Citipati berarti tuan pemakaman dalam bahasa Sanskerta — nama yang berat untuk hewan yang ditemukan dalam posisi mengharukan: induk terkubur di atas sarangnya, lengan terbuka seperti sedang melindungi telur. Ia oviraptorid berjambul tinggi dengan bulu di lengan, hidup di Asia Kapur. Suatu malam badai pasir datang, dan ia menutupi sarangnya tanpa pergi. Fosil itu memberi tahu kita hal yang jarang diketahui dari dinosaurus: sebagian dari mereka tinggal.",
   },
   {
     id: "australovenator", nama: "Australovenator", ilmiah: "Australovenator wintonensis", lafal: "OS-trah-loh-vih-NAY-tor", arti: "“pemburu selatan”",
@@ -168,7 +168,7 @@ export const kapurDinos3: DinoRaw[] = [
     hidup: "Pemangsa di Australia Kapur.",
     fakta: "Dijuluki “Banjo” dari nama penyair Australia, Banjo Paterson.",
     ragu: "Rentang waktu hidupnya adalah perkiraan.",
-    cerita: "Australovenator berlari menyusuri dataran luas Australia purba.",
+    cerita: "Australovenator dijuluki Banjo, diambil dari nama penyair Australia. Ia pemburu ramping dengan cakar tangan tajam dan kaki panjang, hidup di Australia Kapur ketika benua itu masih terhubung dengan Antartika. Dataran dan sungainya berubah musim, dan cahaya bisa panjang atau pendek. Suatu pagi ia mengikuti suara air di kejauhan dan menemukan kawanan kecil sedang minum. Ia menunggu di balik pohon, dan ketika satu hewan mendongak, sudah terlambat. Australia purba punya pemangsanya sendiri, dan ia cukup cepat.",
   },
   {
     id: "centrosaurus", nama: "Centrosaurus", ilmiah: "Centrosaurus apertus", lafal: "SEN-troh-SOR-us", arti: "“kadal berujung tajam”",
@@ -178,6 +178,6 @@ export const kapurDinos3: DinoRaw[] = [
     hidup: "Hidup berkelompok besar; fosilnya ditemukan dalam jumlah banyak.",
     fakta: "Lapisan fosil besar menunjukkan kemungkinan hidup berkelompok.",
     ragu: "Penyebab banyak individu terkubur bersama masih diteliti.",
-    cerita: "Centrosaurus berjalan dalam kawanan, saling menjaga di dataran luas.",
+    cerita: "Lapisan fosil besar berisi banyak Centrosaurus ditemukan di satu tempat, memberi petunjuk bahwa mereka hidup berkelompok. Tanduk besar di hidung dan perisai bergerigi mungkin membuat mereka mudah saling mengenali. Di Amerika Utara Kapur, kawanan itu bergerak bersama, dan ketika sungai meluap dengan cepat, banyak yang tidak bisa menyeberang. Jutaan tahun kemudian, tulang-tulang yang menumpuk bercerita tentang satu musim hujan yang tidak pernah berakhir.",
   },
 ];

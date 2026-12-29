@@ -9,10 +9,11 @@ selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di commit `5284315`
 lanjut audit kedua, 12 temuan) selesai di commit `7837218`; Opsi B (foto fosil + rekonstruksi
 artistik) selesai di commit `7af1af7`. Opsi 1 (verifikasi fakta/gambar) dan Opsi 3 (audio CC0)
 selesai dikerjakan dan di-commit 2026-12-27 di `b9d7f12`. **Opsi 6 (5 rekonstruksi bertanda kurang
-akurat/usang) selesai dikerjakan 2026-12-29** (rincian di bagian "Tindak lanjut di luar rencana —
-2026-12-29"). Pemeriksaan terakhir setelah Opsi 6 lolos: `npm run lint`,
-`npm run typecheck`, `npm run test:scripts` (5 test), `npm test` (5 test skrip + 19 test Playwright),
-`npm run build` (617,59 kB / 134,51 kB gzip), dan `npm audit` (0 kerentanan);
+akurat/usang) selesai dikerjakan 2026-12-29**. Footer dedikasi di-commit di `35f66ce`; cerita
+fiksi Revisi 2 (117 cerita) sudah diterapkan dan divalidasi `scripts/cerita.test.mjs` (perubahan
+cerita/test/dokumen belum di-commit). Pemeriksaan terakhir lolos: `npm run lint`,
+`npm run typecheck`, `npm run test:scripts` (7 test), `npm test` (7 test skrip + 20 test Playwright),
+`npm run build` (665,00 kB / 147,59 kB gzip), dan `npm audit` (0 kerentanan);
 `scripts/out/verify.txt` tidak memuat `<<` (7 selisih PBDB dijelaskan sebagai `catatan:`).
 Ringkasan lanjutan ada di `AGENTS.md`.
 
@@ -339,6 +340,24 @@ Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
 - **Aset:** `docs/ASET_YANG_PERLU_DIGANTI.md` dibuat ulang `build-manifest.mjs` (tanggal
   2026-12-29); gambar utama 109/8, rekonstruksi 117/0, audio 117/0.
 
+## Tindak lanjut di luar rencana — 2026-12-29 (cerita Revisi 2 & footer)
+
+- **Footer:** teks `didedikasikan untuk buah hati yang sedang suka sekali dino, cakrawala kerinduanku`
+  ditambahkan di `src/components/Layout.tsx` dan diperiksa test Playwright; di-commit `35f66ce`.
+- **Cerita:** 117 cerita fiksi Revisi 2 (rata-rata 71 kata; 4–6 kalimat) diterapkan ke field
+  `cerita` di `src/data/dinos-*.ts` dan `src/data/non-dinosaurus.ts`. Klaim keras/superlatif
+  dilunakkan atau dibatasi berdasarkan `docs/peningkatan/catatan-fact-check.md`; `cerita-baru.md`
+  disinkronkan sebagai versi baca.
+- **Validasi:** `scripts/cerita.test.mjs` (bagian `npm run test:scripts`) memeriksa cakupan 117
+  entri, panjang/format, frasa terlarang, status non-dinosaurus, serta klaim keras/superlatif tanpa
+  pelunakan. Test Playwright memeriksa naskah Triceratops/Brachiosaurus baru di halaman detail.
+- **Rapikan:** `docs/peningkatan/cerita-baru.json` dan `docs/peningkatan/check-cerita.mjs` sementara
+  dihapus setelah integrasi; folder kini berisi `sitasi.json`, `cerita-baru.md`, dan
+  `catatan-fact-check.md`.
+- **Pemeriksaan:** lint, typecheck, `test:scripts` 7 test, `npm test` (7 skrip + 20 Playwright),
+  build 665,00 kB / 147,59 kB gzip (+46,11 kB / +12,79 kB gzip dari build footer), `npm audit` 0.
+  Perubahan cerita/test/dokumen belum di-commit.
+
 ## Opsi 7 — Infrastruktur audio aman (dipilih 2026-12-29, belum dikerjakan)
 
 **Keputusan:** kerjakan fondasi yang kompatibel mundur lebih dulu. Tidak ada produksi suara baru,
@@ -469,7 +488,8 @@ dinosaurus + 5 hewan prasejarah lain = 117 entri.
 
 - [ ] **Narasi cerita.** Mulai dengan Web Speech API (`speechSynthesis`, `lang="id-ID"`) untuk
   tombol "Bacakan cerita"; bila kualitas suara perangkat kurang, buat MP3 per entri dengan transkrip
-  dan lisensi jelas. Perpanjang cerita menjadi 3–5 kalimat (60–90 kata) dengan label imajinasi.
+  dan lisensi jelas. Naskah cerita sudah diperpanjang menjadi 4–6 kalimat (58–93 kata) dengan label
+  imajinasi pada 2026-12-29; bagian Web Speech API/MP3 belum dikerjakan.
 - [ ] **Lafal gaya Indonesia.** Tambah `lafalId` dan `lafalEn` di data, tampilkan versi Indonesia
   sebagai utama, dan pertahankan versi Inggris sebagai alternatif.
 - [ ] **Halaman `/untuk-guru`.** Sediakan lembar kerja cetak, kuis cetak + kunci, panduan kelas,

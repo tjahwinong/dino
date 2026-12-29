@@ -60,6 +60,17 @@ test("detail: fakta ilmiah, cerita berlabel, dan audio efek rekaan", async ({ pa
   }
 });
 
+test("detail: cerita imajinatif memakai naskah baru yang dilunakkan", async ({ page }) => {
+  await page.goto("/#/dino/triceratops");
+  await expect(page.getByText("Hanya imajinasi — bukan fakta ilmiah")).toBeVisible();
+  await expect(page.getByText(/Fosil Triceratops dewasa biasanya ditemukan sendirian/)).toBeVisible();
+  await expect(page.getByText(/hanya dugaan — masuk akal, tetapi belum terbukti/)).toBeVisible();
+
+  await page.goto("/#/dino/brachiosaurus");
+  await expect(page.getByText(/tidak ada yang tahu bagaimana sauropoda sebesar ini tidur/)).toBeVisible();
+  await expect(page.getByText(/tidur berdiri/)).toHaveCount(0);
+});
+
 test("detail: foto fosil dan rekonstruksi artistik ditampilkan dengan kredit", async ({ page }) => {
   await page.goto("/#/dino/tyrannosaurus-rex");
   await expect(page.getByText("Foto fosil / kerangka")).toBeVisible();

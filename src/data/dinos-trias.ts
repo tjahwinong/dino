@@ -9,7 +9,7 @@ export const triasDinos: DinoRaw[] = [
     hidup: "Hidup di dataran yang punya musim kering dan hujan, berdampingan dengan hewan-hewan lain dari awal zaman dinosaurus.",
     fakta: "Eoraptor termasuk dinosaurus tertua yang dikenal, hidup saat dinosaurus masih berukuran kecil.",
     ragu: "Letaknya di pohon keluarga dinosaurus pernah diperdebatkan: dulu dianggap kerabat pemakan daging (theropoda), kini banyak ahli menempatkannya sebagai sauropodomorf awal. Jenis makanannya juga belum pasti.",
-    cerita: "Di sebuah pagi berkabut, Eoraptor kecil menjulurkan kepala dari balik pakis. “Hari ini aku akan mencoba makanan baru!” bisiknya, lalu mengendus buah dan serangga sekaligus.",
+    cerita: "Pagi itu berkabut tipis di dataran Ischigualasto. Eoraptor kecil menjulurkan kepala dari balik pakis, mengendus bau buah yang jatuh semalam. Ia menggigit daging serangga, lalu mencoba buah yang lembek — dan keduanya berhasil. 'Aku bisa makan apa saja,' pikirnya puas. Ketika seekor pemakan daging yang lebih besar mendesis di kejauhan, ia hanya perlu berlari cepat dengan tubuh ringannya. Salah satu dinosaurus tertua ini tidak butuh aturan makan yang rumit.",
   },
   {
     id: "herrerasaurus", nama: "Herrerasaurus", ilmiah: "Herrerasaurus ischigualastensis", lafal: "heh-RAIR-uh-SOR-us", arti: "“kadal Herrera”, sesuai nama penemunya, Victorino Herrera",
@@ -19,7 +19,7 @@ export const triasDinos: DinoRaw[] = [
     hidup: "Pemangsa penting di lingkungannya; mangsanya kemungkinan hewan-hewan herbivor kecil sampai sedang.",
     fakta: "Dinamai dari Victorino Herrera, seorang penggembala kambing yang menemukan fosilnya pada 1959.",
     ragu: "Para ahli belum sepakat apakah Herrerasaurus termasuk theropoda sejati atau cabang yang lebih tua dari dinosaurus.",
-    cerita: "Herrerasaurus berjalan pelan di tepi sungai kering, telinganya menegak. Ada suara kerikil bergeser — dan ia pun mulai berburu dengan hati-hati.",
+    cerita: "Sungai di Argentina purba itu hampir habis, hanya menyisakan kerikil yang saling bergesek. Herrerasaurus berhenti dan menegakkan kepala — bukan karena suara, tetapi karena kerikil di seberang bergerak tanpa angin. Rahangnya yang berengsel lentur dan bergigi melengkung sudah tahu apa artinya. Ia tidak berlari. Ia hanya berjalan pelan, memilih arah angin, dan membiarkan dedaunan menutupi langkahnya. Sore itu tidak ada yang menyadari pemburu sepanjang tiga meter telah lewat.",
   },
   {
     id: "staurikosaurus", nama: "Staurikosaurus", ilmiah: "Staurikosaurus pricei", lafal: "STOR-ik-oh-SOR-us", arti: "“kadal Salib Selatan”, nama rasi bintang di langit belahan selatan",
@@ -29,7 +29,7 @@ export const triasDinos: DinoRaw[] = [
     hidup: "Diduga pemangsa hewan kecil di hutan dataran rendah zaman Trias.",
     fakta: "Salah satu dinosaurus paling awal yang ditemukan di Amerika Selatan.",
     ragu: "Kerangkanya tidak lengkap (tengkorak dan sebagian tulang belum ditemukan), jadi banyak ciri masih perkiraan.",
-    cerita: "Staurikosaurus menengadah ke langit malam. “Itu bintang-bintang yang memberiku nama,” pikirnya sebelum kembali mencari serangga besar.",
+    cerita: "Malam di Amerika Selatan purba belum punya satu pun suara jangkrik. Staurikosaurus menegadahkan kepala ke langit yang penuh bintang — benda yang kelak memberinya nama, kadal bintang selatan. Tubuhnya ringan, giginya tajam, dan kegelapan adalah kelebihannya. Ia bergerak di antara batang kayu membatu, mengikuti bunyi serangga besar yang jatuh ke tanah. Sebelum fajar memerah, ia sudah kembali ke sarang akar, kenyang dan tak terlihat.",
   },
   {
     id: "eodromaeus", nama: "Eodromaeus", ilmiah: "Eodromaeus murphi", lafal: "EE-oh-DROH-mee-us", arti: "“pelari fajar”",
@@ -38,7 +38,7 @@ export const triasDinos: DinoRaw[] = [
     ciri: "Kecil dan ringan dengan kaki belakang panjang untuk berlari.",
     hidup: "Diduga memburu hewan kecil seperti kadal dan serangga.",
     fakta: "Termasuk theropoda yang sangat awal, jauh sebelum kerabatnya tumbuh menjadi raksasa seperti Tyrannosaurus.",
-    cerita: "Eodromaeus selalu menjadi yang pertama sampai di tepi danau. “Siapa cepat, dia dapat serangga!” katanya riang.",
+    cerita: "Saat matahari pertama menyentuh danau, Eodromaeus sudah berlari. Namanya berarti pelari fajar, dan pagi memang waktunya: serangga kecil masih lambat karena udara dingin. Dengan kaki belakang panjang dan tubuh seringan kadal besar, ia menyambar tiga kali dan berhasil dua kali. Kadal lain yang lebih besar datang, jadi ia berpindah ke tepi yang berkerikil. Di dunia yang baru saja dimulai, menjadi kecil dan cepat adalah cara paling aman untuk tetap kenyang.",
   },
   {
     id: "tawa", nama: "Tawa", ilmiah: "Tawa hallae", lafal: "TAH-wah", arti: "dari nama dewa matahari suku Hopi, Tawa", wiki: "Tawa hallae",
@@ -47,7 +47,7 @@ export const triasDinos: DinoRaw[] = [
     ciri: "Pemburu ramping berkaki dua dengan ekor panjang.",
     hidup: "Hidup bersama dinosaurus awal lain di lembah sungai tempat Ghost Ranch sekarang.",
     fakta: "Fosil Tawa membantu ilmuwan memahami hubungan antara theropoda dari Amerika Utara dan Amerika Selatan.",
-    cerita: "Tawa mengangkat wajah ke arah matahari terbit dan seolah berterima kasih sebelum berburu.",
+    cerita: "Tawa kecil menunggu di celah bebatuan New Mexico purba. Ia menamai dirinya dari cahaya pagi — setidaknya begitu yang dipikirkan orang yang memberinya nama. Ketika matahari naik, ia keluar dengan langkah ringan, ekor lurus sebagai penyeimbang. Di pasir ada jejak kaki hewan lebih besar, dan ia mengikutinya dari jarak aman, memunguti sisa makanan yang tercecer. Kadang bertahan hidup bukan soal menjadi kuat, melainkan soal tahu kapan harus di belakang.",
   },
   {
     id: "coelophysis", nama: "Coelophysis", ilmiah: "Coelophysis bauri", lafal: "SEE-loh-FY-sis", arti: "“bentuk berongga”, merujuk pada tulangnya yang berongga",
@@ -57,7 +57,7 @@ export const triasDinos: DinoRaw[] = [
     hidup: "Pemburu hewan kecil seperti kadal dan ikan. Ratusan fosilnya ditemukan bersama, tetapi alasannya belum pasti.",
     fakta: "Ratusan kerangka Coelophysis ditemukan di satu lokasi. Dulu ada yang mengira mereka kanibal, tetapi penelitian lanjutan menunjukkan isi perut itu bukan anak Coelophysis.",
     ragu: "Mengapa begitu banyak individu terkubur bersama belum diketahui pasti.",
-    cerita: "Sekawanan Coelophysis berlari ringan di sepanjang sungai. Yang paling kecil selalu tertinggal, tetapi yang besar menunggunya.",
+    cerita: "Air datang cepat pada musim hujan Trias. Sekawanan Coelophysis berlari di sepanjang dasar lembah, yang paling kecil tertinggal, dan yang besar memperlambat langkah. Ketika banjir deras datang, tak semuanya bisa naik. Dua ratus juta tahun kemudian, ratusan kerangka mereka ditemukan berdampingan di satu tempat. Tulang mereka berongga sehingga ringan, dan tubuh mereka ramping seperti penari. Mungkin itulah sebabnya mereka bergerak bersama — lembah itu lebih ramah bagi yang berkelompok.",
   },
   {
     id: "plateosaurus", nama: "Plateosaurus", ilmiah: "Plateosaurus engelhardti", lafal: "PLAT-ee-oh-SOR-us", arti: "“kadal pipih” (arti tepatnya diperdebatkan)",
@@ -67,7 +67,7 @@ export const triasDinos: DinoRaw[] = [
     hidup: "Pemakan tumbuhan yang mungkin berjalan dengan dua atau empat kaki; fosilnya sering ditemukan banyak dalam satu lokasi.",
     fakta: "Lebih dari seratus individu telah ditemukan di Eropa, sehingga ilmuwan bisa meneliti pertumbuhannya dengan baik.",
     ragu: "Cara berjalannya (dua atau empat kaki) masih dibahas ilmuwan.",
-    cerita: "Plateosaurus meraih daun paling tinggi, lalu menoleh. “Aku tidak sendirian,” pikirnya, melihat kawanannya makan di belakang.",
+    cerita: "Dedaunan yang paling enak, begitu ia pelajari, ada sedikit lebih tinggi. Plateosaurus menjulurkan leher panjangnya, tetapi dahan itu tetap di luar jangkauan. Maka ia memakai ibu jarinya yang bercakar besar untuk menarik dahan ke bawah, lalu menyisir daun dengan gigi kecilnya. Di Eropa purba, lebih dari seratus kerabatnya pernah hidup di dataran yang sama. Tubuhnya berat, jadi ia berjalan dengan empat kaki saat santai — dan berdiri dengan dua kaki ketika ingin meraih sesuatu yang lebih tinggi.",
   },
   {
     id: "riojasaurus", nama: "Riojasaurus", ilmiah: "Riojasaurus incertus", lafal: "ree-OH-hah-SOR-us", arti: "“kadal La Rioja”, nama provinsi di Argentina",
@@ -76,7 +76,7 @@ export const triasDinos: DinoRaw[] = [
     ciri: "Berbadan besar dengan leher panjang dan kaki depan lebih pendek dari kaki belakang.",
     hidup: "Pemakan tumbuhan yang mungkin berjalan dengan empat kaki.",
     fakta: "Termasuk sauropodomorf awal paling besar pada masanya.",
-    cerita: "Riojasaurus perlahan mengunyah dedaunan. Di sekitarnya, dunia masih sunyi, dan ia tak tahu bahwa keturunannya kelak menjadi raksasa.",
+    cerita: "Sebelum sauropoda raksasa ada, Riojasaurus sudah mencoba menjadi besar. Ia berjalan pelan di dataran Trias Amerika Selatan, kaki depannya sedikit lebih pendek, lehernya panjang. Ketika sungai meluap, ia hanya berdiri di tengah arus dan membiarkan air memecah di dadanya yang lebar. Pemakan daging pada masanya berukuran jauh lebih kecil, dan tak ada yang berani mendekat. Menjadi salah satu yang pertama tumbuh besar ternyata cukup untuk membuat dunia memberi jalan.",
   },
   {
     id: "mussaurus", nama: "Mussaurus", ilmiah: "Mussaurus patagonicus", lafal: "moo-SOR-us", arti: "“kadal tikus”, karena fosil bayinya yang sangat kecil",
@@ -86,7 +86,7 @@ export const triasDinos: DinoRaw[] = [
     hidup: "Tumbuh dengan cepat dari bayi mungil menjadi dewasa yang jauh lebih besar.",
     fakta: "Nama “kadal tikus” berasal dari kerangka bayi yang hanya beberapa belas sentimeter panjangnya.",
     ragu: "Ukuran dewasa dan rentang waktu hidupnya adalah perkiraan (PBDB sekitar 199,5–192,9 juta tahun lalu), dan bisa berbeda antarpenelitian.",
-    cerita: "Mussaurus kecil menetas dan berkedip. Dunia terlihat besar sekali — dan ia pun bertekad tumbuh sebesar-besarnya.",
+    cerita: "Nama kadal tikus berasal dari kerangka bayinya yang hanya beberapa sentimeter — sebesar tikus besar ketika menetas. Tetapi Mussaurus dewasa bisa mencapai beberapa meter dan berjalan dengan empat kaki. Di Argentina Jura, kerangka beberapa anaknya pernah ditemukan berkumpul, dan mungkin kelompok itu bergerak lambat bersama. Sarang berisi telur dan embrio ditemukan, memberi tahu kita bahwa induknya kembali ke tempat yang sama setiap tahun. Dari hewan sekecil itu, tumbuh salah satu garis keluarga paling besar dalam sejarah bumi.",
   },
   {
     id: "saturnalia", nama: "Saturnalia", ilmiah: "Saturnalia tupiniquim", lafal: "SAT-ur-NAY-lee-uh", arti: "dari festival Romawi Saturnalia", wiki: "Saturnalia tupiniquim",
@@ -96,7 +96,7 @@ export const triasDinos: DinoRaw[] = [
     hidup: "Salah satu leluhur awal sauropodomorf yang kelak melahirkan dinosaurus berleher panjang raksasa.",
     fakta: "Dinamai dari festival Romawi karena ekskavasinya berlangsung di sekitar akhir tahun.",
     ragu: "Jenis makanannya belum pasti; mungkin pemakan tumbuhan dan hewan kecil.",
-    cerita: "Saturnalia menikmati pagi yang tenang. Di sebelahnya, tak ada yang tahu ia akan dikenal sebagai leluhur raksasa.",
+    cerita: "Namanya diambil dari festival Romawi, karena kerangkanya ditemukan di sekitar hari raya. Saturnalia kecil memang pantas mendapat nama pesta. Ia mungkin hidup dalam kelompok kecil yang menyusuri tepi sungai Trias, memungut daun muda dan sesekali serangga. Ketika salah satu menemukan pohon yang berbuah, yang lain datang tanpa berebut. Bagi hewan sekecil ini, berbagi makan bukan kebaikan hati — itu cara memastikan semua mata tetap waspada terhadap pemangsa.",
   },
   {
     id: "panphagia", nama: "Panphagia", ilmiah: "Panphagia protos", lafal: "pan-FAY-jee-uh", arti: "“pemakan segalanya”",
@@ -106,7 +106,7 @@ export const triasDinos: DinoRaw[] = [
     hidup: "Nama “pemakan segalanya” menunjukkan dugaan bahwa ia makan tumbuhan dan hewan kecil.",
     fakta: "Dalam bahasa Yunani, “pan” berarti semua dan “phagia” berarti makan.",
     ragu: "Makanannya baru dugaan dari bentuk gigi dan kerabatnya.",
-    cerita: "Panphagia mengendus apa saja yang ia temukan, dari daun muda sampai serangga, lalu tersenyum puas.",
+    cerita: "Namanya berarti pemakan segala, dan menu makannya memang seserba itu. Panphagia kecil berjalan di tepi rawa Trias, mencoba daun pahit, lalu serangga renyah, lalu bangkai ikan yang terdampar. Kadang ia mengunyah batu kecil untuk membantu perutnya. Kerabatnya kelak menjadi sauropoda raksasa pemakan tumbuhan, tetapi Panphagia memilih jalur yang lebih aman: menerima apa pun yang bisa dimakan hari itu.",
   },
   {
     id: "liliensternus", nama: "Liliensternus", ilmiah: "Liliensternus liliensterni", lafal: "LIL-ee-en-STUR-nus", arti: "dari nama Hugo Rühle von Lilienstern",
@@ -116,7 +116,7 @@ export const triasDinos: DinoRaw[] = [
     hidup: "Pemangsa besar di Eropa Trias, kemungkinan memburu dinosaurus herbivor awal seperti Plateosaurus.",
     fakta: "Salah satu theropoda terbesar pada zaman Trias di Eropa.",
     ragu: "Ukuran dan ciri jambul masih perkiraan karena fosilnya belum lengkap.",
-    cerita: "Liliensternus mengintai dari balik pohon pakis, namun Plateosaurus lebih dahulu menoleh. Hari ini perburuan gagal, tetapi besok ada kesempatan baru.",
+    cerita: "Di Eropa purba, tidak ada pemakan daging sebesar Liliensternus. Tubuhnya ramping dengan leher panjang, dan mungkin ada jambul kecil di kepalanya. Ia menyusuri dataran yang ditumbuhi pakis, mengikuti suara hewan herbivor yang sedang menggali akar. Ketika mangsanya berlari, ia tidak mengejar lurus, tetapi memotong arah. Pada masa ketika semua dinosaurus masih kecil, menjadi sepanjang lima meter sudah cukup untuk menjadi kisah yang diceritakan malam hari.",
   },
   {
     id: "buriolestes", nama: "Buriolestes", ilmiah: "Buriolestes schultzi", lafal: "BOOR-ee-oh-LES-teez", arti: "“perampok dari Buriol”",
@@ -125,6 +125,6 @@ export const triasDinos: DinoRaw[] = [
     ciri: "Kecil dan lincah dengan gigi tajam melengkung — berbeda dari kerabatnya yang makan tumbuhan.",
     hidup: "Pemburu hewan kecil, padahal leluhurnya sauropodomorf yang kelak makan tumbuhan.",
     fakta: "Bukti bahwa kerabat awal dinosaurus berleher panjang raksasa dulunya adalah pemakan daging.",
-    cerita: "Buriolestes berlari kencang mengejar kadal kecil. “Aku bagian keluarga raksasa pemakan daun,” katanya sambil menyeringai, “tapi aku pemakan serangga dulu!”",
+    cerita: "Kerabat Buriolestes kelak menjadi pemakan tumbuhan berleher panjang, tetapi ia sendiri memilih daging. Di Amerika Selatan purba, ia mengejar serangga besar dan hewan kecil dengan gigi melengkung yang tajam. Ketika para ilmuwan menemukannya, mereka bingung: mengapa kerabat raksasa herbivor punya saudara sepetit ini dengan gigi predator? Buriolestes tidak menjawab. Ia hanya berlari ke balik pakis, menandai satu cabang keluarga yang kelak berubah arah.",
   },
 ];

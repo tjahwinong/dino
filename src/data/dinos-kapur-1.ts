@@ -9,7 +9,7 @@ export const kapurDinos1: DinoRaw[] = [
     hidup: "Pemangsa puncak di ujung zaman dinosaurus; rahangnya dapat meremukkan tulang.",
     fakta: "Tulang kerangka “Sue” di Field Museum, Chicago, adalah salah satu fosil T. rex terlengkap yang pernah ditemukan.",
     ragu: "Apakah T. rex berbulu masih diperdebatkan; ada bukti kulit bersisik pada beberapa bagian tubuhnya.",
-    cerita: "T. rex menciumi angin, menyadari ada yang bergerak di kejauhan. Hari itu, perburuan baru saja dimulai.",
+    cerita: "Tyrannosaurus rex tidak mengaum seperti di film. Kemungkinan besar ia mengeluarkan bunyi rendah yang lebih terasa di dada daripada didengar — seperti getaran gong besar. Di Amerika Utara pada akhir Kapur, itu cukup untuk membuat hewan lain di lembah itu berhenti dan mengangkat kepala. Suatu pagi ia mengikuti bau bangkai di tepi sungai, berjalan pelan dengan kepala rendah dan ekor lurus. Rahangnya bisa meremukkan tulang, dan itu dipakai sampai selesai. Setelah kenyang, ia tidur di tempat yang sama selama berjam-jam.",
   },
   {
     id: "triceratops", nama: "Triceratops", ilmiah: "Triceratops horridus", lafal: "try-SER-uh-tops", arti: "“wajah bertanduk tiga”",
@@ -19,7 +19,7 @@ export const kapurDinos1: DinoRaw[] = [
     hidup: "Pemakan tumbuhan yang berjalan dengan empat kaki dan hidup bersama T. rex.",
     fakta: "Tengkoraknya sangat besar, sekitar 2 m pada individu besar.",
     ragu: "Fungsi perisai dan tanduk (bertahan, pamer, atau keduanya) masih dipelajari.",
-    cerita: "Triceratops menurunkan kepala dan mengarahkan tanduknya. Bayangan besar itu pun menjauh.",
+    cerita: "Ketika Tyrannosaurus muncul di antara pohon, tiga Triceratops muda merapat tanpa suara. Tanduk mereka menghadap ke luar, dan perisai lebar di belakang kepala menjadi dinding tulang yang melindungi leher. Fosil Triceratops dewasa biasanya ditemukan sendirian, jadi kawanan yang membentuk lingkaran seperti kerbau modern itu hanya dugaan — masuk akal, tetapi belum terbukti. Yang lebih pasti: bekas luka di banyak tengkorak menunjukkan tanduk itu benar-benar dipakai berkelahi. Perisai mereka penuh alur pembuluh darah, dan sebagian peneliti menduga kulit di atasnya bisa memerah. Malam itu tidak ada perburuan; hanya dua kekuatan besar yang saling menghitung.",
   },
   {
     id: "velociraptor", nama: "Velociraptor", ilmiah: "Velociraptor mongoliensis", lafal: "veh-LOSS-ih-RAP-tor", arti: "“pencuri cepat”",
@@ -28,7 +28,7 @@ export const kapurDinos1: DinoRaw[] = [
     ciri: "Berbulu, ramping, dan memiliki cakar sabit besar di kaki kedua.",
     hidup: "Pemburu hewan kecil dan mungkin juga bangkai di gurun Mongolia.",
     fakta: "Velociraptor asli jauh lebih kecil daripada di film — sebesar kalkun besar — dan berbulu.",
-    cerita: "Velociraptor berlari melintasi bukit pasir. Bulu-bulunya berkibar, dan ia mengejar mangsa.",
+    cerita: "Dalam film ia digambarkan besar dan bersisik, padahal Velociraptor sebesar kalkun dan berbulu. Ia hidup di Asia pada akhir Kapur, dan cakar sabit di kakinya diduga dipakai untuk mencengkeram, bukan untuk mengiris. Salah satu fosilnya terkenal: ia dan seekor Protoceratops terkubur bersama, seolah pertarungan berhenti di tengah gerakan. Hari itu mungkin dimulai seperti hari biasa — pasir, angin, dan sarang telur di dekatnya. Tetapi bukit pasir bergerak lebih cepat daripada keduanya.",
   },
   {
     id: "spinosaurus", nama: "Spinosaurus", ilmiah: "Spinosaurus aegyptiacus", lafal: "SPY-noh-SOR-us", arti: "“kadal berduri”",
@@ -38,7 +38,7 @@ export const kapurDinos1: DinoRaw[] = [
     hidup: "Pemburu ikan dan hewan lain di sungai dan rawa.",
     fakta: "Spinosaurus mungkin salah satu dinosaurus pemakan daging terbesar, bahkan lebih panjang dari T. rex.",
     ragu: "Apakah Spinosaurus pandai berenang atau lebih banyak mencari makan di tepian masih diperdebatkan.",
-    cerita: "Spinosaurus berdiri di air dangkal. Ikan melintas di dekat kakinya, dan moncong panjangnya menyambar cepat.",
+    cerita: "Spinosaurus bukan pemburu darat biasa. Layar tinggi di punggungnya, moncong panjang seperti buaya, dan giginya berbentuk kerucut — semuanya cocok untuk menangkap ikan. Di Afrika Kapur, ia lebih sering berada di dekat air daripada di hutan. Suatu pagi ia mencelupkan moncong ke sungai, menunggu lama tanpa bergerak, lalu menyambar seekor ikan besar. Apakah ia benar-benar berenang atau hanya mengintai di tepian, masih diperdebatkan. Yang pasti: sungai itu miliknya.",
   },
   {
     id: "carnotaurus", nama: "Carnotaurus", ilmiah: "Carnotaurus sastrei", lafal: "KAR-noh-TOR-us", arti: "“banteng pemakan daging”",
@@ -47,7 +47,7 @@ export const kapurDinos1: DinoRaw[] = [
     ciri: "Dua tanduk pendek di atas mata, lengan sangat kecil, dan kepala tinggi.",
     hidup: "Pemburu yang kuat berlari, mungkin memangsa herbivor sedang.",
     fakta: "Jejak kulit fosilnya menunjukkan sisik kecil berbentuk benjolan, bukan bulu.",
-    cerita: "Carnotaurus melangkah santai. Tanduk kecilnya mengintip dari balik kepala besarnya.",
+    cerita: "Carnotaurus punya dua tanduk pendek di atas mata dan lengan yang lebih kecil dari yang dimiliki tyrannosaurus. Ia hampir pasti tidak memakai lengan itu untuk berburu; kaki panjangnya melakukan pekerjaan itu. Di Amerika Selatan Kapur, ia pemburu cepat di dataran terbuka, dan tanduknya lebih mungkin untuk pamer atau dorongan ringan saat berebut wilayah. Suatu malam ia berdiri di punggung bukit yang lapang, kepala sedikit menoleh, seperti sedang menunggu sesuatu yang tidak pernah datang.",
   },
   {
     id: "giganotosaurus", nama: "Giganotosaurus", ilmiah: "Giganotosaurus carolinii", lafal: "JIG-an-OH-toh-SOR-us", arti: "“kadal raksasa dari selatan”",
@@ -57,7 +57,7 @@ export const kapurDinos1: DinoRaw[] = [
     hidup: "Pemburu sauropoda muda dan herbivor besar.",
     fakta: "Salah satu dinosaurus pemakan daging terbesar yang diketahui.",
     ragu: "Umur lapisan batunya diperkirakan sekitar 111–106 juta tahun lalu (PBDB 113,2–106,3). Dibandingkan T. rex, ukurannya masih diperdebatkan karena fosilnya belum lengkap.",
-    cerita: "Giganotosaurus mengintai dari jauh, memperhatikan sekawanan sauropoda berjalan lamban.",
+    cerita: "Giganotosaurus mungkin lebih panjang daripada Tyrannosaurus, tetapi perdebatan tentang siapa yang lebih besar tidak pernah berakhir dengan mudah. Yang jelas, ia pemangsa raksasa dengan gigi seperti pisau di Amerika Selatan Kapur. Ia kemungkinan berburu hewan besar; apakah sendirian atau berkelompok, belum ada bukti yang pasti. Suatu sore ia menyusuri tepi dataran, mengikuti jejak kaki titanosaurus yang dalam. Perburuan yang gagal tetap memberi pelajaran: hari itu ia belajar dari angin.",
   },
   {
     id: "argentinosaurus", nama: "Argentinosaurus", ilmiah: "Argentinosaurus huinculensis", lafal: "AR-jen-TEE-noh-SOR-us", arti: "“kadal dari Argentina”",
@@ -67,7 +67,7 @@ export const kapurDinos1: DinoRaw[] = [
     hidup: "Pemakan tumbuhan yang berjalan lambat.",
     fakta: "Salah satu hewan darat terbesar yang pernah diketahui.",
     ragu: "Penelitian 2026 menempatkan Formasi Huincul pada tahap Albian, sejalan dengan PBDB (110,1–106,3 juta tahun lalu); perkiraan lama Cenomanian–Turonian (sekitar 96–92 juta tahun lalu) dan NHM (sekitar 90 juta tahun lalu) berbeda. Hanya sebagian tulang yang ditemukan, jadi ukuran dan berat pastinya hanya perkiraan.",
-    cerita: "Argentinosaurus melangkah. Dunia terasa seperti bergetar, dan burung-burung bangun dari tidurnya.",
+    cerita: "Argentinosaurus termasuk hewan darat terbesar yang pernah ada: leher dan ekornya sangat panjang, tubuhnya seberat puluhan ton. Di Amerika Selatan Kapur, hanya berjalan saja sudah pekerjaan berat. Kalau ia bergerak dalam kelompok, tubuh-tubuh itu tampak seperti sungai berjalan, dan pemangsa seperti Giganotosaurus harus memilih: menyerang yang muda atau tidak sama sekali. Suatu pagi ia berhenti untuk makan di hutan conifer, dan seluruh hutan bergerak ketika ia menggeser lehernya. Tidak ada yang berani lewat di depannya.",
   },
   {
     id: "iguanodon", nama: "Iguanodon", ilmiah: "Iguanodon bernissartensis", lafal: "ih-GWAH-noh-don", arti: "“gigi iguana”",
@@ -76,7 +76,7 @@ export const kapurDinos1: DinoRaw[] = [
     ciri: "Paruh tanpa gigi di ujung mulut, gigi pipi untuk mengunyah, dan cakar ibu jari tajam.",
     hidup: "Berjalan dengan dua atau empat kaki, makan tumbuhan.",
     fakta: "Pada awalnya, cakar ibu jarinya dikira tanduk hidung.",
-    cerita: "Iguanodon menancapkan cakar ibu jarinya ke batang pohon untuk menarik cabang. “Praktis sekali,” katanya.",
+    cerita: "Iguanodon punya paruh tanpa gigi di depan, gigi pipi untuk mengunyah, dan ibu jari berbentuk kerucut yang keras. Dulu orang mengira ibu jari itu tanduk di hidungnya. Hari ini kita tahu itu alat untuk mempertahankan diri atau memecah buah keras. Di Eropa Kapur, ia berjalan dengan dua atau empat kaki, dan puluhan kerabatnya pernah terkubur di satu tempat yang sama. Ketika pemangsa mendekat, ia bisa menusuk dengan ibu jarinya. Bertahan tidak selalu berarti berlari; kadang berarti punya kejutan kecil di tangan.",
   },
   {
     id: "ankylosaurus", nama: "Ankylosaurus", ilmiah: "Ankylosaurus magniventris", lafal: "AN-kih-loh-SOR-us", arti: "“kadal menyatu” (tulang kulitnya menyatu)",
@@ -85,7 +85,7 @@ export const kapurDinos1: DinoRaw[] = [
     ciri: "Tubuh dilapisi lempeng tulang dan duri, ekor berujung gada.",
     hidup: "Pemakan tumbuhan yang hidup dengan T. rex.",
     fakta: "Gada ekornya kemungkinan bisa memukul keras pemangsa.",
-    cerita: "Ankylosaurus berdiri tegar sambil mengayun gadanya sehingga pemangsa yang mendekat berpikir ulang.",
+    cerita: "Tubuh Ankylosaurus dilapisi lempeng tulang dan duri, dan ekornya berujung gada berat. Ketika Tyrannosaurus mendekat, ia tidak perlu lari. Ia hanya menekan tubuh ke tanah, melindungi perut, lalu mengayunkan ekornya ke arah kaki pemangsa. Pada akhir Kapur di Amerika Utara, itu strategi yang bertahan lama. Kepalanya pun dilapisi tulang tebal. Suatu sore ia berjalan pelan di tepi sungai, mengunyah tumbuhan rendah — bagi ankylosaurus, bertahan hidup adalah soal kesabaran dan satu ayunan yang tepat.",
   },
   {
     id: "pachycephalosaurus", nama: "Pachycephalosaurus", ilmiah: "Pachycephalosaurus wyomingensis", lafal: "PAK-ee-SEF-uh-loh-SOR-us", arti: "“kadal berkepala tebal”",
@@ -95,7 +95,7 @@ export const kapurDinos1: DinoRaw[] = [
     hidup: "Kemungkinan pemakan tumbuhan (atau campuran).",
     fakta: "Fosil yang sering ditemukan hanyalah kubah kepalanya yang tebal.",
     ragu: "Apakah mereka benar-benar saling sundul kepala masih diperdebatkan. Makanannya juga dugaan.",
-    cerita: "Pachycephalosaurus menunduk dan menunjukkan kubahnya. Ia hanya ingin pamer, bukan berkelahi.",
+    cerita: "Kubah tulang tebal di kepalanya membuat Pachycephalosaurus terlihat seperti memakai helm. Ada yang menduga kubah itu dipakai untuk menanduk, tetapi mungkin lebih sering untuk pamer dan dorongan ringan di sisi tubuh. Di Amerika Utara Kapur, ia berjalan dengan dua kaki, memakan tumbuhan dan serangga. Ketika dua jantan bertemu, mereka menunduk dan saling mendorong seperti pemain sumo kecil. Tidak ada tulang yang retak. Beberapa saat kemudian, keduanya kembali mengunyah, seolah tidak ada yang terjadi.",
   },
   {
     id: "parasaurolophus", nama: "Parasaurolophus", ilmiah: "Parasaurolophus walkeri", lafal: "PAR-uh-sor-OL-uh-fus", arti: "“hampir kadal berjambul”",
@@ -105,7 +105,7 @@ export const kapurDinos1: DinoRaw[] = [
     hidup: "Pemakan tumbuhan yang hidup berkelompok.",
     fakta: "Jambul berongganya mungkin berfungsi sebagai pengeras suara. Peneliti membuat rekonstruksi komputer suara yang rendah menyerupai terompet.",
     ragu: "Suara yang terdengar hanyalah rekonstruksi perkiraan, bukan rekaman asli.",
-    cerita: "Parasaurolophus meniup jambul panjangnya. Suaranya yang dalam memanggil teman-temannya.",
+    cerita: "Jambul panjang di kepalanya berongga, dan di dalamnya ada saluran yang melengkung seperti pipa. Ketika Parasaurolophus mengeluarkan suara, jambul itu diduga bekerja sebagai ruang resonansi — menghasilkan bunyi rendah yang terdengar jauh. Di Amerika Utara Kapur, ia mungkin hidup dalam kelompok dan memakai suara itu untuk memanggil kerabatnya di hutan rapat. Suatu sore kabut turun, dan seluruh lembah dipenuhi dengung panjang. Bukan raungan, bukan nyanyian: hanya suara hewan yang sedang memastikan keluarganya masih di dekatnya.",
   },
   {
     id: "edmontosaurus", nama: "Edmontosaurus", ilmiah: "Edmontosaurus regalis", lafal: "ed-MON-toh-SOR-us", arti: "“kadal dari Edmonton”",
@@ -114,7 +114,7 @@ export const kapurDinos1: DinoRaw[] = [
     ciri: "Paruh lebar seperti bebek dan ratusan gigi pipi tersusun rapat.",
     hidup: "Pemakan tumbuhan yang hidup berkelompok.",
     fakta: "Beberapa fosilnya menyimpan jejak kulit sehingga ilmuwan tahu seperti apa permukaan tubuhnya.",
-    cerita: "Edmontosaurus makan pakis dengan paruh lebarnya. Di dekatnya, kawanan lain ikut bergabung.",
+    cerita: "Beberapa fosil Edmontosaurus menyimpan jejak kulit, sehingga kita tahu ia punya sisik halus, bukan bulu tebal. Paruhnya lebar seperti bebek dan ratusan gigi pipi tersusun rapat untuk mengunyah tumbuhan keras. Di Amerika Utara Kapur, sisa-sisanya sering ditemukan berlapis bersama Triceratops dan ankylosaurus, meski apakah mereka benar-benar bepergian bersama masih dugaan. Ketika pemangsa datang, jumlah mereka adalah perlindungan. Suatu pagi hujan turun deras, dan seluruh kawanan berhenti di bawah pohon besar, menunggu sampai air di tanah mengalir pergi.",
   },
   {
     id: "maiasaura", nama: "Maiasaura", ilmiah: "Maiasaura peeblesorum", lafal: "MY-uh-SOR-uh", arti: "“kadal ibu yang baik”",
@@ -123,7 +123,7 @@ export const kapurDinos1: DinoRaw[] = [
     ciri: "Paruh lebar dan jambul kecil di antara mata.",
     hidup: "Hidup berkelompok dan membuat sarang bersama.",
     fakta: "Bukti sarang dan anak-anak menunjukkan bahwa anaknya mungkin dirawat induk selama beberapa waktu.",
-    cerita: "Maiasaura menjaga telurnya di sarang. “Tidur nyenyak,” bisiknya kepada anak-anak yang belum menetas.",
+    cerita: "Namanya berarti ibu kadal yang baik, dan itu bukan kiasan. Di Montana Kapur, Maiasaura membangun sarang di koloni besar, dengan telur tersusun rapi di cekungan lumpur. Anak-anaknya lahir belum bisa berjalan jauh, sehingga induk membawa makanan ke sarang. Ketika koloni itu ditemukan, ada ribuan tulang dan pecahan telur — salah satu bukti pertama bahwa dinosaurus merawat anaknya. Suatu pagi seekor induk menunduk ke sarangnya, memeriksa telur yang baru menetas. Di seluruh lembah, suara anak-anak memenuhi udara.",
   },
   {
     id: "corythosaurus", nama: "Corythosaurus", ilmiah: "Corythosaurus casuarius", lafal: "kuh-RITH-oh-SOR-us", arti: "“kadal berhelm Korintus”",
@@ -132,7 +132,7 @@ export const kapurDinos1: DinoRaw[] = [
     ciri: "Jambul tinggi berbentuk setengah lingkaran di atas kepala seperti helm.",
     hidup: "Pemakan tumbuhan yang hidup berkelompok.",
     fakta: "Jambulnya tumbuh makin besar seiring bertambahnya usia.",
-    cerita: "Corythosaurus berbunyi lantang melalui jambulnya, memanggil kawanannya pulang.",
+    cerita: "Jambul tinggi berbentuk setengah lingkaran di atas kepalanya seperti helm, dan jambul itu tumbuh makin besar seiring usia. Corythosaurus memakainya untuk bersuara dan untuk mengenali kerabatnya. Di Amerika Utara Kapur, ia berjalan dengan dua atau empat kaki, memakan dedaunan dan buah. Suatu pagi sekawanan menyeberang sungai; yang jambulnya paling besar berjalan paling depan. Ketika salah satu anak tertinggal, induknya mengeluarkan bunyi rendah, dan anak itu segera menemukan jalannya kembali.",
   },
   {
     id: "gallimimus", nama: "Gallimimus", ilmiah: "Gallimimus bullatus", lafal: "GAL-ih-MY-mus", arti: "“peniru ayam”",
@@ -142,7 +142,7 @@ export const kapurDinos1: DinoRaw[] = [
     hidup: "Pelari yang mungkin makan tumbuhan, serangga, dan hewan kecil.",
     fakta: "Bentuk tubuhnya mirip burung unta besar.",
     ragu: "Kecepatan larinya hanya perkiraan; makanan pastinya belum diketahui.",
-    cerita: "Gallimimus berlari seperti burung unta raksasa melintasi padang. Kawanan lain mengikuti di belakangnya.",
+    cerita: "Gallimimus berjalan seperti burung unta raksasa: leher panjang, paruh tanpa gigi, kaki panjang, dan mata di sisi kepala. Ia mungkin salah satu dinosaurus tercepat pada masanya. Di Asia Kapur, kecepatan adalah segalanya karena pemangsa bisa muncul kapan saja. Ia memakan tumbuhan kecil, serangga, dan apa pun yang bisa ditelan cepat. Suatu pagi seekor pemangsa muncul di tepi kawanan; dalam hitungan detik seluruh dataran penuh debu. Gallimimus tidak melawan; ia hanya berlari, dan itu cukup.",
   },
   {
     id: "therizinosaurus", nama: "Therizinosaurus", ilmiah: "Therizinosaurus cheloniformis", lafal: "THER-ih-ZEEN-oh-SOR-us", arti: "“kadal sabit”",
@@ -152,7 +152,7 @@ export const kapurDinos1: DinoRaw[] = [
     hidup: "Walaupun masih termasuk theropoda, kemungkinan memakan tumbuhan.",
     fakta: "Cakarnya termasuk yang terpanjang di antara semua hewan yang diketahui.",
     ragu: "Fosilnya tidak lengkap, sehingga bentuk tubuh utuh adalah rekonstruksi dari kerabatnya.",
-    cerita: "Therizinosaurus menarik dahan tinggi dengan cakar panjangnya dan mengunyah dedaunan dengan tenang.",
+    cerita: "Cakarnya bisa sepanjang lima puluh sentimeter — yang terpanjang di antara hewan yang diketahui — tetapi Therizinosaurus hampir pasti tidak memakainya untuk berburu. Tubuhnya gemuk, lehernya panjang, dan giginya kecil: ia pemakan tumbuhan. Cakar itu mungkin untuk menarik dahan, mempertahankan diri, atau pamer. Di Asia Kapur, ia berjalan pelan di tepi hutan, memotong daun tinggi dengan tangannya. Ketika pemangsa mendekat, ia hanya berdiri tegak. Sesuatu sebesar itu dengan cakar sepanjang itu tidak perlu menjelaskan dirinya.",
   },
   {
     id: "oviraptor", nama: "Oviraptor", ilmiah: "Oviraptor philoceratops", lafal: "OH-vih-RAP-tor", arti: "“pencuri telur”",
@@ -162,7 +162,7 @@ export const kapurDinos1: DinoRaw[] = [
     hidup: "Kemungkinan makan campuran; makanan pastinya belum diketahui.",
     fakta: "Namanya keliru: fosil pertamanya dikira sedang mencuri telur, padahal telur itu kemungkinan miliknya sendiri.",
     ragu: "Makanannya belum diketahui pasti.",
-    cerita: "Oviraptor menjaga sarang dengan tenang. Orang yang melihatnya dari jauh salah paham.",
+    cerita: "Namanya berarti pencuri telur, dan itu kesalahan besar. Fosil pertamanya ditemukan di atas sarang, dan ilmuwan saat itu mengira ia sedang mencuri. Belakangan, fosil kerabatnya ditemukan tepat di atas sarang — mungkin mengerami, bukan mencuri. Oviraptor berparuh pendek tanpa gigi dan berjambul di kepala, hidup di Asia Kapur. Suatu malam badai pasir datang, dan seekor induk menutupi sarangnya dengan tubuh. Ia tidak bergerak, dan jutaan tahun kemudian tulangnya ditemukan persis dalam posisi itu — membela sesuatu yang tidak bisa ia tinggalkan.",
   },
   {
     id: "protoceratops", nama: "Protoceratops", ilmiah: "Protoceratops andrewsi", lafal: "PROH-toh-SER-uh-tops", arti: "“wajah bertanduk pertama”",
@@ -171,7 +171,7 @@ export const kapurDinos1: DinoRaw[] = [
     ciri: "Perisai leher kecil tanpa tanduk besar, paruh seperti burung beo.",
     hidup: "Pemakan tumbuhan yang hidup di padang pasir dengan banyak fosil.",
     fakta: "Ada fosil terkenal yang menunjukkan Protoceratops dan Velociraptor saling berhadapan saat terkubur.",
-    cerita: "Protoceratops menggali sarang di pasir sambil mengawasi sekeliling.",
+    cerita: "Protoceratops tidak punya tanduk besar, hanya perisai leher kecil dan paruh seperti burung beo. Tetapi ia bukan hewan lemah: hidup di padang pasir Asia Kapur berarti harus tahan panas, debu, dan pemangsa cepat seperti Velociraptor. Suatu siang seekor raptor mendekati sarangnya. Protoceratops menunduk, menggigit lengan penyerang, dan tidak melepaskan. Keduanya terkubur oleh bukit pasir yang bergerak. Fosil itu ditemukan puluhan juta tahun kemudian, masih bertarung.",
   },
   {
     id: "psittacosaurus", nama: "Psittacosaurus", ilmiah: "Psittacosaurus mongoliensis", lafal: "SIT-uh-koh-SOR-us", arti: "“kadal paruh beo”",
@@ -180,7 +180,7 @@ export const kapurDinos1: DinoRaw[] = [
     ciri: "Paruh seperti burung beo dan berdiri dengan dua kaki; sebagian fosil memperlihatkan jejak bulu seperti duri di ekor.",
     hidup: "Pemakan tumbuhan; banyak fosil anaknya ditemukan bersama.",
     fakta: "Dinosaurus ini punya banyak spesies dan fosil di Asia.",
-    cerita: "Psittacosaurus kecil menetas dan segera mencari teman. Mereka bermain di antara bebatuan.",
+    cerita: "Paruhnya seperti burung beo, dan tubuhnya berdiri tegak dengan dua kaki. Psittacosaurus adalah pemakan tumbuhan kecil yang lincah di Asia Kapur, hidup dalam kelompok besar. Salah satu fosilnya terawetkan begitu baik sehingga jejak bulu halus di ekornya masih terlihat. Ketika kawanan menyeberang sungai, yang kecil berjalan di tengah, diapit yang dewasa. Suatu sore seekor induk menggali lubang di tanah lembut dan menata telur di sana, lalu menutupnya rapat. Keesokan pagi, tidak ada yang tahu apa yang tersembunyi di bawah pasir.",
   },
   {
     id: "styracosaurus", nama: "Styracosaurus", ilmiah: "Styracosaurus albertensis", lafal: "sty-RAK-oh-SOR-us", arti: "“kadal berduri”",
@@ -189,6 +189,6 @@ export const kapurDinos1: DinoRaw[] = [
     ciri: "Perisai leher dihiasi deretan duri panjang dan satu tanduk hidung besar.",
     hidup: "Pemakan tumbuhan yang mungkin hidup berkelompok.",
     fakta: "Duri-duri perisainya membuatnya tampak seperti memakai mahkota.",
-    cerita: "Styracosaurus mengangkat perisainya yang berduri dan menampilkan “mahkota” miliknya.",
+    cerita: "Perisai lehernya dihiasi deretan duri panjang, ditambah satu tanduk hidung besar — seperti memakai mahkota yang tidak bisa dilepas. Styracosaurus memakainya untuk pamer dan mempertahankan diri. Di Amerika Utara Kapur, kerabat dekatnya ditemukan bertumpuk di lapisan banjir purba, dan fosil Styracosaurus juga kadang ditemukan berdekatan. Suatu pagi beberapa di antaranya berjalan di tepi sungai yang meluap. Ketika air naik, mungkin yang paling muda diarahkan ke tanah tinggi. Beberapa berhasil, tidak semua.",
   },
 ];
