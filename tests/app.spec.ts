@@ -1,4 +1,22 @@
+import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
+
+type SumberAudio = { author: string; pageUrl: string; license: string; licenseUrl: string };
+
+const manifest = JSON.parse(readFileSync(new URL("../src/data/manifest.json", import.meta.url), "utf8")) as {
+  items: Record<string, { audio?: { source?: SumberAudio | null } }>;
+};
+
+const satuSumberPerAudio = (() => {
+  const unik = new Map<string, { id: string; source: SumberAudio }>();
+  for (const [id, item] of Object.entries(manifest.items)) {
+    const source = item.audio?.source;
+    if (!source) continue;
+    const kunci = `${source.author}|${source.pageUrl}`;
+    if (!unik.has(kunci)) unik.set(kunci, { id, source });
+  }
+  return [...unik.values()];
+})();
 
 test("beranda, navigasi, dan pencarian ensiklopedia", async ({ page }) => {
   await page.goto("/");
@@ -23,8 +41,23 @@ test("detail: fakta ilmiah, cerita berlabel, dan audio efek rekaan", async ({ pa
   await expect(page.getByText("Transkrip audio")).toBeVisible();
   await page.getByRole("button", { name: "Putar audio Tyrannosaurus rex" }).click();
   await expect(page.getByRole("button", { name: "Jeda audio Tyrannosaurus rex" })).toBeVisible();
+  const kreditRex = page.locator('section[aria-labelledby="audio-judul"]').getByText(/^Suara: /);
+  await expect(kreditRex).toHaveText("Suara: Logicogonist · Freesound · CC0");
   await expect(page.locator("figure img").first()).toHaveJSProperty("complete", true);
   await expect(page.locator("figure img").nth(1)).toHaveJSProperty("complete", true);
+
+  for (const { id, source } of satuSumberPerAudio) {
+    await page.goto(`/#/dino/${id}`);
+    const kredit = page.locator('section[aria-labelledby="audio-judul"]').getByText(/^Suara: /);
+    await expect(kredit).toHaveText(`Suara: ${source.author} · Freesound · CC0`);
+    const profil = source.pageUrl.match(/^https:\/\/freesound\.org(\/people\/[^/]+\/)/);
+    await expect(kredit.getByRole("link", { name: source.author, exact: true })).toHaveAttribute(
+      "href",
+      profil ? `https://freesound.org${profil[1]}` : source.pageUrl,
+    );
+    await expect(kredit.getByRole("link", { name: "Freesound", exact: true })).toHaveAttribute("href", source.pageUrl);
+    await expect(kredit.getByRole("link", { name: "CC0", exact: true })).toHaveAttribute("href", source.licenseUrl);
+  }
 });
 
 test("detail: foto fosil dan rekonstruksi artistik ditampilkan dengan kredit", async ({ page }) => {

@@ -4,6 +4,29 @@ import { getAssets } from "../lib/manifest";
 
 type Status = "checking" | "ok" | "none";
 
+function namaPlatform(url: string) {
+  try {
+    const host = new URL(url).hostname.replace(/^www\./, "");
+    return host.includes("freesound.org") ? "Freesound" : host;
+  } catch {
+    return "sumber";
+  }
+}
+
+function urlProfilPenulis(url: string) {
+  try {
+    const u = new URL(url);
+    const m = u.pathname.match(/^\/people\/[^/]+\//);
+    return m ? `${u.origin}${m[0]}` : url;
+  } catch {
+    return url;
+  }
+}
+
+function labelLisensi(lisensi: string) {
+  return lisensi === "CC0 1.0" ? "CC0" : lisensi;
+}
+
 /**
  * Pemutar audio. Kontrol hanya aktif bila berkas audio benar-benar valid
  * (dapat dimuat dan berdurasi > 0). Berkas kosong/rusak/tidak ada → "Audio belum tersedia".
@@ -105,6 +128,37 @@ export function AudioPlayer({ dino }: { dino: Dino }) {
             </details>
           )}
         </div>
+      )}
+      {audio.source && (
+        <p className="mt-3 text-sm text-earth-600">
+          Suara:{" "}
+          <a
+            href={urlProfilPenulis(audio.source.pageUrl)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-bold text-forest-700 underline"
+          >
+            {audio.source.author}
+          </a>
+          {" · "}
+          <a
+            href={audio.source.pageUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-bold text-forest-700 underline"
+          >
+            {namaPlatform(audio.source.pageUrl)}
+          </a>
+          {" · "}
+          <a
+            href={audio.source.licenseUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-bold text-forest-700 underline"
+          >
+            {labelLisensi(audio.source.license)}
+          </a>
+        </p>
       )}
       {status !== "ok" && (
         <p className="mt-3 text-sm text-earth-600">
