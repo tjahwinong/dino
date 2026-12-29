@@ -221,6 +221,9 @@ test("tautan beranda dan footer mengatur ulang filter ensiklopedia", async ({ pa
   const kategoriLain = () => page.getByRole("link", { name: /^Bukan dinosaurus/ });
 
   await page.goto("/");
+  await expect(page.locator("footer")).toContainText(
+    "didedikasikan untuk buah hati yang sedang suka sekali dino, cakrawala kerinduanku",
+  );
   await kategoriLain().click();
   await expect(status).toContainText("Menampilkan 5 dari 5 hewan prasejarah lain");
 

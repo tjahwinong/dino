@@ -66,6 +66,11 @@ export function Layout({ route, resetFilters, children }: { route: string[]; res
             </ul>
           </div>
         </div>
+        <div className="border-t border-earth-700">
+          <p className="mx-auto max-w-6xl px-4 py-4 text-center text-sm italic text-cream-200">
+            didedikasikan untuk buah hati yang sedang suka sekali dino, cakrawala kerinduanku
+          </p>
+        </div>
       </footer>
     </div>
   );
