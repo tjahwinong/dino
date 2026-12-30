@@ -59,7 +59,7 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > `AGENTS.md` dan `PLAN.md`.
 >
 > **2026-12-31 (lanjutan):** Opsi 7 di-commit `7b40f5e`; **Tahap 1 “Quick wins”** dari `PLAN.md`
-> selesai dikerjakan dan belum di-commit. Router pindah ke History API dengan redirect hash lama;
+> selesai dikerjakan dan di-commit `d178878`. Router pindah ke History API dengan redirect hash lama;
 > meta/JSON-LD per halaman dari `src/lib/meta.ts` + `Seo`; 122 kartu OG JPEG + favicon/manifest web;
 > sitemap 122 URL + robots; 123 HTML statis + `dist/404.html`; urutan build OG/sitemap → Vite →
 > inject head; hero kontras memadai; header mobile 64 px dengan drawer aksesibel; copy dan footer

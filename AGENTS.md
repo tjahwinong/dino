@@ -6,7 +6,7 @@ dokumentasi proyek adalah **Indonesia**.
 ## Status per 2026-12-31
 
 - **Status terbaru (2026-12-31): Tahap 1 “Quick wins” dari `docs/PLAN.md` selesai dikerjakan dan
-  belum di-commit** (di atas commit `7b40f5e` yang menyelesaikan Opsi 7). Ringkasnya:
+  sudah di-commit `d178878`** (setelah commit `7b40f5e` yang menyelesaikan Opsi 7). Ringkasnya:
   - Keputusan produksi: URL `https://dino.kaderjenengan.xyz`, hosting **Cloudflare Pages dari
     GitHub** di root subdomain (bukan subpath); belum ada kanal kontak publik, jadi halaman Kredit
     memakai teks umum tanpa tautan kontak.
@@ -25,8 +25,7 @@ dokumentasi proyek adalah **Indonesia**.
     `scripts/inject-head.mjs` menulis HTML statis untuk 123 rute nyata (6 halaman + 117 detail)
     sebagai berkas datar `dist/<rute>.html` (mis. `dist/dino/triceratops.html`, tanpa garis miring
     akhir agar cocok dengan URL kanonik di Cloudflare Pages) dan `dist/404.html` dengan `<head>`
-    terisi + `<noscript>`. `favicon.svg`, `site.webmanifest`, dan berkas OG sudah dibuat di working
-    tree (belum di-commit).
+    terisi + `<noscript>`. `favicon.svg`, `site.webmanifest`, dan berkas OG sudah di-commit.
   - Urutan `npm run build`: `build-og --jika-perlu` → `build-seo` → `vite build` → `inject-head`.
     `npm run build:og` memaksa regenerasi 122 kartu; generator OG membutuhkan Chromium Playwright.
   - Hero memakai panel `bg-cream-50` + teks aksen `text-sun-700` (kontras terukur ≥ 4,5:1);
@@ -40,9 +39,9 @@ dokumentasi proyek adalah **Indonesia**.
   - Pemeriksaan terakhir: lint, typecheck, `test:scripts` 14 test, `npm test` (14 skrip + 27
     Playwright), `check:audio` ketat, build **699,03 kB / 153,09 kB gzip**; `npm audit` masih
     melaporkan 2 kerentanan moderat `minimatch` (bawaan dependensi, belum diperbaiki). Semua
-    perubahan Tahap 1 belum di-commit.
-- **Rencana berikutnya:** commit Tahap 1 bila diminta; Opsi 4 (8 gambar utama placeholder), Tahap 2
-  di `docs/PLAN.md`, Firefox/WebKit, dan hosting subpath.
+    perubahan Tahap 1 sudah di-commit `d178878`.
+- **Rencana berikutnya:** Opsi 4 (8 gambar utama placeholder), Tahap 2 di `docs/PLAN.md`,
+  Firefox/WebKit, dan hosting subpath.
 - **Status sebelumnya (2026-12-31): Opsi 7 bagian 7.1–7.5 + metadata 10 audio di-commit
   `7b40f5e`.** Field audio opsional (`fallbackUrl`, `durasi`, `alasan`, `sitasi`, `slot`, `varian`),
   `resolveAudio()` deterministik lewat `getAssets()`, normalisasi katalog di
@@ -312,7 +311,7 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
 - Kode dan dependensi mati (`src/utils/cn.ts`, helper `navigate` lama, `clsx`, `tailwind-merge`)
   sudah dihapus pada Fase 2; jangan memasukkannya lagi. Router History API di
   `src/lib/router.tsx` memakai fungsi privat `navigate` internal, bukan helper lama itu.
-- Tahap 1 sudah ada di kode dan belum di-commit: jangan menghapus `<base href="/">` di
+- Tahap 1 sudah ada di kode dan sudah di-commit `d178878`: jangan menghapus `<base href="/">` di
   `index.html` (aset manifest relatif butuh itu di `/dino/:id`), dan jangan menulis ulang
   `dist/**/*.html` sebelum `vite build` — `scripts/inject-head.mjs` harus berjalan sesudah
   build. `public/assets/og/` (122 JPEG), `sitemap.xml`, `robots.txt`, `favicon.svg`,
@@ -355,12 +354,13 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
    (`b9d7f12`; status dokumentasi diperbarui setelahnya). Opsi 6 selesai dikerjakan 2026-12-29,
    kredit audio di pemutar selesai di commit `9ed930b`, footer dedikasi di commit `35f66ce`, dan
    cerita fiksi Revisi 2 di-commit `08ede4a`. Opsi 7 bagian 7.1–7.5 dan metadata 10 audio lama
-   di-commit `7b40f5e`. **Tahap 1 “Quick wins” sudah dikerjakan 2026-12-31 dan belum di-commit**
-   (lihat `PLAN.md`). Setelah itu: Opsi 4 (8 gambar utama placeholder), Tahap 2 di `PLAN.md`, lalu
-   Firefox/WebKit   dan hosting subpath (lihat "Di luar rencana ini" pada `PLAN.md`). Berkas HTML per rute kini
-  datar (`dist/<rute>.html`) agar URL tanpa garis miring akhir tidak dialihkan 308 oleh Cloudflare
-  Pages; `vite preview` masih memakai fallback SPA untuk path tanpa ekstensi (bukan perilaku
-  produksi), jadi verifikasi head statis lewat `dist/<rute>.html` atau hosting sebenarnya.
+   di-commit `7b40f5e`. **Tahap 1 “Quick wins” sudah dikerjakan 2026-12-31 dan di-commit
+   `d178878`** (lihat `PLAN.md`). Setelah itu: Opsi 4 (8 gambar utama placeholder), Tahap 2 di
+   `PLAN.md`, lalu Firefox/WebKit dan hosting subpath (lihat "Di luar rencana ini" pada `PLAN.md`).
+   Berkas HTML per rute kini datar (`dist/<rute>.html`) agar URL tanpa garis miring akhir tidak
+   dialihkan 308 oleh Cloudflare Pages; `vite preview` masih memakai fallback SPA untuk path tanpa
+   ekstensi (bukan perilaku produksi), jadi verifikasi head statis lewat `dist/<rute>.html` atau
+   hosting sebenarnya.
 2. Perbarui checkbox dan baris status di `docs/PLAN.md` serta status di `docs/AUDIT.md` bila
    mengerjakan hal baru.
 3. Jalankan pemeriksaan: `npm run lint`, `npm run typecheck`, `npm run test:scripts`, `npm test`,

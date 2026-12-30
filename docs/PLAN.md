@@ -489,7 +489,8 @@ dinosaurus + 5 hewan prasejarah lain = 117 entri.
   imajinatifnya" sampai narasi tersedia; ganti instruksi developer di halaman Kredit dengan kanal
   kontak; tambahkan tanggal pembaruan konten di footer.
 
-- **Status (2026-12-31):** Tahap 1 selesai dikerjakan dan belum di-commit (di atas `7b40f5e`).
+- **Status (2026-12-31):** Tahap 1 selesai dikerjakan dan sudah di-commit `d178878` (setelah
+  `7b40f5e`).
   Keputusan: URL produksi `https://dino.kaderjenengan.xyz`, Cloudflare Pages dari GitHub di root
   subdomain, belum ada kanal kontak publik (Kredit memakai teks umum tanpa tautan).
   `src/lib/router.tsx` memakai History API + redirect hash lama; `src/lib/site.ts` +
