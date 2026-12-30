@@ -3,19 +3,46 @@
 Dokumen ini untuk melanjutkan pekerjaan di sesi baru. Bahasa aplikasi, data, komentar, dan
 dokumentasi proyek adalah **Indonesia**.
 
-## Status per 2026-12-29
+## Status per 2026-12-31
 
-- **Status terbaru (2026-12-29):** footer dedikasi ditambahkan di commit `35f66ce`. Naskah cerita
-  fiksi Revisi 2 (117 cerita) sudah diterapkan ke `src/data/`, `docs/peningkatan/cerita-baru.md`
-  disinkronkan, validasi cerita dipindah ke `scripts/cerita.test.mjs`, dan dokumen diperbarui;
-  perubahan cerita/test/dokumen ini **belum di-commit**. Pemeriksaan lolos: lint, typecheck,
-  `test:scripts` 7 test, `npm test` (7 skrip + 20 Playwright), build 665,00 kB / 147,59 kB gzip,
-  `npm audit` 0. Kredit sumber audio di pemutar tetap seperti commit `9ed930b`.
-- **Rencana berikutnya yang dipilih (belum dikerjakan): Opsi 7 — infrastruktur audio aman.** Hanya
-  skema opsional, normalisasi katalog, varian deterministik, fallback, dan test; 10 audio lama
-  tidak diubah. Rincian di `docs/PLAN.md` bagian "Opsi 7 — Infrastruktur audio aman".
-  `docs/peningkatan/` kini berisi `sitasi.json`, `cerita-baru.md`, dan `catatan-fact-check.md`;
-  `cerita-baru.json` dan `check-cerita.mjs` sementara sudah dihapus setelah integrasi.
+- **Status terbaru (2026-12-31): Opsi 7 bagian 7.1–7.5 dan metadata 10 audio selesai dikerjakan
+  dan belum di-commit.** Ringkasnya:
+  - `src/lib/manifest.ts`: `AudioVariant` + field opsional `AudioAsset` (`fallbackUrl`, `durasi`,
+    `alasan`, `sitasi`, `slot`, `varian`); `resolveAudio()` privat memilih varian dengan hash
+    FNV-1a deterministik ID dan membawa `source`/`label`/`transcript` varian; `getAssets()` tetap
+    satu-satunya pintu, tanpa ekspor baru.
+  - `scripts/build-manifest.mjs`: normalisasi `file`/`url`, `fallback` (string atau `{ url }`),
+    `kelompok` string/array, `khusus` menang, metadata manual dipertahankan, validasi id `sitasi`
+    terhadap `docs/peningkatan/sitasi.json` dan penolakan `pola_terlarang`. Manifest dihasilkan
+    ulang; pada tahap 7.1 hanya tanggal `dibuat` yang berubah, lalu metadata 10 audio menyusul.
+  - `src/components/AudioPlayer.tsx`: `<source>` berurutan `url` lalu `fallbackUrl` (MIME dari
+    ekstensi) hanya bila fallback ada; `preload="metadata"` dan kredit lama dipertahankan;
+    `alasan` tampil bersyarat; tanpa autoplay.
+  - Test: `scripts/build-manifest.test.mjs` menguji katalog lama, field baru, `khusus` menang,
+    `kelompok` array, penolakan sitasi asing/`pola_terlarang` (kini total 11 test skrip setelah
+    7.5);
+    `tests/app.spec.ts` menambah 3 test (fallback+alasan, varian deterministik + kredit varian,
+    117 halaman audio lama tanpa error konsol; total 23 Playwright).
+  - Metadata 10 audio lama dilengkapi 2026-12-31: setiap entri `suara` di
+    `scripts/audio-catalog.json` kini memiliki `alasan` dan `sitasi` (`senter2008`, ditambah
+    `riede2016` untuk entri dinosaurus); manifest dihasilkan ulang (315.856 byte, +24.440 byte).
+    Semua id sitasi sudah ada di `docs/peningkatan/sitasi.json` dan lolos guard `pola_terlarang`.
+  - `scripts/check-audio.mjs` + `npm run check:audio` (7.5): memeriksa katalog dan manifest audio
+    (field wajib, berkas > 1000 byte, `source` lengkap, lisensi CC0/CC BY/CC BY-SA/PD, id sitasi
+    dikenal, `pola_terlarang`, pemetaan `kelompok`/`khusus`); `--strict` mewajibkan `alasan` dan
+    `sitasi`. `scripts/check-audio.test.mjs` menambah 3 test (total 11 test skrip).
+  - Pemeriksaan: lint, typecheck, `test:scripts` 11 test, `npm test` (11 skrip + 23 Playwright),
+    `check:audio`, build 687,17 kB / 149,39 kB gzip; `scripts/out/verify.txt` tanpa `<<` dengan 7
+    `catatan:`. `npm audit` kini melaporkan 1 kerentanan moderat `minimatch` (bawaan dependensi,
+    belum diperbaiki).
+- **Rencana berikutnya:** Opsi 4 (8 gambar utama placeholder), usulan peningkatan di
+  `docs/PLAN.md`, Firefox/WebKit, dan hosting subpath.
+- **Status sebelumnya (2026-12-29):** footer dedikasi di-commit `35f66ce`; naskah cerita fiksi
+  Revisi 2 (117 cerita) diterapkan ke `src/data/`, `docs/peningkatan/cerita-baru.md` disinkronkan,
+  validasi di `scripts/cerita.test.mjs`, dan semuanya di-commit `08ede4a`. Kredit sumber audio di
+  pemutar tetap seperti commit `9ed930b`. `docs/peningkatan/` berisi `sitasi.json`,
+  `cerita-baru.md`, dan `catatan-fact-check.md`; `cerita-baru.json` dan `check-cerita.mjs`
+  sementara sudah dihapus setelah integrasi.
 - **Opsi 6 (5 rekonstruksi bertanda kurang akurat/usang) selesai dikerjakan 2026-12-29.** Rincian
   di bagian "Opsi 6 — 2026-12-29". Ringkasnya:
   - `sinosauropteryx` diganti dengan `File:Sinosauropteryx color pattern (feathers).JPG` karya Conty
@@ -227,7 +254,8 @@ npm install
 npm run dev
 npm run lint
 npm run typecheck
-npm run test:scripts     # test parser data, build-manifest & cerita (node --test)
+npm run check:audio      # QA katalog + manifest audio (mode ketat)
+npm run test:scripts     # test parser data, build-manifest, cerita & check-audio (node --test)
 npm test                 # test skrip + Playwright; butuh `npx playwright install chromium` sekali
 npm run build            # dist/index.html single-file + dist/assets/*
 node scripts/build-manifest.mjs
@@ -288,6 +316,13 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
   permintaan. Opsi 7 di `PLAN.md` adalah satu-satunya rencana audio yang disetujui untuk dikerjakan;
   jangan menambah aset audio baru, mengganti pemetaan 117 entri, atau menampilkan angka 30 Hz
   Diegert & Williamson (1998) sebagai fakta publik tanpa keputusan eksplisit.
+- Opsi 7.1–7.4 sudah ada di kode: field audio opsional (`fallbackUrl`, `durasi`, `alasan`, `sitasi`,
+  `slot`, `varian`), normalisasi katalog (`file`/`url`, `fallback`, `kelompok` string/array), dan
+  `resolveAudio()` deterministik lewat `getAssets()`. Jangan mengisi `sitasi`/`alasan` karangan;
+  `build-manifest.mjs` menolak id sitasi tak dikenal dan `pola_terlarang`. 10 entri katalog lama
+  sudah memiliki `sitasi`/`alasan` (2026-12-31); `scripts/check-audio.mjs`/7.5 sudah ada dan
+  `npm run check:audio` berjalan ketat. Jangan menambah entri audio tanpa `source` lengkap,
+  `alasan`, dan `sitasi` yang lolos pemeriksaan itu.
 - Jangan commit perubahan kecuali diminta secara eksplisit.
 
 ## Alur untuk sesi berikutnya
@@ -295,10 +330,10 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
 1. Semua item `docs/PLAN.md` (Fase 1–4), Opsi B, serta Opsi 1 dan 3 sudah selesai dan di-commit
    (`b9d7f12`; status dokumentasi diperbarui setelahnya). Opsi 6 selesai dikerjakan 2026-12-29,
    kredit audio di pemutar selesai di commit `9ed930b`, footer dedikasi di commit `35f66ce`, dan
-   cerita fiksi Revisi 2 sudah diimplementasikan (belum di-commit). **Pekerjaan berikutnya yang
-   sudah dipilih: Opsi 7 — infrastruktur audio aman** (belum dikerjakan; lihat `PLAN.md`). Setelah
-   itu: Opsi 4 (8 gambar utama placeholder), usulan peningkatan di bagian "Usulan peningkatan"
-   `PLAN.md`, lalu Firefox/WebKit dan hosting subpath (lihat "Di luar rencana ini" pada `PLAN.md`).
+   cerita fiksi Revisi 2 di-commit `08ede4a`. **Opsi 7 bagian 7.1–7.5 dan metadata 10 audio lama
+   sudah dikerjakan 2026-12-31 dan belum di-commit** (lihat `PLAN.md`). Setelah itu: Opsi 4
+   (8 gambar utama placeholder), usulan peningkatan di bagian "Usulan peningkatan" `PLAN.md`, lalu
+   Firefox/WebKit dan hosting subpath (lihat "Di luar rencana ini" pada `PLAN.md`).
 2. Perbarui checkbox dan baris status di `docs/PLAN.md` serta status di `docs/AUDIT.md` bila
    mengerjakan hal baru.
 3. Jalankan pemeriksaan: `npm run lint`, `npm run typecheck`, `npm run test:scripts`, `npm test`,

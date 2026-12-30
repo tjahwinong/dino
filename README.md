@@ -12,7 +12,8 @@ npm install
 npm run dev            # pengembangan
 npm run lint           # ESLint
 npm run typecheck      # tsc --noEmit
-npm run test:scripts   # test parser data, build-manifest & cerita (node --test)
+npm run check:audio    # QA katalog + manifest audio (mode ketat)
+npm run test:scripts   # test parser data, build-manifest, cerita & check-audio (node --test)
 npm test               # test skrip + Playwright; butuh `npx playwright install chromium` sekali
 npm run build          # build produksi -> dist/index.html (single-file) + dist/assets/*
 npm run preview        # menyajikan hasil build
@@ -41,7 +42,8 @@ pesan jelas bila `convert` tidak ditemukan.
 - `src/data/manifest.json` — **manifest aset terpusat** (jalur, alt text, transkrip, sumber, lisensi, atribusi, status, jenis; `rekonstruksi` untuk gambar rekonstruksi artistik di `public/assets/dinosaurs/rekonstruksi/<id>.webp`)
 - `src/pages/*` — Beranda, Ensiklopedia, Detail, Garis Waktu, Kuis, Favorit, Kredit
 - `scripts/fetch-assets.mjs` — riset gambar (Wikimedia Commons) + verifikasi (PBDB, NHM, Wikipedia)
-- `scripts/audio-catalog.json` — katalog efek suara rekaan CC0 bersama (kelompok + override per ID)
+- `scripts/audio-catalog.json` — katalog efek suara rekaan CC0 bersama (kelompok + override per ID, `alasan`, `sitasi`)
+- `scripts/check-audio.mjs` — QA katalog + manifest audio (`npm run check:audio`, mode ketat)
 - `scripts/build-manifest.mjs` — membuat manifest (metadata manual untuk berkas yang sudah ada dipertahankan), placeholder kosong, dan `docs/ASET_YANG_PERLU_DIGANTI.md`
 - `docs/` — laporan audit, rencana perbaikan, daftar aset yang perlu diganti, naskah cerita fiksi + catatan fact-check (`peningkatan/`), dan registri sitasi audio (`peningkatan/sitasi.json`)
 - `AGENTS.md` — ringkasan status terkini, perintah pemeriksaan, dan hal penting untuk melanjutkan sesi
@@ -70,6 +72,16 @@ pesan jelas bila `convert` tidak ditemukan.
    berkas kosong/rusak otomatis memakai placeholder.
 3. Jangan memakai aset berlisensi NonCommercial/NoDerivatives atau yang lisensinya tidak jelas.
    Jangan mengklaim efek suara sebagai rekaman asli hewan purba.
+
+Skema audio mendukung field opsional `fallbackUrl`, `durasi`, `alasan`, `sitasi`, `slot`, dan
+`varian` (setiap varian membawa `url`, `fallbackUrl`, `durasi`, `label`, `transcript`, dan `source`
+sendiri). Di `scripts/audio-catalog.json`, entri `suara` boleh memakai `file` atau `url` serta
+`fallback`; `kelompok` boleh berupa satu kunci atau array kunci untuk varian deterministik
+berdasarkan ID entri, dan `khusus` tetap menang. `build-manifest.mjs` memvalidasi id `sitasi`
+terhadap `docs/peningkatan/sitasi.json` dan menolak frasa `pola_terlarang`. Sepuluh entri katalog
+lama sudah memiliki `alasan` dan `sitasi` (`senter2008`, ditambah `riede2016` untuk entri
+dinosaurus). Jalankan `npm run check:audio` setelah mengubah katalog atau manifest; mode ketat
+mewajibkan `alasan` dan `sitasi`. Jangan mengisi `alasan`/`sitasi` tanpa sumber terverifikasi.
 
 ## Daftar aset yang perlu diganti
 

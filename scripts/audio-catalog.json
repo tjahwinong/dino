@@ -6,6 +6,8 @@
       "url": "assets/audio/theropod-roar.mp3",
       "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
       "transcript": "Raungan pendek bernada rendah, seperti suara predator besar. Efek suara rekaan.",
+      "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+      "sitasi": ["senter2008", "riede2016"],
       "source": {
         "title": "dinosaur roar 1",
         "author": "Logicogonist",
@@ -18,6 +20,8 @@
       "url": "assets/audio/theropod-snarl.mp3",
       "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
       "transcript": "Dengusan atau geraman singkat seekor predator. Efek suara rekaan.",
+      "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+      "sitasi": ["senter2008", "riede2016"],
       "source": {
         "title": "Dinosaur Snarl",
         "author": "LaurenPonder",
@@ -30,6 +34,8 @@
       "url": "assets/audio/raptor-growl.mp3",
       "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
       "transcript": "Geraman dan desisan beberapa kali, seperti suara predator kecil. Efek suara rekaan.",
+      "alasan": "Efek rekaan untuk predator kecil berbulu; tidak ada bukti langsung suara seperti ini pada dromaeosaurid atau troodontid.",
+      "sitasi": ["senter2008"],
       "source": {
         "title": "Velociraptor_Growls.aif",
         "author": "crcavol",
@@ -42,6 +48,8 @@
       "url": "assets/audio/bird-chirp.mp3",
       "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
       "transcript": "Cicitan bernada tinggi yang menyerupai suara burung. Efek suara rekaan.",
+      "alasan": "Efek rekaan untuk dinosaurus kecil bergaya burung; belum ada bukti vokal langsung pada paravian non-aviari, jadi cicitan ini hanya analogi.",
+      "sitasi": ["senter2008"],
       "source": {
         "title": "bird dinosaur chirps sound",
         "author": "Mastersoundboy2005",
@@ -54,6 +62,8 @@
       "url": "assets/audio/sauropod-call.mp3",
       "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
       "transcript": "Suara panjang bernada rendah seperti raungan hewan besar. Efek suara rekaan.",
+      "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+      "sitasi": ["senter2008", "riede2016"],
       "source": {
         "title": "Alien Sauropod Dinosaur Roaring Sound Effect",
         "author": "Mastersoundboy2005",
@@ -66,6 +76,8 @@
       "url": "assets/audio/herbivore-call.mp3",
       "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
       "transcript": "Suara panggilan lembut bernada sedang, seperti suara hewan pemakan tumbuhan. Efek suara rekaan.",
+      "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+      "sitasi": ["senter2008", "riede2016"],
       "source": {
         "title": "grazer_call.wav",
         "author": "slugzilla",
@@ -78,6 +90,8 @@
       "url": "assets/audio/stegosaur-call.mp3",
       "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
       "transcript": "Suara bernada rendah yang bergetar, seperti geraman hewan berzirah. Efek suara rekaan.",
+      "alasan": "Efek rekaan untuk stegosauria; tidak ada fosil organ suara yang menunjukkan bunyi bergetar seperti ini.",
+      "sitasi": ["senter2008", "riede2016"],
       "source": {
         "title": "Stegosaurus.mp3",
         "author": "WASasquatch",
@@ -90,6 +104,8 @@
       "url": "assets/audio/pterosaur-call.mp3",
       "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
       "transcript": "Pekikan melengking dan bergetar, seperti suara reptil terbang. Efek suara rekaan.",
+      "alasan": "Efek rekaan untuk reptil terbang; belum ada bukti anatomis vokal pterosauria yang mendukung pekikan ini.",
+      "sitasi": ["senter2008"],
       "source": {
         "title": "pterodactyl.wav",
         "author": "stomachache",
@@ -102,6 +118,8 @@
       "url": "assets/audio/marine-roar.mp3",
       "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
       "transcript": "Raungan dalam yang bergema, seperti suara hewan laut raksasa. Efek suara rekaan.",
+      "alasan": "Efek rekaan untuk reptil laut raksasa; tidak ada bukti vokal pada mosasaurus atau plesiosaurus dan suara bawah air tidak dapat direkonstruksi dari fosil.",
+      "sitasi": ["senter2008"],
       "source": {
         "title": "Sea Creature Roar",
         "author": "Bikkit99",
@@ -114,6 +132,8 @@
       "url": "assets/audio/synapsid-call.mp3",
       "label": "Efek suara rekaan — bukan rekaman asli hewan purba.",
       "transcript": "Lengkingan panjang bernada rendah, seperti suara hewan purba. Efek suara rekaan.",
+      "alasan": "Efek rekaan untuk synapsida purba seperti Dimetrodon; belum ada bukti vokal langsung sehingga lengkingan ini hanya analogi spekulatif.",
+      "sitasi": ["senter2008"],
       "source": {
         "title": "Wildlife Creature Warning Howl",
         "author": "qubodup",

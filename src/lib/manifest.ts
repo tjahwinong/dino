@@ -23,8 +23,22 @@ export interface AudioSource {
   license: string;
   licenseUrl: string;
 }
+export interface AudioVariant {
+  url: string;
+  fallbackUrl?: string;
+  durasi?: number;
+  transcript: string | null;
+  label: string | null;
+  source: AudioSource | null;
+}
 export interface AudioAsset {
   url: string;
+  fallbackUrl?: string;
+  durasi?: number;
+  alasan?: string;
+  sitasi?: string | string[];
+  slot?: string;
+  varian?: AudioVariant[];
   status: "tersedia" | "placeholder";
   transcript: string | null;
   label: string | null; // mis. "Rekonstruksi suara, bukan rekaman asli"
@@ -62,11 +76,38 @@ export const manifest: Manifest = {
   items: items as unknown as Manifest["items"],
 };
 
+function hashId(id: string): number {
+  let hash = 2166136261;
+  for (let i = 0; i < id.length; i++) {
+    hash ^= id.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  return hash >>> 0;
+}
+
+/** Pilih satu varian audio secara deterministik berdasarkan ID, termasuk kredit sumbernya. */
+function resolveAudio(id: string, audio: AudioAsset): AudioAsset {
+  if (!audio.varian || audio.varian.length === 0) return audio;
+  const v = audio.varian[hashId(id) % audio.varian.length];
+  return {
+    url: v.url,
+    status: audio.status,
+    transcript: v.transcript,
+    label: v.label,
+    source: v.source,
+    ...(v.fallbackUrl ? { fallbackUrl: v.fallbackUrl } : {}),
+    ...(v.durasi !== undefined ? { durasi: v.durasi } : {}),
+    ...(audio.alasan ? { alasan: audio.alasan } : {}),
+    ...(audio.sitasi ? { sitasi: audio.sitasi } : {}),
+    ...(audio.slot ? { slot: audio.slot } : {}),
+  };
+}
+
 /** Entri manifest; bila belum ada (dinosaurus baru), buat bawaan berstatus placeholder. */
 export function getAssets(id: string, nama: string): ManifestItem {
   const found = (items as unknown as Record<string, ManifestItem>)[id];
   if (found) {
-    return found;
+    return { ...found, audio: resolveAudio(id, found.audio) };
   }
   return {
     image: {

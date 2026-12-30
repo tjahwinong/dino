@@ -27,6 +27,15 @@ function labelLisensi(lisensi: string) {
   return lisensi === "CC0 1.0" ? "CC0" : lisensi;
 }
 
+function mimeAudio(url: string) {
+  const path = url.split(/[?#]/)[0].toLowerCase();
+  if (path.endsWith(".opus") || path.endsWith(".ogg")) return "audio/ogg";
+  if (path.endsWith(".mp3")) return "audio/mpeg";
+  if (path.endsWith(".wav")) return "audio/wav";
+  if (path.endsWith(".webm")) return "audio/webm";
+  return undefined;
+}
+
 /**
  * Pemutar audio. Kontrol hanya aktif bila berkas audio benar-benar valid
  * (dapat dimuat dan berdurasi > 0). Berkas kosong/rusak/tidak ada → "Audio belum tersedia".
@@ -68,7 +77,7 @@ export function AudioPlayer({ dino }: { dino: Dino }) {
       </h3>
       <audio
         ref={ref}
-        src={audio.url}
+        {...(audio.fallbackUrl ? {} : { src: audio.url })}
         preload="metadata"
         onLoadedMetadata={(e) => {
           const d = e.currentTarget.duration;
@@ -82,7 +91,14 @@ export function AudioPlayer({ dino }: { dino: Dino }) {
         onPause={() => setPlaying(false)}
         onEnded={() => setPlaying(false)}
         onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
-      />
+      >
+        {audio.fallbackUrl && (
+          <>
+            <source src={audio.url} type={mimeAudio(audio.url)} />
+            <source src={audio.fallbackUrl} type={mimeAudio(audio.fallbackUrl)} />
+          </>
+        )}
+      </audio>
       {status !== "ok" ? (
         <div className="mt-3 flex flex-wrap items-center gap-3">
           <button type="button" disabled aria-disabled="true" className="inline-flex min-h-12 cursor-not-allowed items-center gap-2 rounded-full bg-earth-100 px-5 font-bold text-earth-600">
@@ -129,6 +145,7 @@ export function AudioPlayer({ dino }: { dino: Dino }) {
           )}
         </div>
       )}
+      {audio.alasan && <p className="mt-3 text-sm text-earth-700">{audio.alasan}</p>}
       {audio.source && (
         <p className="mt-3 text-sm text-earth-600">
           Suara:{" "}

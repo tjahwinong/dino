@@ -17,18 +17,47 @@ const audioCatalog = fs.existsSync(AUDIO_CATALOG_PATH)
   ? JSON.parse(fs.readFileSync(AUDIO_CATALOG_PATH, "utf8"))
   : { suara: {}, kelompok: {}, khusus: {} };
 const AUDIO_LABEL = "Efek/rekonstruksi suara — bukan rekaman dinosaurus asli";
+const SITASI_PATH = "docs/peningkatan/sitasi.json";
+const sitasiData = fs.existsSync(SITASI_PATH)
+  ? JSON.parse(fs.readFileSync(SITASI_PATH, "utf8"))
+  : { sitasi: {}, pola_terlarang: [] };
+const sitasiValid = new Set(Object.keys(sitasiData.sitasi || {}));
+const polaTerlarang = Array.isArray(sitasiData.pola_terlarang) ? sitasiData.pola_terlarang : [];
 
-function katalogAudio(d) {
-  const kunci = audioCatalog.khusus?.[d.id] ?? audioCatalog.kelompok?.[d.kelompok];
-  const item = kunci ? audioCatalog.suara?.[kunci] : null;
-  if (!item?.url || !item.source) return null;
-  const berkas = path.join("public", item.url);
-  if (!fs.existsSync(berkas) || fs.statSync(berkas).size <= 1000) return null;
-  return {
-    url: item.url,
-    status: "tersedia",
-    transcript: item.transcript ?? null,
+function validasiAudio(audio, konteks) {
+  const ids = Array.isArray(audio.sitasi) ? audio.sitasi : audio.sitasi ? [audio.sitasi] : [];
+  for (const id of ids) {
+    if (!sitasiValid.has(id)) {
+      throw new Error(`${konteks}: id sitasi audio tidak dikenal "${id}"`);
+    }
+  }
+  const teks = JSON.stringify(audio);
+  for (const pola of polaTerlarang) {
+    if (pola && teks.includes(pola)) {
+      throw new Error(`${konteks}: frasa terlarang "${pola}" muncul di metadata audio`);
+    }
+  }
+  return audio;
+}
+
+function berkasAudioValid(url) {
+  if (!url) return false;
+  const berkas = path.join("public", url);
+  return fs.existsSync(berkas) && fs.statSync(berkas).size > 1000;
+}
+
+function normalisasiSuara(kunci) {
+  const item = audioCatalog.suara?.[kunci];
+  const url = item?.file ?? item?.url;
+  if (!item || !url || !item.source || !berkasAudioValid(url)) return null;
+  const fallback = typeof item.fallback === "string" ? item.fallback : item.fallback?.url ?? item.fallbackUrl;
+  const fallbackUrl = fallback && berkasAudioValid(fallback) ? fallback : null;
+  const variant = {
+    url,
+    ...(fallbackUrl ? { fallbackUrl } : {}),
+    ...(typeof item.durasi === "number" ? { durasi: item.durasi } : {}),
     label: item.label ?? AUDIO_LABEL,
+    transcript: item.transcript ?? null,
     source: {
       title: item.source.title,
       author: item.source.author,
@@ -37,6 +66,47 @@ function katalogAudio(d) {
       licenseUrl: item.source.licenseUrl,
     },
   };
+  return { item, variant };
+}
+
+function katalogAudio(d) {
+  const pilihan = audioCatalog.khusus?.[d.id] ?? audioCatalog.kelompok?.[d.kelompok];
+  const kunciList = Array.isArray(pilihan) ? pilihan : pilihan ? [pilihan] : [];
+  const hasil = kunciList.map(normalisasiSuara).filter(Boolean);
+  if (hasil.length === 0) return null;
+  const { item: itemPertama, variant: varianPertama } = hasil[0];
+  const opsional = {
+    ...(itemPertama.alasan ? { alasan: itemPertama.alasan } : {}),
+    ...(itemPertama.sitasi ? { sitasi: itemPertama.sitasi } : {}),
+    ...(itemPertama.slot ? { slot: itemPertama.slot } : {}),
+  };
+  if (!Array.isArray(pilihan)) {
+    return validasiAudio(
+      {
+        url: varianPertama.url,
+        status: "tersedia",
+        transcript: varianPertama.transcript,
+        label: varianPertama.label,
+        source: varianPertama.source,
+        ...(varianPertama.fallbackUrl ? { fallbackUrl: varianPertama.fallbackUrl } : {}),
+        ...(varianPertama.durasi !== undefined ? { durasi: varianPertama.durasi } : {}),
+        ...opsional,
+      },
+      d.id,
+    );
+  }
+  return validasiAudio(
+    {
+      url: varianPertama.url,
+      status: "tersedia",
+      transcript: varianPertama.transcript,
+      label: varianPertama.label,
+      source: varianPertama.source,
+      varian: hasil.map(({ variant }) => variant),
+      ...opsional,
+    },
+    d.id,
+  );
 }
 
 const list = [];
@@ -86,13 +156,22 @@ for (const d of list) {
   const audFileOk = fs.existsSync(audPath) && fs.statSync(audPath).size > 1000;
   const audOk = audFileOk && prevAudio?.status === "tersedia" && prevAudio.source && prevAudio.url === `assets/audio/${d.id}.mp3`;
   const audio = audOk
-    ? {
-        url: prevAudio.url,
-        status: "tersedia",
-        transcript: prevAudio.transcript ?? null,
-        label: prevAudio.label ?? AUDIO_LABEL,
-        source: prevAudio.source,
-      }
+    ? validasiAudio(
+        {
+          url: prevAudio.url,
+          status: "tersedia",
+          transcript: prevAudio.transcript ?? null,
+          label: prevAudio.label ?? AUDIO_LABEL,
+          source: prevAudio.source,
+          ...(prevAudio.fallbackUrl ? { fallbackUrl: prevAudio.fallbackUrl } : {}),
+          ...(typeof prevAudio.durasi === "number" ? { durasi: prevAudio.durasi } : {}),
+          ...(prevAudio.alasan ? { alasan: prevAudio.alasan } : {}),
+          ...(prevAudio.sitasi ? { sitasi: prevAudio.sitasi } : {}),
+          ...(prevAudio.slot ? { slot: prevAudio.slot } : {}),
+          ...(Array.isArray(prevAudio.varian) && prevAudio.varian.length ? { varian: prevAudio.varian } : {}),
+        },
+        d.id,
+      )
     : katalogAudio(d);
   if (!audio && !fs.existsSync(audPath)) fs.writeFileSync(audPath, "");
 

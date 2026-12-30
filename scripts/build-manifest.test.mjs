@@ -155,6 +155,7 @@ test("build-manifest memakai katalog audio bersama tanpa membuat placeholder per
   try {
     fs.mkdirSync(path.join(tmp, "src/data"), { recursive: true });
     fs.mkdirSync(path.join(tmp, "scripts/out"), { recursive: true });
+    fs.mkdirSync(path.join(tmp, "docs/peningkatan"), { recursive: true });
     fs.mkdirSync(path.join(tmp, "public/assets/dinosaurs"), { recursive: true });
     fs.mkdirSync(path.join(tmp, "public/assets/audio"), { recursive: true });
     fs.writeFileSync(path.join(tmp, "src/data/dinos-trias.ts"), `
@@ -167,13 +168,25 @@ export const triasDinos = [
     id: "tanpa", nama: "Tanpa", ilmiah: "Tanpa contohus",
     mya: [120, 100], ukuran: "Panjang 3 m", kelompok: "Kelompok Lain",
   },
+  {
+    id: "khusus", nama: "Khusus", ilmiah: "Khusus contohus",
+    mya: [120, 100], ukuran: "Panjang 3 m", kelompok: "Theropoda",
+  },
+  {
+    id: "campuran", nama: "Campuran", ilmiah: "Campuran contohus",
+    mya: [120, 100], ukuran: "Panjang 3 m", kelompok: "Campuran",
+  },
 ];
 `);
-    const found = Object.fromEntries(["bersama", "tanpa"].map((id) => [id, {
+    const found = Object.fromEntries(["bersama", "tanpa", "khusus", "campuran"].map((id) => [id, {
       wikiTitle: id, wikiOk: true, extract: "", nhm: false, image: null,
       pbdb: { fea: 125, lla: 95 },
     }]));
     fs.writeFileSync(path.join(tmp, "scripts/out/found.json"), JSON.stringify(found));
+    fs.writeFileSync(path.join(tmp, "docs/peningkatan/sitasi.json"), JSON.stringify({
+      sitasi: { yoshida2023: { penulis: "Yoshida" } },
+      pola_terlarang: ["55 Hz"],
+    }));
     fs.writeFileSync(path.join(tmp, "scripts/audio-catalog.json"), JSON.stringify({
       versi: 1,
       suara: {
@@ -183,11 +196,24 @@ export const triasDinos = [
           transcript: "Raungan contoh.",
           source: { title: "Raungan", author: "Pembuat", pageUrl: "https://audio.example/raungan", license: "CC0 1.0", licenseUrl: "https://lic.example/cc0" },
         },
+        bisikan: {
+          file: "assets/audio/bisikan.mp3",
+          fallback: "assets/audio/bisikan.opus",
+          durasi: 3.5,
+          label: "Bisikan rekaan",
+          transcript: "Bisikan contoh.",
+          alasan: "Alasan uji.",
+          sitasi: "yoshida2023",
+          slot: "slot-uji",
+          source: { title: "Bisikan", author: "Pembuat Bisikan", pageUrl: "https://audio.example/bisikan", license: "CC0 1.0", licenseUrl: "https://lic.example/cc0" },
+        },
       },
-      kelompok: { Theropoda: "raungan" },
-      khusus: {},
+      kelompok: { Theropoda: "raungan", Campuran: ["raungan", "bisikan"] },
+      khusus: { khusus: "bisikan" },
     }));
-    fs.writeFileSync(path.join(tmp, "public/assets/audio/raungan.mp3"), Buffer.alloc(1200, 1));
+    for (const f of ["raungan.mp3", "bisikan.mp3", "bisikan.opus"]) {
+      fs.writeFileSync(path.join(tmp, "public/assets/audio", f), Buffer.alloc(1200, 1));
+    }
 
     execFileSync(process.execPath, [SCRIPT], { cwd: tmp, stdio: "pipe" });
     const manifest = JSON.parse(fs.readFileSync(path.join(tmp, "src/data/manifest.json"), "utf8"));
@@ -198,12 +224,85 @@ export const triasDinos = [
     assert.equal(bersama.label, "Efek suara rekaan");
     assert.equal(bersama.transcript, "Raungan contoh.");
     assert.equal(bersama.source.author, "Pembuat");
+    assert.equal("varian" in bersama, false);
+    assert.equal("fallbackUrl" in bersama, false);
+    assert.equal("alasan" in bersama, false);
     assert.equal(fs.existsSync(path.join(tmp, "public/assets/audio/bersama.mp3")), false);
+
+    const khusus = manifest.items.khusus.audio;
+    assert.equal(khusus.url, "assets/audio/bisikan.mp3");
+    assert.equal(khusus.fallbackUrl, "assets/audio/bisikan.opus");
+    assert.equal(khusus.durasi, 3.5);
+    assert.equal(khusus.alasan, "Alasan uji.");
+    assert.equal(khusus.sitasi, "yoshida2023");
+    assert.equal(khusus.slot, "slot-uji");
+    assert.equal(khusus.source.author, "Pembuat Bisikan");
+
+    const campuran = manifest.items.campuran.audio;
+    assert.equal(campuran.status, "tersedia");
+    assert.equal(campuran.varian.length, 2);
+    assert.equal(campuran.varian[0].url, "assets/audio/raungan.mp3");
+    assert.equal(campuran.varian[0].source.author, "Pembuat");
+    assert.equal(campuran.varian[1].url, "assets/audio/bisikan.mp3");
+    assert.equal(campuran.varian[1].source.author, "Pembuat Bisikan");
+    assert.equal(campuran.varian[1].fallbackUrl, "assets/audio/bisikan.opus");
+    assert.equal(campuran.varian[1].label, "Bisikan rekaan");
 
     const tanpa = manifest.items.tanpa.audio;
     assert.equal(tanpa.status, "placeholder");
     assert.equal(tanpa.source, null);
     assert.equal(fs.statSync(path.join(tmp, "public/assets/audio/tanpa.mp3")).size, 0);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+});
+
+test("build-manifest menolak id sitasi tak dikenal dan frasa audio terlarang", () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "jelajah-dino-sitasi-"));
+  try {
+    fs.mkdirSync(path.join(tmp, "src/data"), { recursive: true });
+    fs.mkdirSync(path.join(tmp, "scripts/out"), { recursive: true });
+    fs.mkdirSync(path.join(tmp, "docs/peningkatan"), { recursive: true });
+    fs.mkdirSync(path.join(tmp, "public/assets/dinosaurs"), { recursive: true });
+    fs.mkdirSync(path.join(tmp, "public/assets/audio"), { recursive: true });
+    fs.writeFileSync(path.join(tmp, "src/data/dinos-trias.ts"), `
+export const triasDinos = [
+  {
+    id: "uji", nama: "Uji", ilmiah: "Uji contohus",
+    mya: [120, 100], ukuran: "Panjang 2 m", kelompok: "Theropoda",
+  },
+];
+`);
+    fs.writeFileSync(path.join(tmp, "scripts/out/found.json"), JSON.stringify({
+      uji: { wikiTitle: "Uji", wikiOk: true, extract: "", nhm: false, image: null, pbdb: { fea: 125, lla: 95 } },
+    }));
+    fs.writeFileSync(path.join(tmp, "public/assets/audio/raungan.mp3"), Buffer.alloc(1200, 1));
+
+    const tulisKatalog = (tambahan) => fs.writeFileSync(path.join(tmp, "scripts/audio-catalog.json"), JSON.stringify({
+      versi: 1,
+      suara: {
+        raungan: {
+          url: "assets/audio/raungan.mp3",
+          label: "Efek suara rekaan",
+          transcript: "Raungan contoh.",
+          source: { title: "Raungan", author: "Pembuat", pageUrl: "https://audio.example/raungan", license: "CC0 1.0", licenseUrl: "https://lic.example/cc0" },
+          ...tambahan,
+        },
+      },
+      kelompok: { Theropoda: "raungan" },
+      khusus: {},
+    }));
+
+    fs.writeFileSync(path.join(tmp, "docs/peningkatan/sitasi.json"), JSON.stringify({
+      sitasi: { yoshida2023: { penulis: "Yoshida" } },
+      pola_terlarang: ["55 Hz"],
+    }));
+
+    tulisKatalog({ sitasi: "tidak-ada" });
+    assert.throws(() => execFileSync(process.execPath, [SCRIPT], { cwd: tmp, stdio: "pipe" }), /id sitasi audio tidak dikenal/);
+
+    tulisKatalog({ alasan: "Frekuensi 55 Hz" });
+    assert.throws(() => execFileSync(process.execPath, [SCRIPT], { cwd: tmp, stdio: "pipe" }), /frasa terlarang/);
   } finally {
     fs.rmSync(tmp, { recursive: true, force: true });
   }

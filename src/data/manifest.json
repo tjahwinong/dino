@@ -1,6 +1,6 @@
 {
  "versi": 2,
- "dibuat": "2026-12-29",
+ "dibuat": "2026-12-30",
  "catatan": "Manifest aset terpusat. Ganti berkas di public/assets/dinosaurs/<id>.webp dengan nama yang sama, lalu perbarui entri ini (status, jenis, sumber, lisensi, atribusi). Audio memakai efek suara rekaan bersama dari scripts/audio-catalog.json di public/assets/audio/<slug>.mp3; jangan mengklaimnya sebagai rekaman asli.",
  "umum": [
   {
@@ -74,7 +74,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -133,7 +138,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -192,7 +202,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -251,7 +266,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -310,7 +330,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -369,7 +394,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -429,7 +459,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -488,7 +523,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -547,7 +587,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -600,7 +645,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -653,7 +703,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -712,7 +767,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -771,7 +831,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -830,7 +895,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -889,7 +959,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -948,7 +1023,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1007,7 +1087,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1066,7 +1151,12 @@
      "pageUrl": "https://freesound.org/people/WASasquatch/sounds/372006/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk stegosauria; tidak ada fosil organ suara yang menunjukkan bunyi bergetar seperti ini.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1125,7 +1215,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1184,7 +1279,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1243,7 +1343,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1297,7 +1402,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1356,7 +1466,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1415,7 +1530,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1474,7 +1594,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1533,7 +1658,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1592,7 +1722,12 @@
      "pageUrl": "https://freesound.org/people/WASasquatch/sounds/372006/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk stegosauria; tidak ada fosil organ suara yang menunjukkan bunyi bergetar seperti ini.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1651,7 +1786,12 @@
      "pageUrl": "https://freesound.org/people/WASasquatch/sounds/372006/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk stegosauria; tidak ada fosil organ suara yang menunjukkan bunyi bergetar seperti ini.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1710,7 +1850,12 @@
      "pageUrl": "https://freesound.org/people/WASasquatch/sounds/372006/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk stegosauria; tidak ada fosil organ suara yang menunjukkan bunyi bergetar seperti ini.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1769,7 +1914,11 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus kecil bergaya burung; belum ada bukti vokal langsung pada paravian non-aviari, jadi cicitan ini hanya analogi.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -1822,7 +1971,11 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus kecil bergaya burung; belum ada bukti vokal langsung pada paravian non-aviari, jadi cicitan ini hanya analogi.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -1875,7 +2028,11 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus kecil bergaya burung; belum ada bukti vokal langsung pada paravian non-aviari, jadi cicitan ini hanya analogi.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -1934,7 +2091,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -1993,7 +2155,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2052,7 +2219,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2111,7 +2283,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2170,7 +2347,12 @@
      "pageUrl": "https://freesound.org/people/WASasquatch/sounds/372006/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk stegosauria; tidak ada fosil organ suara yang menunjukkan bunyi bergetar seperti ini.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2224,7 +2406,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2283,7 +2470,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2342,7 +2534,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2401,7 +2598,11 @@
      "pageUrl": "https://freesound.org/people/crcavol/sounds/154637/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk predator kecil berbulu; tidak ada bukti langsung suara seperti ini pada dromaeosaurid atau troodontid.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -2460,7 +2661,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2519,7 +2725,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2578,7 +2789,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2637,7 +2853,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2696,7 +2917,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2755,7 +2981,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2814,7 +3045,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2873,7 +3109,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2932,7 +3173,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -2991,7 +3237,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -3050,7 +3301,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -3109,7 +3365,11 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus kecil bergaya burung; belum ada bukti vokal langsung pada paravian non-aviari, jadi cicitan ini hanya analogi.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -3168,7 +3428,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -3227,7 +3492,11 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus kecil bergaya burung; belum ada bukti vokal langsung pada paravian non-aviari, jadi cicitan ini hanya analogi.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -3286,7 +3555,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -3345,7 +3619,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -3404,7 +3683,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -3463,7 +3747,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -3522,7 +3811,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -3581,7 +3875,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -3640,7 +3939,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -3699,7 +4003,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -3758,7 +4067,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -3817,7 +4131,11 @@
      "pageUrl": "https://freesound.org/people/crcavol/sounds/154637/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk predator kecil berbulu; tidak ada bukti langsung suara seperti ini pada dromaeosaurid atau troodontid.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -3876,7 +4194,11 @@
      "pageUrl": "https://freesound.org/people/crcavol/sounds/154637/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk predator kecil berbulu; tidak ada bukti langsung suara seperti ini pada dromaeosaurid atau troodontid.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -3935,7 +4257,11 @@
      "pageUrl": "https://freesound.org/people/crcavol/sounds/154637/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk predator kecil berbulu; tidak ada bukti langsung suara seperti ini pada dromaeosaurid atau troodontid.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -3994,7 +4320,11 @@
      "pageUrl": "https://freesound.org/people/crcavol/sounds/154637/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk predator kecil berbulu; tidak ada bukti langsung suara seperti ini pada dromaeosaurid atau troodontid.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -4053,7 +4383,11 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus kecil bergaya burung; belum ada bukti vokal langsung pada paravian non-aviari, jadi cicitan ini hanya analogi.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -4100,7 +4434,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4159,7 +4498,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4218,7 +4562,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4272,7 +4621,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4331,7 +4685,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4384,7 +4743,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4443,7 +4807,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4502,7 +4871,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4549,7 +4923,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4608,7 +4987,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4662,7 +5046,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4721,7 +5110,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4780,7 +5174,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4839,7 +5238,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4898,7 +5302,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -4957,7 +5366,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5016,7 +5430,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5075,7 +5494,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5134,7 +5558,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5193,7 +5622,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5253,7 +5687,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5312,7 +5751,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5371,7 +5815,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5430,7 +5879,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5489,7 +5943,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5548,7 +6007,12 @@
      "pageUrl": "https://freesound.org/people/Logicogonist/sounds/810951/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk menggambarkan predator besar; belum ada bukti anatomis vokal pada theropoda non-aviari, sehingga suara rendah ini hanya kemungkinan berdasarkan bukti tidak langsung.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5607,7 +6071,11 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus kecil bergaya burung; belum ada bukti vokal langsung pada paravian non-aviari, jadi cicitan ini hanya analogi.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -5666,7 +6134,11 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/720582/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus kecil bergaya burung; belum ada bukti vokal langsung pada paravian non-aviari, jadi cicitan ini hanya analogi.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -5725,7 +6197,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5784,7 +6261,12 @@
      "pageUrl": "https://freesound.org/people/slugzilla/sounds/157818/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk dinosaurus pemakan tumbuhan; belum ada bukti suara lembut seperti ini dan bunyi antar kelompok herbivora bisa berbeda.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5843,7 +6325,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5902,7 +6389,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -5961,7 +6453,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -6020,7 +6517,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -6073,7 +6575,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -6127,7 +6634,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -6186,7 +6698,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -6245,7 +6762,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -6292,7 +6814,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -6345,7 +6872,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -6387,7 +6919,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -6441,7 +6978,12 @@
      "pageUrl": "https://freesound.org/people/LaurenPonder/sounds/639448/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk geraman predator; organ suara dinosaurus sangat jarang terawetkan sehingga nada dan polanya tidak diketahui.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -6500,7 +7042,12 @@
      "pageUrl": "https://freesound.org/people/Mastersoundboy2005/sounds/770876/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk hewan raksasa; organ vokal sauropoda tidak diketahui dari fosil dan suara bernada rendah ini hanya dugaan.",
+    "sitasi": [
+     "senter2008",
+     "riede2016"
+    ]
    },
    "sumber": [
     {
@@ -6554,7 +7101,11 @@
      "pageUrl": "https://freesound.org/people/stomachache/sounds/53263/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk reptil terbang; belum ada bukti anatomis vokal pterosauria yang mendukung pekikan ini.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -6603,7 +7154,11 @@
      "pageUrl": "https://freesound.org/people/Bikkit99/sounds/837799/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk reptil laut raksasa; tidak ada bukti vokal pada mosasaurus atau plesiosaurus dan suara bawah air tidak dapat direkonstruksi dari fosil.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -6652,7 +7207,11 @@
      "pageUrl": "https://freesound.org/people/Bikkit99/sounds/837799/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk reptil laut raksasa; tidak ada bukti vokal pada mosasaurus atau plesiosaurus dan suara bawah air tidak dapat direkonstruksi dari fosil.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -6701,7 +7260,11 @@
      "pageUrl": "https://freesound.org/people/qubodup/sounds/743078/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk synapsida purba seperti Dimetrodon; belum ada bukti vokal langsung sehingga lengkingan ini hanya analogi spekulatif.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {
@@ -6750,7 +7313,11 @@
      "pageUrl": "https://freesound.org/people/stomachache/sounds/53263/",
      "license": "CC0 1.0",
      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    }
+    },
+    "alasan": "Efek rekaan untuk reptil terbang; belum ada bukti anatomis vokal pterosauria yang mendukung pekikan ini.",
+    "sitasi": [
+     "senter2008"
+    ]
    },
    "sumber": [
     {

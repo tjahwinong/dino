@@ -4,7 +4,7 @@ import { expect, test } from "@playwright/test";
 type SumberAudio = { author: string; pageUrl: string; license: string; licenseUrl: string };
 
 const manifest = JSON.parse(readFileSync(new URL("../src/data/manifest.json", import.meta.url), "utf8")) as {
-  items: Record<string, { audio?: { source?: SumberAudio | null } }>;
+  items: Record<string, { audio?: { url?: string; source?: SumberAudio | null } }>;
 };
 
 const satuSumberPerAudio = (() => {
@@ -299,5 +299,127 @@ test("favorit tetap berfungsi saat localStorage diblokir", async ({ page }) => {
   await page.reload();
   await expect(page.getByRole("heading", { name: "Koleksi Favoritku" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Koleksimu masih kosong" })).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test("detail: audio menampilkan fallback dan alasan hanya bila tersedia", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+
+  await page.goto("/");
+  await page.evaluate(async () => {
+    const modPath = "/src/lib/manifest.ts";
+    const mod = (await import(modPath)) as {
+      manifest: { items: Record<string, { audio: Record<string, unknown> }> };
+    };
+    const audio = mod.manifest.items["tyrannosaurus-rex"].audio;
+    audio.fallbackUrl = "assets/audio/theropod-snarl.mp3";
+    audio.alasan = "Alasan uji tampil.";
+    window.location.hash = "#/dino/tyrannosaurus-rex";
+  });
+
+  const audioRex = page.locator('section[aria-labelledby="audio-judul"] audio');
+  await expect(audioRex.locator("source")).toHaveCount(2);
+  await expect(audioRex.locator("source").nth(0)).toHaveAttribute("src", "assets/audio/theropod-roar.mp3");
+  await expect(audioRex.locator("source").nth(0)).toHaveAttribute("type", "audio/mpeg");
+  await expect(audioRex.locator("source").nth(1)).toHaveAttribute("src", "assets/audio/theropod-snarl.mp3");
+  await expect(audioRex.locator("source").nth(1)).toHaveAttribute("type", "audio/mpeg");
+  await expect(audioRex).not.toHaveAttribute("src", /.*/);
+  await expect(page.getByText("Alasan uji tampil.")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Putar audio Tyrannosaurus rex" })).toBeVisible({ timeout: 8000 });
+
+  await page.evaluate(() => {
+    window.location.hash = "#/dino/stegosaurus";
+  });
+  const audioLain = page.locator('section[aria-labelledby="audio-judul"] audio');
+  await expect(audioLain).toHaveAttribute("src", "assets/audio/stegosaur-call.mp3");
+  await expect(audioLain.locator("source")).toHaveCount(0);
+  await expect(page.getByText("Alasan uji tampil.")).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
+
+test("detail: varian audio dipilih deterministik dan kredit mengikuti varian", async ({ page }) => {
+  await page.goto("/");
+  const dipilih = await page.evaluate(async () => {
+    const modPath = "/src/lib/manifest.ts";
+    const mod = (await import(modPath)) as {
+      manifest: { items: Record<string, { audio: Record<string, unknown> }> };
+      getAssets: (id: string, nama: string) => { audio: { url: string; source?: { author?: string } | null } };
+    };
+    const sumber = (author: string, pageUrl: string) => ({
+      title: author,
+      author,
+      pageUrl,
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    });
+    const audio = mod.manifest.items["stegosaurus"].audio;
+    audio.varian = [
+      {
+        url: "assets/audio/stegosaur-call.mp3",
+        label: "Label A",
+        transcript: "Transkrip A",
+        source: sumber("Penulis A", "https://freesound.org/people/A/sounds/1/"),
+      },
+      {
+        url: "assets/audio/herbivore-call.mp3",
+        label: "Label B",
+        transcript: "Transkrip B",
+        source: sumber("Penulis B", "https://freesound.org/people/B/sounds/2/"),
+      },
+    ];
+    const a = mod.getAssets("stegosaurus", "Stegosaurus").audio;
+    const b = mod.getAssets("stegosaurus", "Stegosaurus").audio;
+    return { a, b };
+  });
+
+  expect(dipilih.a.url).toBe(dipilih.b.url);
+  expect(dipilih.a.source?.author).toBe(dipilih.b.source?.author);
+  const varianA = dipilih.a.url === "assets/audio/stegosaur-call.mp3";
+  const label = varianA ? "Label A" : "Label B";
+  const transkrip = varianA ? "Transkrip A" : "Transkrip B";
+  const penulis = varianA ? "Penulis A" : "Penulis B";
+
+  await page.evaluate(() => {
+    window.location.hash = "#/dino/stegosaurus";
+  });
+  await expect(page.getByRole("button", { name: "Putar audio Stegosaurus" })).toBeVisible({ timeout: 8000 });
+  const kredit = page.locator('section[aria-labelledby="audio-judul"]').getByText(/^Suara: /);
+  await expect(kredit).toHaveText(`Suara: ${penulis} · Freesound · CC0`);
+  await expect(page.getByText(label, { exact: true })).toBeVisible();
+  await page.getByText("Transkrip audio", { exact: true }).click();
+  await expect(page.getByText(transkrip, { exact: true })).toBeVisible();
+
+  await page.evaluate(() => {
+    window.location.hash = "#/";
+  });
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Petualangan ke");
+  await page.evaluate(() => {
+    window.location.hash = "#/dino/stegosaurus";
+  });
+  await expect(kredit).toHaveText(`Suara: ${penulis} · Freesound · CC0`);
+  await expect(page.getByText(label, { exact: true })).toBeVisible();
+});
+
+test("semua 117 halaman detail memuat audio lama tanpa error konsol", async ({ page }) => {
+  test.setTimeout(120000);
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  page.on("console", (m) => {
+    if (m.type() === "error") errors.push(m.text());
+  });
+  const ids = Object.keys(manifest.items);
+  expect(ids).toHaveLength(117);
+  await page.goto("/");
+  for (const id of ids) {
+    const url = manifest.items[id].audio?.url;
+    expect(url).toBeTruthy();
+    await page.evaluate((hash) => {
+      window.location.hash = hash;
+    }, `#/dino/${id}`);
+    const audio = page.locator('section[aria-labelledby="audio-judul"] audio');
+    await expect(audio).toHaveAttribute("src", url!);
+    await expect(audio.locator("source")).toHaveCount(0);
+  }
   expect(errors).toEqual([]);
 });

@@ -9,8 +9,9 @@
     "preview": "vite preview",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
+    "check:audio": "node scripts/check-audio.mjs --strict",
     "test": "npm run test:scripts && playwright test",
-    "test:scripts": "node --test scripts/parse-data.test.mjs scripts/build-manifest.test.mjs scripts/cerita.test.mjs"
+    "test:scripts": "node --test scripts/parse-data.test.mjs scripts/build-manifest.test.mjs scripts/cerita.test.mjs scripts/check-audio.test.mjs"
   },
   "dependencies": {
     "react": "19.2.6",

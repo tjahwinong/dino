@@ -42,6 +42,21 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > `cerita-baru.json` dan `check-cerita.mjs` sementara dihapus setelah integrasi. Pemeriksaan lolos:
 > lint, typecheck, 7 test skrip, 20 test Playwright, build 665,00 kB / 147,59 kB gzip, audit 0.
 > `docs/peningkatan/` kini berisi `sitasi.json`, `cerita-baru.md`, dan `catatan-fact-check.md`.
+>
+> **2026-12-31:** Opsi 7 bagian 7.1–7.4 selesai dikerjakan dan belum di-commit. Skema audio
+> mendapat field opsional (`fallbackUrl`, `durasi`, `alasan`, `sitasi`, `slot`, `varian`),
+> `build-manifest.mjs` menormalisasi katalog (`file`/`url`, `fallback`, `kelompok` string/array,
+> `khusus` menang) serta memvalidasi sitasi dan `pola_terlarang`, `resolveAudio()` memilih varian
+> deterministik lewat `getAssets()`, dan `AudioPlayer` menampilkan `<source>` fallback serta `alasan`
+> hanya bila ada. Metadata 10 audio lama juga dilengkapi: setiap entri `suara` di
+> `scripts/audio-catalog.json` kini memiliki `alasan` dan `sitasi` (`senter2008`, ditambah
+> `riede2016` untuk entri dinosaurus). 7.5 selesai: `scripts/check-audio.mjs` memeriksa katalog
+> dan manifest audio (field wajib, berkas, `source`, lisensi, id sitasi, `pola_terlarang`,
+> pemetaan `kelompok`/`khusus`); `npm run check:audio` berjalan dengan `--strict`. Test: 11 test
+> skrip + 23 Playwright (termasuk 117 halaman audio lama tanpa error konsol); build 687,17 kB /
+> 149,39 kB gzip; `manifest.json` 315.856 byte (+24.440 byte dari metadata); `npm audit` kini
+> melaporkan 1 kerentanan moderat `minimatch` (bawaan dependensi, belum diperbaiki). Rincian di
+> `AGENTS.md` dan `PLAN.md`.
 
 ## Ringkasan
 
