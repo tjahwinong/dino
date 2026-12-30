@@ -454,40 +454,54 @@ Williamson (1998) yang belum terverifikasi Crossref—jangan tampilkan sebagai f
 keputusan diambil. Empat sitasi terverifikasi tetap menjadi acuan: `yoshida2023`, `senter2008`,
 `riede2016`, dan `weishampel1981`.
 
-## Usulan peningkatan — hasil tinjauan 2026-12-29 (belum dikerjakan)
+## Usulan peningkatan — hasil tinjauan 2026-12-29 (Tahap 1 selesai 2026-12-31)
 
 Disaring dari tinjauan 2026-12-29; dokumen sumber sudah dihapus setelah isinya dipilah ke sini.
 Saran yang tidak akurat atau tidak sesuai kondisi repo tidak dimasukkan; starter-kit lama sudah
 dihapus. Urutan pengerjaan: kebenaran & keamanan → fitur → pengukuran. Angka yang dipakai: 112
 dinosaurus + 5 hewan prasejarah lain = 117 entri.
 
-### Tahap 1 — Quick wins (dampak tinggi, risiko rendah)
+### [x] Tahap 1 — Quick wins (dampak tinggi, risiko rendah)
 
-- [ ] **Migrasi ke URL bersih (History API) + pertahankan tautan lama.** Ganti router hash
+- [x] **Migrasi ke URL bersih (History API) + pertahankan tautan lama.** Ganti router hash
   (`#/...`) menjadi path `/dino/:id`, `/ensiklopedia`, dst.; redirect tautan hash lama di sisi
   klien. Ini prasyarat canonical, sitemap, dan pratinjau berbagi; tanpa migrasi ini file HTML per
   rute akan menampilkan Beranda saat JavaScript aktif.
-- [ ] **Meta per halaman dari satu sumber.** Tambah `src/lib/meta.ts` (judul, deskripsi, canonical,
+- [x] **Meta per halaman dari satu sumber.** Tambah `src/lib/meta.ts` (judul, deskripsi, canonical,
   OG/Twitter, gambar default) dan komponen `Seo`; JSON-LD: `WebSite` untuk beranda, `Article` +
   `BreadcrumbList` untuk detail, `Quiz` hanya di `/kuis` (jangan di halaman detail).
-- [ ] **Head statis per rute setelah build.** Hasilkan HTML per rute nyata dengan `<head>` terisi
+- [x] **Head statis per rute setelah build.** Hasilkan HTML per rute nyata dengan `<head>` terisi
   dan ringkasan `<noscript>`; jangan membuat halaman untuk rute yang belum ada (`/untuk-guru` baru
   setelah halamannya dibuat). Canonical dan URL internal harus konsisten dengan URL bersih.
-- [ ] **OG image + file statis.** Buat kartu 1200×630 untuk seluruh 117 entri dan halaman statis
+- [x] **OG image + file statis.** Buat kartu 1200×630 untuk seluruh 117 entri dan halaman statis
   (beranda, ensiklopedia, garis waktu, kuis, kredit) ke `public/assets/og/`; tambahkan favicon SVG,
   apple-touch-icon, manifest web, dan `404.html` nyata. Sertakan `robots.txt` + sitemap hanya untuk
   rute yang ada; `lastmod` memakai tanggal konten, bukan tanggal build.
-- [ ] **Urutan build benar.** Generator yang menulis ke `public/` (sitemap, OG) dijalankan sebelum
+- [x] **Urutan build benar.** Generator yang menulis ke `public/` (sitemap, OG) dijalankan sebelum
   `vite build`; suntik `<head>` ke `dist` sesudah build. Jangan menjalankan generator setelah build
   untuk aset yang seharusnya ikut tersalin ke `dist`.
-- [ ] **Kontras hero ≥ 4,5:1.** Perbaiki teks hero yang saat ini hanya 2,38:1 di atas ilustrasi
+- [x] **Kontras hero ≥ 4,5:1.** Perbaiki teks hero yang saat ini hanya 2,38:1 di atas ilustrasi
   (scrim/overlay, pindahkan ilustrasi, atau atur lapisan); verifikasi ulang dengan pengukuran.
-- [ ] **Header mobile ≤ 64 px.** Satu baris logo + tombol hamburger 44×44 px dengan `aria-expanded`,
+- [x] **Header mobile ≤ 64 px.** Satu baris logo + tombol hamburger 44×44 px dengan `aria-expanded`,
   `aria-controls`, dan `aria-label`; menu drawer/sheet dengan fokus terperangkap, `Esc` dan klik
   luar menutup; pertimbangkan header statis di mobile.
-- [ ] **Selaraskan copy dengan fitur.** Ubah "dengarkan cerita imajinatifnya" menjadi "baca cerita
+- [x] **Selaraskan copy dengan fitur.** Ubah "dengarkan cerita imajinatifnya" menjadi "baca cerita
   imajinatifnya" sampai narasi tersedia; ganti instruksi developer di halaman Kredit dengan kanal
   kontak; tambahkan tanggal pembaruan konten di footer.
+
+- **Status (2026-12-31):** Tahap 1 selesai dikerjakan dan belum di-commit (di atas `7b40f5e`).
+  Keputusan: URL produksi `https://dino.kaderjenengan.xyz`, Cloudflare Pages dari GitHub di root
+  subdomain, belum ada kanal kontak publik (Kredit memakai teks umum tanpa tautan).
+  `src/lib/router.tsx` memakai History API + redirect hash lama; `src/lib/site.ts` +
+  `src/lib/meta.ts` + `Seo` menjadi sumber meta/JSON-LD; `scripts/build-og.mjs` membuat 122 kartu
+  JPEG (117 detail + 5 halaman statis) + `apple-touch-icon.png`; `scripts/build-seo.mjs` menulis
+  sitemap 122 URL + robots; `scripts/inject-head.mjs` menulis 123 rute statis sebagai
+  `dist/<rute>.html` (tanpa garis miring akhir, cocok dengan Cloudflare Pages) + `404.html`.
+  `index.html` memakai `<base href="/">` agar aset relatif benar di rute bersarang. Hero memakai
+  panel `bg-cream-50` + aksen `text-sun-700`; header mobile 64 px dengan drawer aksesibel; copy
+  cerita “dibaca” dan footer mencantumkan tanggal konten. Test: 14 skrip (3 baru di
+  `scripts/seo.test.mjs`) + 27 Playwright (4 baru); lint, typecheck, `check:audio`, `npm test`,
+  dan `npm run build` (699,03 kB / 153,09 kB gzip) lolos; `npm audit` masih 2 moderat `minimatch`.
 
 ### Tahap 2 — Fondasi teknis
 

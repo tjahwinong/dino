@@ -57,6 +57,15 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > 149,39 kB gzip; `manifest.json` 315.856 byte (+24.440 byte dari metadata); `npm audit` kini
 > melaporkan 1 kerentanan moderat `minimatch` (bawaan dependensi, belum diperbaiki). Rincian di
 > `AGENTS.md` dan `PLAN.md`.
+>
+> **2026-12-31 (lanjutan):** Opsi 7 di-commit `7b40f5e`; **Tahap 1 “Quick wins”** dari `PLAN.md`
+> selesai dikerjakan dan belum di-commit. Router pindah ke History API dengan redirect hash lama;
+> meta/JSON-LD per halaman dari `src/lib/meta.ts` + `Seo`; 122 kartu OG JPEG + favicon/manifest web;
+> sitemap 122 URL + robots; 123 HTML statis + `dist/404.html`; urutan build OG/sitemap → Vite →
+> inject head; hero kontras memadai; header mobile 64 px dengan drawer aksesibel; copy dan footer
+> diselaraskan. Keputusan produksi: `https://dino.kaderjenengan.xyz` (Cloudflare Pages dari GitHub,
+> root subdomain), belum ada kanal kontak publik. Test: 14 skrip + 27 Playwright; build
+> 699,03 kB / 153,09 kB gzip; `npm audit` masih 2 moderat `minimatch`.
 
 ## Ringkasan
 

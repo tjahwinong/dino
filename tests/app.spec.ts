@@ -1,7 +1,14 @@
 import { readFileSync } from "node:fs";
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
 
 type SumberAudio = { author: string; pageUrl: string; license: string; licenseUrl: string };
+
+async function pindahRute(page: Page, path: string): Promise<void> {
+  await page.evaluate((tujuan) => {
+    window.history.pushState({}, "", tujuan);
+    window.dispatchEvent(new PopStateEvent("popstate"));
+  }, path);
+}
 
 const manifest = JSON.parse(readFileSync(new URL("../src/data/manifest.json", import.meta.url), "utf8")) as {
   items: Record<string, { audio?: { url?: string; source?: SumberAudio | null } }>;
@@ -32,7 +39,7 @@ test("beranda, navigasi, dan pencarian ensiklopedia", async ({ page }) => {
 });
 
 test("detail: fakta ilmiah, cerita berlabel, dan audio efek rekaan", async ({ page }) => {
-  await page.goto("/#/dino/tyrannosaurus-rex");
+  await page.goto("/dino/tyrannosaurus-rex");
   await expect(page.getByRole("heading", { level: 1, name: "Tyrannosaurus rex" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Fakta ilmiah" })).toBeVisible();
   await expect(page.getByText("Hanya imajinasi — bukan fakta ilmiah")).toBeVisible();
@@ -47,7 +54,7 @@ test("detail: fakta ilmiah, cerita berlabel, dan audio efek rekaan", async ({ pa
   await expect(page.locator("figure img").nth(1)).toHaveJSProperty("complete", true);
 
   for (const { id, source } of satuSumberPerAudio) {
-    await page.goto(`/#/dino/${id}`);
+    await page.goto(`/dino/${id}`);
     const kredit = page.locator('section[aria-labelledby="audio-judul"]').getByText(/^Suara: /);
     await expect(kredit).toHaveText(`Suara: ${source.author} · Freesound · CC0`);
     const profil = source.pageUrl.match(/^https:\/\/freesound\.org(\/people\/[^/]+\/)/);
@@ -61,18 +68,18 @@ test("detail: fakta ilmiah, cerita berlabel, dan audio efek rekaan", async ({ pa
 });
 
 test("detail: cerita imajinatif memakai naskah baru yang dilunakkan", async ({ page }) => {
-  await page.goto("/#/dino/triceratops");
+  await page.goto("/dino/triceratops");
   await expect(page.getByText("Hanya imajinasi — bukan fakta ilmiah")).toBeVisible();
   await expect(page.getByText(/Fosil Triceratops dewasa biasanya ditemukan sendirian/)).toBeVisible();
   await expect(page.getByText(/hanya dugaan — masuk akal, tetapi belum terbukti/)).toBeVisible();
 
-  await page.goto("/#/dino/brachiosaurus");
+  await page.goto("/dino/brachiosaurus");
   await expect(page.getByText(/tidak ada yang tahu bagaimana sauropoda sebesar ini tidur/)).toBeVisible();
   await expect(page.getByText(/tidur berdiri/)).toHaveCount(0);
 });
 
 test("detail: foto fosil dan rekonstruksi artistik ditampilkan dengan kredit", async ({ page }) => {
-  await page.goto("/#/dino/tyrannosaurus-rex");
+  await page.goto("/dino/tyrannosaurus-rex");
   await expect(page.getByText("Foto fosil / kerangka")).toBeVisible();
   await expect(page.getByText("Rekonstruksi artistik")).toBeVisible();
   await expect(page.getByText(/perkiraan artistik, bukan foto hewan hidup/)).toBeVisible();
@@ -80,28 +87,28 @@ test("detail: foto fosil dan rekonstruksi artistik ditampilkan dengan kredit", a
 });
 
 test("detail: rekonstruksi yang ditandai Commons kurang akurat/usang tampil catatan peringatan", async ({ page }) => {
-  await page.goto("/#/dino/minmi");
+  await page.goto("/dino/minmi");
   await expect(page.getByText(/Commons menandai rekonstruksi ini tidak akurat/)).toBeVisible();
 });
 
 test("detail: rekonstruksi pengganti memakai kredit baru tanpa peringatan usang", async ({ page }) => {
-  await page.goto("/#/dino/saturnalia");
+  await page.goto("/dino/saturnalia");
   await expect(page.locator("figcaption").filter({ hasText: "CaetaMS" })).toBeVisible();
   await expect(page.getByText(/Commons menandai rekonstruksi ini/)).toHaveCount(0);
 
-  await page.goto("/#/dino/sinosauropteryx");
+  await page.goto("/dino/sinosauropteryx");
   await expect(page.locator("figcaption").filter({ hasText: "Conty" })).toBeVisible();
   await expect(page.getByText(/Commons menandai rekonstruksi ini/)).toHaveCount(0);
 });
 
 test("detail: tautan sebelumnya/berikutnya tetap dalam kategori yang sama", async ({ page }) => {
-  await page.goto("/#/dino/dilophosaurus");
+  await page.goto("/dino/dilophosaurus");
   const navDino = page.locator('nav[aria-label="Dinosaurus lain"]');
   await expect(navDino).toBeVisible();
   await expect(navDino.getByRole("link", { name: /Diplodocus/ })).toBeVisible();
   await expect(navDino.getByRole("link", { name: /Dimetrodon/ })).toHaveCount(0);
 
-  await page.goto("/#/dino/pteranodon");
+  await page.goto("/dino/pteranodon");
   const navLain = page.locator('nav[aria-label="Hewan prasejarah lain"]');
   await expect(navLain).toBeVisible();
   await expect(navLain.getByRole("link", { name: /Quetzalcoatlus/ })).toBeVisible();
@@ -109,14 +116,14 @@ test("detail: tautan sebelumnya/berikutnya tetap dalam kategori yang sama", asyn
 });
 
 test("detail: entri tanpa foto fosil tetap menampilkan rekonstruksi", async ({ page }) => {
-  await page.goto("/#/dino/cetiosaurus");
+  await page.goto("/dino/cetiosaurus");
   await expect(page.getByText("Rekonstruksi artistik")).toBeVisible();
   await expect(page.getByText("Foto fosil / kerangka")).toHaveCount(0);
   await expect(page.getByText("Gambar belum tersedia", { exact: true })).toHaveCount(0);
 });
 
 test("kartu ensiklopedia menampilkan rekonstruksi bila foto fosil belum tersedia", async ({ page }) => {
-  await page.goto("/#/ensiklopedia");
+  await page.goto("/ensiklopedia");
   await page.locator("#cari").fill("Cetiosaurus");
   await expect(page.getByRole("status")).toContainText("Menampilkan 1 dari");
   const card = page.locator("article").filter({ has: page.getByRole("link", { name: /Lihat detail Cetiosaurus/ }) });
@@ -125,7 +132,7 @@ test("kartu ensiklopedia menampilkan rekonstruksi bila foto fosil belum tersedia
 });
 
 test("favorit tersimpan di localStorage dan bertahan setelah reload", async ({ page }) => {
-  await page.goto("/#/dino/triceratops");
+  await page.goto("/dino/triceratops");
   await page.getByRole("button", { name: "Tambahkan Triceratops ke favorit" }).click();
 
   await page.getByRole("link", { name: /^Favorit/ }).click();
@@ -137,7 +144,7 @@ test("favorit tersimpan di localStorage dan bertahan setelah reload", async ({ p
 });
 
 test("garis waktu bisa berpindah periode", async ({ page }) => {
-  await page.goto("/#/garis-waktu");
+  await page.goto("/garis-waktu");
   await expect(page.getByRole("heading", { name: /^Periode/ })).toBeVisible();
   await page.getByRole("button", { name: /Trias/ }).click();
   await expect(page.getByRole("heading", { name: "Periode Trias", exact: true })).toBeVisible();
@@ -146,7 +153,7 @@ test("garis waktu bisa berpindah periode", async ({ page }) => {
 test("kartu periode di beranda membuka garis waktu pada periode terpilih", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("link", { name: /^Trias/ }).click();
-  await expect(page).toHaveURL(/#\/garis-waktu/);
+  await expect(page).toHaveURL(/\/garis-waktu$/);
   await expect(page.getByRole("heading", { name: "Periode Trias", exact: true })).toBeVisible();
 });
 
@@ -160,13 +167,13 @@ test("garis waktu tetap tampil saat sessionStorage diblokir", async ({ page }) =
   });
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
-  await page.goto("/#/garis-waktu");
+  await page.goto("/garis-waktu");
   await expect(page.getByRole("heading", { name: "Periode Jura", exact: true })).toBeVisible();
   expect(errors).toEqual([]);
 });
 
 test("kuis berjalan 10 soal sampai hasil akhir dan skor sesuai umpan balik", async ({ page }) => {
-  await page.goto("/#/kuis");
+  await page.goto("/kuis");
   await page.getByRole("button", { name: "Mulai kuis" }).click();
 
   let benar = 0;
@@ -185,7 +192,7 @@ test("kuis berjalan 10 soal sampai hasil akhir dan skor sesuai umpan balik", asy
 });
 
 test("ensiklopedia: kategori bukan dinosaurus, filter, dan hapus filter", async ({ page }) => {
-  await page.goto("/#/ensiklopedia");
+  await page.goto("/ensiklopedia");
   const status = page.getByRole("status");
   await expect(status).toContainText("Menampilkan 112 dari 112 dinosaurus");
 
@@ -213,7 +220,7 @@ test("ensiklopedia: kategori bukan dinosaurus, filter, dan hapus filter", async 
 });
 
 test("kuis tidak menampilkan opsi arti nama yang kembar", async ({ page }) => {
-  await page.goto("/#/kuis");
+  await page.goto("/kuis");
   const rounds = await page.evaluate(async () => {
     Math.random = () => 0.19;
     const modPath = "/src/pages/Quiz.tsx";
@@ -257,7 +264,7 @@ test("tautan beranda dan footer mengatur ulang filter ensiklopedia", async ({ pa
 });
 
 test("kredit: audio efek rekaan CC0 ditampilkan per sumber", async ({ page }) => {
-  await page.goto("/#/kredit");
+  await page.goto("/kredit");
   await expect(page.getByRole("heading", { name: "Kredit audio" })).toBeVisible();
   const tabel = page.getByRole("table", { name: "Daftar kredit audio" });
   await expect(tabel.locator("tbody tr")).toHaveCount(10);
@@ -272,7 +279,7 @@ test("favorit membuang ID lama dan duplikat saat dimuat", async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem("jelajah-dino:favorit:v1", JSON.stringify(["triceratops", "triceratops", "id-lama"]));
   });
-  await page.goto("/#/favorit");
+  await page.goto("/favorit");
   await expect(page.getByRole("link", { name: "Lihat detail Triceratops" })).toHaveCount(1);
   await expect(page.locator('span[aria-label="1 favorit"]')).toHaveText("1");
   await expect.poll(() => page.evaluate(() => localStorage.getItem("jelajah-dino:favorit:v1"))).toBe(JSON.stringify(["triceratops"]));
@@ -289,7 +296,7 @@ test("favorit tetap berfungsi saat localStorage diblokir", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
 
-  await page.goto("/#/dino/triceratops");
+  await page.goto("/dino/triceratops");
   await page.getByRole("button", { name: "Tambahkan Triceratops ke favorit" }).click();
   await expect(page.getByRole("button", { name: "Hapus Triceratops dari favorit" })).toHaveAttribute("aria-pressed", "true");
   await page.getByRole("link", { name: /^Favorit/ }).click();
@@ -315,7 +322,8 @@ test("detail: audio menampilkan fallback dan alasan hanya bila tersedia", async 
     const audio = mod.manifest.items["tyrannosaurus-rex"].audio;
     audio.fallbackUrl = "assets/audio/theropod-snarl.mp3";
     audio.alasan = "Alasan uji tampil.";
-    window.location.hash = "#/dino/tyrannosaurus-rex";
+    window.history.pushState({}, "", "/dino/tyrannosaurus-rex");
+    window.dispatchEvent(new PopStateEvent("popstate"));
   });
 
   const audioRex = page.locator('section[aria-labelledby="audio-judul"] audio');
@@ -329,7 +337,8 @@ test("detail: audio menampilkan fallback dan alasan hanya bila tersedia", async 
   await expect(page.getByRole("button", { name: "Putar audio Tyrannosaurus rex" })).toBeVisible({ timeout: 8000 });
 
   await page.evaluate(() => {
-    window.location.hash = "#/dino/stegosaurus";
+    window.history.pushState({}, "", "/dino/stegosaurus");
+    window.dispatchEvent(new PopStateEvent("popstate"));
   });
   const audioLain = page.locator('section[aria-labelledby="audio-judul"] audio');
   await expect(audioLain).toHaveAttribute("src", "assets/audio/stegosaur-call.mp3");
@@ -381,7 +390,8 @@ test("detail: varian audio dipilih deterministik dan kredit mengikuti varian", a
   const penulis = varianA ? "Penulis A" : "Penulis B";
 
   await page.evaluate(() => {
-    window.location.hash = "#/dino/stegosaurus";
+    window.history.pushState({}, "", "/dino/stegosaurus");
+    window.dispatchEvent(new PopStateEvent("popstate"));
   });
   await expect(page.getByRole("button", { name: "Putar audio Stegosaurus" })).toBeVisible({ timeout: 8000 });
   const kredit = page.locator('section[aria-labelledby="audio-judul"]').getByText(/^Suara: /);
@@ -391,11 +401,13 @@ test("detail: varian audio dipilih deterministik dan kredit mengikuti varian", a
   await expect(page.getByText(transkrip, { exact: true })).toBeVisible();
 
   await page.evaluate(() => {
-    window.location.hash = "#/";
+    window.history.pushState({}, "", "/");
+    window.dispatchEvent(new PopStateEvent("popstate"));
   });
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Petualangan ke");
   await page.evaluate(() => {
-    window.location.hash = "#/dino/stegosaurus";
+    window.history.pushState({}, "", "/dino/stegosaurus");
+    window.dispatchEvent(new PopStateEvent("popstate"));
   });
   await expect(kredit).toHaveText(`Suara: ${penulis} · Freesound · CC0`);
   await expect(page.getByText(label, { exact: true })).toBeVisible();
@@ -414,12 +426,124 @@ test("semua 117 halaman detail memuat audio lama tanpa error konsol", async ({ p
   for (const id of ids) {
     const url = manifest.items[id].audio?.url;
     expect(url).toBeTruthy();
-    await page.evaluate((hash) => {
-      window.location.hash = hash;
-    }, `#/dino/${id}`);
+    await pindahRute(page, `/dino/${id}`);
     const audio = page.locator('section[aria-labelledby="audio-judul"] audio');
     await expect(audio).toHaveAttribute("src", url!);
     await expect(audio.locator("source")).toHaveCount(0);
   }
   expect(errors).toEqual([]);
+});
+test("router: URL bersih, tautan hash lama dialihkan, dan tombol kembali berfungsi", async ({ page }) => {
+  await page.goto("/#/dino/triceratops");
+  await expect(page).toHaveURL(/\/dino\/triceratops$/);
+  await expect(page.getByRole("heading", { level: 1, name: "Triceratops" })).toBeVisible();
+
+  await page.getByRole("link", { name: "Ensiklopedia", exact: true }).click();
+  await expect(page).toHaveURL(/\/ensiklopedia$/);
+  await expect(page.getByRole("heading", { name: "Ensiklopedia Dinosaurus" })).toBeVisible();
+
+  await page.goBack();
+  await expect(page).toHaveURL(/\/dino\/triceratops$/);
+  await expect(page.getByRole("heading", { level: 1, name: "Triceratops" })).toBeVisible();
+
+  await page.reload();
+  await expect(page.getByRole("heading", { level: 1, name: "Triceratops" })).toBeVisible();
+});
+
+test("meta: judul, canonical, OG, dan JSON-LD mengikuti halaman", async ({ page }) => {
+  const ld = async () => {
+    const teks = await page.locator('script[data-seo="jsonld"]').textContent();
+    return JSON.parse(teks ?? "[]") as { "@type": string }[];
+  };
+
+  await page.goto("/");
+  await expect(page).toHaveTitle("Jelajah Dino — Ensiklopedia Dinosaurus Interaktif");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://dino.kaderjenengan.xyz/");
+  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
+    "content",
+    "https://dino.kaderjenengan.xyz/assets/og/halaman-beranda.jpg",
+  );
+  expect((await ld()).map((x) => x["@type"])).toEqual(["WebSite"]);
+
+  await page.goto("/dino/triceratops");
+  await expect(page).toHaveTitle(/^Triceratops.* — Jelajah Dino$/);
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+    "href",
+    "https://dino.kaderjenengan.xyz/dino/triceratops",
+  );
+  await expect(page.locator('meta[property="og:type"]')).toHaveAttribute("content", "article");
+  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
+    "content",
+    "https://dino.kaderjenengan.xyz/assets/og/dino-triceratops.jpg",
+  );
+  expect((await ld()).map((x) => x["@type"])).toEqual(["Article", "BreadcrumbList"]);
+
+  await page.goto("/kuis");
+  expect((await ld()).map((x) => x["@type"])).toEqual(["Quiz"]);
+  await page.getByRole("link", { name: "Beranda", exact: true }).click();
+  expect((await ld()).map((x) => x["@type"])).toEqual(["WebSite"]);
+  await page.goto("/ensiklopedia");
+  expect((await ld()).map((x) => x["@type"])).not.toContain("Quiz");
+});
+
+test("header mobile: tinggi maksimal 64 px, menu dapat diakses, dan fokus terkelola", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto("/");
+
+  const header = page.locator("header");
+  const box = await header.boundingBox();
+  expect(box?.height).toBeLessThanOrEqual(64);
+
+  const buka = page.getByRole("button", { name: "Buka menu navigasi" });
+  await expect(buka).toHaveAttribute("aria-expanded", "false");
+  await buka.click();
+  await expect(page.getByRole("button", { name: "Tutup menu navigasi" })).toHaveAttribute("aria-expanded", "true");
+  const menu = page.locator("#menu-mobile");
+  await expect(menu).toBeVisible();
+  await expect(menu.getByRole("link", { name: "Beranda", exact: true })).toBeFocused();
+
+  await page.keyboard.press("Shift+Tab");
+  await expect(menu.getByRole("link", { name: /^Favorit/ })).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(menu.getByRole("link", { name: "Beranda", exact: true })).toBeFocused();
+
+  await page.keyboard.press("Escape");
+  await expect(menu).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Buka menu navigasi" })).toBeFocused();
+
+  await page.getByRole("button", { name: "Buka menu navigasi" }).click();
+  await page.locator("#menu-mobile").getByRole("link", { name: "Kuis", exact: true }).click();
+  await expect(page).toHaveURL(/\/kuis$/);
+  await expect(page.getByRole("heading", { name: "Kuis Dinosaurus" })).toBeVisible();
+  await expect(page.locator("#menu-mobile")).toHaveCount(0);
+});
+
+test("hero, copy, dan footer: kontras memadai, cerita dibaca, dan tanggal pembaruan tampil", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByText(/Baca fakta ilmiahnya, baca cerita imajinatifnya/)).toBeVisible();
+  await expect(page.getByText(/dengarkan cerita imajinatifnya/)).toHaveCount(0);
+  await expect(page.locator("footer")).toContainText("Konten diperbarui 31 Desember 2026");
+
+  const kontras = await page.evaluate(() => {
+    const h1 = document.querySelector("main section h1");
+    const panel = h1?.parentElement;
+    const span = h1?.querySelector("span");
+    if (!panel || !span) return 0;
+    const rgb = (warna: string) => (warna.match(/\d+(?:\.\d+)?/g) ?? []).slice(0, 3).map(Number);
+    const lum = (warna: string) => {
+      const [r, g, b] = rgb(warna).map((v) => {
+        const c = v / 255;
+        return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+      });
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    };
+    const a = lum(getComputedStyle(span).color);
+    const b = lum(getComputedStyle(panel).backgroundColor);
+    return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+  });
+  expect(kontras).toBeGreaterThanOrEqual(4.5);
+
+  await page.goto("/kredit");
+  await expect(page.getByText(/sampaikan kepada pengelola situs/)).toBeVisible();
+  await expect(page.getByText(/perbaiki berkas di/)).toHaveCount(0);
 });

@@ -1,0 +1,23 @@
+{
+  "name": "Jelajah Dino",
+  "short_name": "Jelajah Dino",
+  "description": "Ensiklopedia dinosaurus interaktif berbahasa Indonesia untuk anak usia 9 tahun ke atas.",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbf2de",
+  "theme_color": "#163523",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

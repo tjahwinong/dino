@@ -13,17 +13,33 @@ npm run dev            # pengembangan
 npm run lint           # ESLint
 npm run typecheck      # tsc --noEmit
 npm run check:audio    # QA katalog + manifest audio (mode ketat)
-npm run test:scripts   # test parser data, build-manifest, cerita & check-audio (node --test)
+npm run test:scripts   # test parser, build-manifest, cerita, check-audio & meta/SEO (node --test)
 npm test               # test skrip + Playwright; butuh `npx playwright install chromium` sekali
-npm run build          # build produksi -> dist/index.html (single-file) + dist/assets/*
+npm run build          # OG/sitemap/robots -> vite build -> HTML statis per rute + 404
+npm run build:og       # paksa buat ulang 122 kartu OG + apple-touch-icon (butuh Chromium)
 npm run preview        # menyajikan hasil build
 ```
 
+Aplikasi memakai URL bersih (History API): `/`, `/ensiklopedia`, `/garis-waktu`, `/kuis`,
+`/favorit`, `/kredit`, dan `/dino/:id`. Tautan hash lama (`/#/dino/...`) dialihkan otomatis di
+klien. `npm run build` menjalankan `build-og --jika-perlu` dan `build-seo` sebelum `vite build`,
+lalu `inject-head` menulis `<head>` statis + `<noscript>` untuk 123 rute nyata sebagai berkas
+`dist/<rute>.html` (mis. `dist/dino/triceratops.html`, cocok dengan URL tanpa garis miring akhir di
+Cloudflare Pages) serta `dist/404.html`.
+`public/assets/og/` berisi 122 kartu JPEG 1200×630 (117 detail + 5 halaman statis) yang ikut
+di-commit; generator OG membutuhkan Chromium Playwright bila ada kartu yang hilang. Sitemap berisi
+122 URL (tanpa `/favorit`/`404`) dengan `lastmod` 2026-12-31.
+
+Target produksi: `https://dino.kaderjenengan.xyz`, hosting Cloudflare Pages dari GitHub di root
+subdomain. `<base href="/">` di `index.html` diperlukan agar aset relatif manifest tetap benar di
+rute bersarang seperti `/dino/:id`.
+
 Catatan: aplikasi memuat gambar dari jalur relatif `assets/dinosaurs/<id>.webp` (serta
 `assets/dinosaurs/rekonstruksi/<id>.webp`) dan audio dari `assets/audio/<slug>.mp3` (berasal dari
-`public/assets/...`). Sajikan seluruh folder `dist/` agar gambar dan audio terlihat. Bila hanya
-`index.html` yang disajikan, aplikasi tetap berjalan dan menampilkan placeholder "Gambar belum
-tersedia" atau "Audio belum tersedia".
+`public/assets/...`); `<base href="/">` di `index.html` membuat jalur itu tetap benar di rute
+bersarang seperti `/dino/:id`. Sajikan seluruh folder `dist/` agar gambar dan audio terlihat. Bila
+hanya `index.html` yang disajikan, aplikasi tetap berjalan dan menampilkan placeholder "Gambar
+belum tersedia" atau "Audio belum tersedia".
 
 Semua audio saat ini adalah **efek suara rekaan** berlisensi CC0 dari Freesound (bukan rekaman asli
 hewan purba), dipetakan ke entri lewat `scripts/audio-catalog.json` dan diberi label jelas di
@@ -40,7 +56,13 @@ pesan jelas bila `convert` tidak ditemukan.
 - `src/data/dinos-*.ts` — katalog dinosaurus per periode; `non-dinosaurus.ts` — hewan prasejarah lain (kategori terpisah)
 - `src/data/catalog.ts` — menggabungkan katalog dan membuang ID duplikat
 - `src/data/manifest.json` — **manifest aset terpusat** (jalur, alt text, transkrip, sumber, lisensi, atribusi, status, jenis; `rekonstruksi` untuk gambar rekonstruksi artistik di `public/assets/dinosaurs/rekonstruksi/<id>.webp`)
-- `src/pages/*` — Beranda, Ensiklopedia, Detail, Garis Waktu, Kuis, Favorit, Kredit
+- `src/pages/*` — Beranda, Ensiklopedia, Detail, Garis Waktu, Kuis, Favorit, Kredit, Halaman tidak ditemukan
+- `src/lib/router.tsx` — router History API + pengalihan tautan hash lama
+- `src/lib/site.ts` + `src/lib/meta.ts` — konfigurasi situs dan sumber tunggal meta/JSON-LD per halaman
+- `src/components/Seo.tsx` — menerapkan meta yang sama saat navigasi SPA
+- `scripts/build-og.mjs` — generator kartu OG 1200×630 + apple-touch-icon
+- `scripts/build-seo.mjs` — generator `public/sitemap.xml` + `public/robots.txt`
+- `scripts/inject-head.mjs` — penyuntik `<head>` statis + `<noscript>` + `dist/404.html` setelah build
 - `scripts/fetch-assets.mjs` — riset gambar (Wikimedia Commons) + verifikasi (PBDB, NHM, Wikipedia)
 - `scripts/audio-catalog.json` — katalog efek suara rekaan CC0 bersama (kelompok + override per ID, `alasan`, `sitasi`)
 - `scripts/check-audio.mjs` — QA katalog + manifest audio (`npm run check:audio`, mode ketat)

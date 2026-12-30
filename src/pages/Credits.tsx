@@ -44,7 +44,7 @@ export function Credits() {
           <li>Keberadaan setiap genus diperiksa pada <strong>Paleobiology Database</strong>, artikel rujukan diperiksa pada <strong>Wikipedia</strong>, dan beberapa entri memiliki halaman di <strong>Dino Directory NHM London</strong>. Tautan ke halaman-halaman ini ada pada tiap dinosaurus.</li>
           <li>Rentang waktu dan ukuran adalah <strong>perkiraan</strong> dan bisa berbeda antarpenelitian. Hal yang belum pasti ditandai “belum diketahui pasti / masih diperdebatkan”.</li>
           <li>“Cerita” selalu ditandai sebagai imajinasi. “Fakta ilmiah” dipisahkan dengan jelas.</li>
-          <li>Bila kamu menemukan kekeliruan, perbaiki berkas di <code>src/data</code>.</li>
+          <li>Bila kamu menemukan kekeliruan, sampaikan kepada pengelola situs yang membagikan halaman ini.</li>
         </ul>
       </section>
 

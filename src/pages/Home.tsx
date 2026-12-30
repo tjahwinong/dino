@@ -49,13 +49,13 @@ export function Home({ setFilters }: { setFilters: (f: Filters) => void }) {
       <section className="relative overflow-hidden bg-cream-100">
         <HeroScene />
         <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-4 py-12 sm:py-16 lg:grid-cols-[1.2fr_1fr]">
-          <div className="animate-rise">
+          <div className="animate-rise rounded-3xl bg-cream-50 p-5 shadow-lg sm:p-6">
             <p className="inline-block rounded-full bg-forest-800 px-4 py-1 text-sm font-bold text-cream-50">Ensiklopedia petualangan untuk anak 9+ tahun</p>
             <h1 className="mt-4 text-4xl font-bold text-forest-900 sm:text-5xl lg:text-6xl">
-              Petualangan ke <span className="text-sun-600">Zaman Dinosaurus</span>
+              Petualangan ke <span className="text-sun-700">Zaman Dinosaurus</span>
             </h1>
             <p className="mt-4 max-w-xl text-lg text-earth-700">
-              Kenali {dinosaurs.length} dinosaurus dari tiga periode: Trias, Jura, dan Kapur. Baca fakta ilmiahnya, dengarkan cerita imajinatifnya, lalu uji pengetahuanmu dalam kuis.
+              Kenali {dinosaurs.length} dinosaurus dari tiga periode: Trias, Jura, dan Kapur. Baca fakta ilmiahnya, baca cerita imajinatifnya, lalu uji pengetahuanmu dalam kuis.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link to="/ensiklopedia" onClick={() => go({})} className={`${btnPrimary} no-underline`}>

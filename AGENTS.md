@@ -5,38 +5,50 @@ dokumentasi proyek adalah **Indonesia**.
 
 ## Status per 2026-12-31
 
-- **Status terbaru (2026-12-31): Opsi 7 bagian 7.1–7.5 dan metadata 10 audio selesai dikerjakan
-  dan belum di-commit.** Ringkasnya:
-  - `src/lib/manifest.ts`: `AudioVariant` + field opsional `AudioAsset` (`fallbackUrl`, `durasi`,
-    `alasan`, `sitasi`, `slot`, `varian`); `resolveAudio()` privat memilih varian dengan hash
-    FNV-1a deterministik ID dan membawa `source`/`label`/`transcript` varian; `getAssets()` tetap
-    satu-satunya pintu, tanpa ekspor baru.
-  - `scripts/build-manifest.mjs`: normalisasi `file`/`url`, `fallback` (string atau `{ url }`),
-    `kelompok` string/array, `khusus` menang, metadata manual dipertahankan, validasi id `sitasi`
-    terhadap `docs/peningkatan/sitasi.json` dan penolakan `pola_terlarang`. Manifest dihasilkan
-    ulang; pada tahap 7.1 hanya tanggal `dibuat` yang berubah, lalu metadata 10 audio menyusul.
-  - `src/components/AudioPlayer.tsx`: `<source>` berurutan `url` lalu `fallbackUrl` (MIME dari
-    ekstensi) hanya bila fallback ada; `preload="metadata"` dan kredit lama dipertahankan;
-    `alasan` tampil bersyarat; tanpa autoplay.
-  - Test: `scripts/build-manifest.test.mjs` menguji katalog lama, field baru, `khusus` menang,
-    `kelompok` array, penolakan sitasi asing/`pola_terlarang` (kini total 11 test skrip setelah
-    7.5);
-    `tests/app.spec.ts` menambah 3 test (fallback+alasan, varian deterministik + kredit varian,
-    117 halaman audio lama tanpa error konsol; total 23 Playwright).
-  - Metadata 10 audio lama dilengkapi 2026-12-31: setiap entri `suara` di
-    `scripts/audio-catalog.json` kini memiliki `alasan` dan `sitasi` (`senter2008`, ditambah
-    `riede2016` untuk entri dinosaurus); manifest dihasilkan ulang (315.856 byte, +24.440 byte).
-    Semua id sitasi sudah ada di `docs/peningkatan/sitasi.json` dan lolos guard `pola_terlarang`.
-  - `scripts/check-audio.mjs` + `npm run check:audio` (7.5): memeriksa katalog dan manifest audio
-    (field wajib, berkas > 1000 byte, `source` lengkap, lisensi CC0/CC BY/CC BY-SA/PD, id sitasi
-    dikenal, `pola_terlarang`, pemetaan `kelompok`/`khusus`); `--strict` mewajibkan `alasan` dan
-    `sitasi`. `scripts/check-audio.test.mjs` menambah 3 test (total 11 test skrip).
-  - Pemeriksaan: lint, typecheck, `test:scripts` 11 test, `npm test` (11 skrip + 23 Playwright),
-    `check:audio`, build 687,17 kB / 149,39 kB gzip; `scripts/out/verify.txt` tanpa `<<` dengan 7
-    `catatan:`. `npm audit` kini melaporkan 1 kerentanan moderat `minimatch` (bawaan dependensi,
-    belum diperbaiki).
-- **Rencana berikutnya:** Opsi 4 (8 gambar utama placeholder), usulan peningkatan di
-  `docs/PLAN.md`, Firefox/WebKit, dan hosting subpath.
+- **Status terbaru (2026-12-31): Tahap 1 “Quick wins” dari `docs/PLAN.md` selesai dikerjakan dan
+  belum di-commit** (di atas commit `7b40f5e` yang menyelesaikan Opsi 7). Ringkasnya:
+  - Keputusan produksi: URL `https://dino.kaderjenengan.xyz`, hosting **Cloudflare Pages dari
+    GitHub** di root subdomain (bukan subpath); belum ada kanal kontak publik, jadi halaman Kredit
+    memakai teks umum tanpa tautan kontak.
+  - `src/lib/router.tsx`: router History API dengan `pushState`/`popstate`; `Link` merender path
+    bersih; tautan hash lama (`/#/dino/...`) dialihkan di klien dengan `replaceState`; path
+    dinormalisasi tanpa garis miring akhir. `src/App.tsx` menambah `Seo` + halaman `NotFound`.
+  - `index.html` memasang `<base href="/">` agar URL aset relatif dari manifest tetap benar di
+    rute bersarang (`/dino/:id`); jangan hapus tanpa mengganti semua URL aset menjadi absolut.
+  - `src/lib/site.ts` + `src/lib/meta.ts` menjadi satu sumber meta: canonical, OG/Twitter, gambar
+    OG per halaman, JSON-LD (`WebSite` beranda, `Article` + `BreadcrumbList` detail, `Quiz` hanya
+    `/kuis`, `WebPage` untuk halaman statis), serta ringkasan `<noscript>`. `Seo` menerapkan meta
+    yang sama saat navigasi SPA.
+  - `scripts/build-og.mjs` menghasilkan 122 kartu JPEG 1200×630 (117 detail + 5 halaman statis) di
+    `public/assets/og/` dan `apple-touch-icon.png`; `scripts/build-seo.mjs` menulis
+    `public/sitemap.xml` (122 URL, tanpa `/favorit`/`404`) + `public/robots.txt`;
+    `scripts/inject-head.mjs` menulis HTML statis untuk 123 rute nyata (6 halaman + 117 detail)
+    sebagai berkas datar `dist/<rute>.html` (mis. `dist/dino/triceratops.html`, tanpa garis miring
+    akhir agar cocok dengan URL kanonik di Cloudflare Pages) dan `dist/404.html` dengan `<head>`
+    terisi + `<noscript>`. `favicon.svg`, `site.webmanifest`, dan berkas OG sudah dibuat di working
+    tree (belum di-commit).
+  - Urutan `npm run build`: `build-og --jika-perlu` → `build-seo` → `vite build` → `inject-head`.
+    `npm run build:og` memaksa regenerasi 122 kartu; generator OG membutuhkan Chromium Playwright.
+  - Hero memakai panel `bg-cream-50` + teks aksen `text-sun-700` (kontras terukur ≥ 4,5:1);
+    header mobile `h-16` (64 px) dengan tombol hamburger 44×44, `aria-expanded`/`aria-controls`/
+    `aria-label`, drawer dengan fokus terperangkap, `Esc`, klik luar, dan fokus kembali ke tombol.
+  - Copy: “dengarkan cerita imajinatifnya” → “baca cerita imajinatifnya”; instruksi developer di
+    Kredit diganti teks umum; footer menampilkan “Konten diperbarui 31 Desember 2026”.
+  - Test: `scripts/seo.test.mjs` menambah 3 test (total **14 test skrip**); `tests/app.spec.ts`
+    menambah 4 test (router/redirect hash, meta+JSON-LD, header mobile, hero/copy/footer; total
+    **27 Playwright**).
+  - Pemeriksaan terakhir: lint, typecheck, `test:scripts` 14 test, `npm test` (14 skrip + 27
+    Playwright), `check:audio` ketat, build **699,03 kB / 153,09 kB gzip**; `npm audit` masih
+    melaporkan 2 kerentanan moderat `minimatch` (bawaan dependensi, belum diperbaiki). Semua
+    perubahan Tahap 1 belum di-commit.
+- **Rencana berikutnya:** commit Tahap 1 bila diminta; Opsi 4 (8 gambar utama placeholder), Tahap 2
+  di `docs/PLAN.md`, Firefox/WebKit, dan hosting subpath.
+- **Status sebelumnya (2026-12-31): Opsi 7 bagian 7.1–7.5 + metadata 10 audio di-commit
+  `7b40f5e`.** Field audio opsional (`fallbackUrl`, `durasi`, `alasan`, `sitasi`, `slot`, `varian`),
+  `resolveAudio()` deterministik lewat `getAssets()`, normalisasi katalog di
+  `build-manifest.mjs`, `AudioPlayer` dengan `<source>` fallback bersyarat, `check-audio.mjs`
+  mode ketat, serta metadata `alasan`/`sitasi` untuk 10 audio lama. Test saat itu: 11 skrip + 23
+  Playwright; build 687,17 kB / 149,39 kB gzip.
 - **Status sebelumnya (2026-12-29):** footer dedikasi di-commit `35f66ce`; naskah cerita fiksi
   Revisi 2 (117 cerita) diterapkan ke `src/data/`, `docs/peningkatan/cerita-baru.md` disinkronkan,
   validasi di `scripts/cerita.test.mjs`, dan semuanya di-commit `08ede4a`. Kredit sumber audio di
@@ -255,9 +267,11 @@ npm run dev
 npm run lint
 npm run typecheck
 npm run check:audio      # QA katalog + manifest audio (mode ketat)
-npm run test:scripts     # test parser data, build-manifest, cerita & check-audio (node --test)
+npm run test:scripts     # test parser, build-manifest, cerita, check-audio & meta/SEO (node --test)
 npm test                 # test skrip + Playwright; butuh `npx playwright install chromium` sekali
-npm run build            # dist/index.html single-file + dist/assets/*
+npm run build            # OG/sitemap/robots -> vite build -> HTML statis per rute + 404
+npm run build:og         # paksa buat ulang 122 kartu OG + apple-touch-icon (butuh Chromium)
+npm run preview          # menyajikan hasil build
 node scripts/build-manifest.mjs
 node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + ImageMagick
 ```
@@ -295,8 +309,18 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
   perkiraan lama 96–92 dan NHM sekitar 90 juta tahun lalu sudah dicatat di `ragu`. `suchomimus`
   memakai `[121, 100]` mengikuti rentang PBDB dengan catatan Wikipedia sekitar 112 juta tahun lalu.
   `minmi` wajib memakai `wiki: "Minmi paravertebra"` (bukan `"Minmi"` yang halaman musisi).
-- Kode dan dependensi mati (`src/utils/cn.ts`, `navigate`, `clsx`, `tailwind-merge`) sudah
-  dihapus pada Fase 2; jangan memasukkannya lagi.
+- Kode dan dependensi mati (`src/utils/cn.ts`, helper `navigate` lama, `clsx`, `tailwind-merge`)
+  sudah dihapus pada Fase 2; jangan memasukkannya lagi. Router History API di
+  `src/lib/router.tsx` memakai fungsi privat `navigate` internal, bukan helper lama itu.
+- Tahap 1 sudah ada di kode dan belum di-commit: jangan menghapus `<base href="/">` di
+  `index.html` (aset manifest relatif butuh itu di `/dino/:id`), dan jangan menulis ulang
+  `dist/**/*.html` sebelum `vite build` — `scripts/inject-head.mjs` harus berjalan sesudah
+  build. `public/assets/og/` (122 JPEG), `sitemap.xml`, `robots.txt`, `favicon.svg`,
+  `site.webmanifest`, dan `apple-touch-icon.png` ikut dilacak Git; bila menambah entri, jalankan
+  `npm run build` (kartu OG yang hilang dibuat ulang; butuh Chromium). Sumber meta ada di
+  `src/lib/meta.ts` + `src/lib/site.ts`; canonical memakai URL `https://dino.kaderjenengan.xyz`
+  (Cloudflare Pages, root subdomain). Belum ada kanal kontak publik; halaman Kredit memakai teks
+  umum tanpa tautan kontak.
 - Field manifest yang tidak dipakai UI sudah dihapus pada Fase 3 (`id`, `nama`, `verifikasi`,
   `modified`, `credit`, `description`) dan Fase 4 (`image.modification`, `image.needsReplacement`,
   `audio.path`, `audio.needsReplacement`). Jangan menuliskannya lagi di `build-manifest.mjs`; field
@@ -330,10 +354,13 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
 1. Semua item `docs/PLAN.md` (Fase 1–4), Opsi B, serta Opsi 1 dan 3 sudah selesai dan di-commit
    (`b9d7f12`; status dokumentasi diperbarui setelahnya). Opsi 6 selesai dikerjakan 2026-12-29,
    kredit audio di pemutar selesai di commit `9ed930b`, footer dedikasi di commit `35f66ce`, dan
-   cerita fiksi Revisi 2 di-commit `08ede4a`. **Opsi 7 bagian 7.1–7.5 dan metadata 10 audio lama
-   sudah dikerjakan 2026-12-31 dan belum di-commit** (lihat `PLAN.md`). Setelah itu: Opsi 4
-   (8 gambar utama placeholder), usulan peningkatan di bagian "Usulan peningkatan" `PLAN.md`, lalu
-   Firefox/WebKit dan hosting subpath (lihat "Di luar rencana ini" pada `PLAN.md`).
+   cerita fiksi Revisi 2 di-commit `08ede4a`. Opsi 7 bagian 7.1–7.5 dan metadata 10 audio lama
+   di-commit `7b40f5e`. **Tahap 1 “Quick wins” sudah dikerjakan 2026-12-31 dan belum di-commit**
+   (lihat `PLAN.md`). Setelah itu: Opsi 4 (8 gambar utama placeholder), Tahap 2 di `PLAN.md`, lalu
+   Firefox/WebKit   dan hosting subpath (lihat "Di luar rencana ini" pada `PLAN.md`). Berkas HTML per rute kini
+  datar (`dist/<rute>.html`) agar URL tanpa garis miring akhir tidak dialihkan 308 oleh Cloudflare
+  Pages; `vite preview` masih memakai fallback SPA untuk path tanpa ekstensi (bukan perilaku
+  produksi), jadi verifikasi head statis lewat `dist/<rute>.html` atau hosting sebenarnya.
 2. Perbarui checkbox dan baris status di `docs/PLAN.md` serta status di `docs/AUDIT.md` bila
    mengerjakan hal baru.
 3. Jalankan pemeriksaan: `npm run lint`, `npm run typecheck`, `npm run test:scripts`, `npm test`,
