@@ -26,7 +26,7 @@
   --color-sun-500: #e8730f;
   --color-sun-600: #b94e0a;
   --color-sun-700: #964008;
-  --font-sans: "Nunito", ui-rounded, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: ui-rounded, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
   --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
 }
 

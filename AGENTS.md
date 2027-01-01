@@ -5,8 +5,15 @@ dokumentasi proyek adalah **Indonesia**.
 
 ## Status per 2027-01-02
 
-- **Status terbaru (2027-01-02): Tahap 2 butir 1 “Pisahkan bundle & atur cache” selesai dikerjakan
-  dan sudah di-commit.** Ringkasnya:
+- **Status terbaru (2027-01-02): Tahap 2 butir 2 “Font” selesai dikerjakan dan sudah di-commit.**
+  Tidak ada berkas atau `@font-face` Nunito di repo, jadi "Nunito" selama ini hanya fallback ke
+  font sistem dan tidak pernah diunduh. Token `--font-sans` di `src/index.css` kini
+  `ui-rounded, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif` tanpa
+  webfont tambahan (lebih jujur, ramah CSP/offline, tanpa perubahan visual berarti). CSS build
+  29,87 kB / 6,16 kB gzip; lint, typecheck, 15 test skrip, 27 Playwright, build lolos. Jangan
+  menambahkan kembali "Nunito" tanpa benar-benar memuat WOFF2 + `font-display: swap`/preload.
+- **Status sebelumnya (2027-01-02): Tahap 2 butir 1 “Pisahkan bundle & atur cache” selesai
+  dikerjakan dan sudah di-commit `57213e1`.** Ringkasnya:
   - `vite-plugin-singlefile` dilepas; `vite.config.ts` memakai `build.assetsDir: "static"` sehingga
     aset ber-hash ada di `dist/static/` dan tidak bentrok dengan `public/assets/` (gambar/audio/OG
     non-hash). Chunk `vendor` dipisah; Beranda eager, sedangkan Ensiklopedia, Detail, Garis Waktu,
@@ -30,10 +37,10 @@ dokumentasi proyek adalah **Indonesia**.
   - Pemeriksaan lolos: lint, typecheck, `test:scripts` 15 test, `npm test` (15 skrip + 27
     Playwright), `check:audio` ketat, `npm run build`, `npm audit` 0; smoke test manual `dist/`
     statis (`/`, `/dino/triceratops`, `/kuis`, `/kredit`, audio detail, `404.html`) lolos.
-  - Catatan: `docs/PLAN.md` Tahap 2 butir 1 sudah dicentang; butir Tahap 2 lain (font, gambar
-    responsif, header keamanan/CSP, aksesibilitas lanjutan, PWA opsional) belum dikerjakan.
-    Pemindahan data per entri ke JSON terpisah belum dievaluasi.
-- **Rencana berikutnya (urutan di `docs/PLAN.md`):** Tahap 2 lanjutan (font → gambar responsif →
+  - Catatan: `docs/PLAN.md` Tahap 2 butir 1 sudah dicentang; butir Tahap 2 lain (gambar responsif,
+    header keamanan/CSP, aksesibilitas lanjutan, PWA opsional) belum dikerjakan. Pemindahan data
+    per entri ke JSON terpisah belum dievaluasi.
+- **Rencana berikutnya (urutan di `docs/PLAN.md`):** Tahap 2 lanjutan (gambar responsif →
   CSP/header keamanan → aksesibilitas lanjutan → PWA opsional) → Tahap 3 (Opsi 4 → lafal Indonesia →
   kuis v2 → narasi; `/untuk-guru` ditunda sampai ada kebutuhan nyata guru) → Tahap 4 (Pengukuran,
   kompatibilitas & perawatan, termasuk Firefox/WebKit) → hosting subpath opsional.
@@ -351,7 +358,10 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
   `src/lib/meta.ts` + `src/lib/site.ts`; canonical memakai URL `https://dino.kaderjenengan.xyz`
   (Cloudflare Pages, root subdomain). Belum ada kanal kontak publik; halaman Kredit memakai teks
   umum tanpa tautan kontak.
-- Tahap 2 butir 1 (sudah di-commit 2027-01-02): jangan memasang kembali
+- Tahap 2 butir 2 (sudah di-commit 2027-01-02): `--font-sans` sengaja memakai tumpukan font
+  sistem tanpa webfont; jangan menaruh kembali "Nunito" atau nama font lain di token tanpa berkas
+  WOFF2 + `@font-face` (`font-display: swap`) yang benar.
+- Tahap 2 butir 1 (sudah di-commit `57213e1`): jangan memasang kembali
   `vite-plugin-singlefile`; aset hasil Vite harus tetap di `dist/static/` (`assetsDir: "static"`)
   agar tidak bertabrakan dengan `public/assets/` yang berisi gambar/audio/OG. `public/_headers`
   adalah konfigurasi Cloudflare Pages (tidak aktif di dev/`vite preview`); `/static/*` boleh
@@ -396,10 +406,11 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
    cerita fiksi Revisi 2 di-commit `08ede4a`. Opsi 7 bagian 7.1–7.5 dan metadata 10 audio lama
    di-commit `7b40f5e`. **Tahap 1 “Quick wins” sudah dikerjakan 2026-12-31 dan di-commit
    `d178878`** (lihat `PLAN.md`). **Tahap 2 butir 1 (pisahkan bundle & atur cache) selesai
-   2027-01-02 dan sudah di-commit** (lihat `PLAN.md` dan bagian status di atas). Setelah itu:
-   lanjutkan Tahap 2 (font, gambar responsif, CSP/header keamanan, aksesibilitas lanjutan, PWA
-   opsional), Tahap 3 (Opsi 4 → lafal → kuis v2 → narasi; `/untuk-guru` ditunda), Tahap 4, lalu
-   hosting subpath opsional. Berkas HTML per rute kini datar (`dist/<rute>.html`) agar URL tanpa
+   2027-01-02 dan sudah di-commit `57213e1`** (lihat `PLAN.md` dan bagian status di atas).
+   **Tahap 2 butir 2 (font) selesai 2027-01-02 dan sudah di-commit.** Setelah itu: lanjutkan
+   Tahap 2 (gambar responsif, CSP/header keamanan, aksesibilitas lanjutan, PWA opsional), Tahap 3
+   (Opsi 4 → lafal → kuis v2 → narasi; `/untuk-guru` ditunda), Tahap 4, lalu hosting subpath
+   opsional. Berkas HTML per rute kini datar (`dist/<rute>.html`) agar URL tanpa
    garis miring akhir tidak dialihkan 308 oleh Cloudflare Pages; `vite preview` masih memakai
    fallback SPA untuk path tanpa ekstensi (bukan perilaku produksi), jadi verifikasi head statis
    lewat `dist/<rute>.html` atau hosting sebenarnya.

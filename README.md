@@ -37,7 +37,8 @@ di-commit; generator OG membutuhkan Chromium Playwright bila ada kartu yang hila
 
 Target produksi: `https://dino.kaderjenengan.xyz`, hosting Cloudflare Pages dari GitHub di root
 subdomain. `<base href="/">` di `index.html` diperlukan agar aset relatif manifest tetap benar di
-rute bersarang seperti `/dino/:id`.
+rute bersarang seperti `/dino/:id`. Aplikasi tidak memuat webfont; tipografi memakai tumpukan font
+sistem (`ui-rounded`, `Segoe UI`, `system-ui`, dst.).
 
 Catatan: aplikasi memuat gambar dari jalur relatif `assets/dinosaurs/<id>.webp` (serta
 `assets/dinosaurs/rekonstruksi/<id>.webp`) dan audio dari `assets/audio/<slug>.mp3` (berasal dari

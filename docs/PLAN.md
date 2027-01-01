@@ -5,11 +5,13 @@ prioritas: benar → aman → teruji → cepat → ramping. Setiap fase diakhiri
 commit terpisah (bila diminta).
 
 **Status (2027-01-02):** Tahap 1 selesai dikerjakan dan di-commit `d178878`; pembaruan status
-dokumentasi + `npm audit fix` di-commit `53cf89f`. **Tahap 2 butir 1 (pisahkan bundle dan atur
-cache) selesai dikerjakan dan sudah di-commit:** `vite-plugin-singlefile` dilepas, aset ber-hash
-keluar di `dist/static/` (`assetsDir: "static"` agar tidak bentrok dengan `public/assets/`), rute
-selain Beranda dimuat `React.lazy`, `public/_headers` mengatur cache Cloudflare Pages, dan race
-`loadedmetadata` di `AudioPlayer` diperbaiki. Rincian di bawah dan di `AGENTS.md`.
+dokumentasi + `npm audit fix` di-commit `53cf89f`; Tahap 2 butir 1 (pisahkan bundle dan atur
+cache) sudah di-commit `57213e1` (`vite-plugin-singlefile` dilepas, aset ber-hash di
+`dist/static/`, rute selain Beranda dimuat `React.lazy`, `public/_headers` mengatur cache
+Cloudflare Pages, race `loadedmetadata` di `AudioPlayer` diperbaiki). **Tahap 2 butir 2 (font)
+selesai dikerjakan dan sudah di-commit:** token `--font-sans` tidak lagi menyebut "Nunito" yang
+tidak pernah dimuat; aplikasi memakai tumpukan font sistem (`ui-rounded`, `Segoe UI`,
+`system-ui`, dst.) tanpa webfont tambahan. Rincian di bawah dan di `AGENTS.md`.
 
 **Status sebelumnya (2026-12-31):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
 selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di commit `5284315`; Fase 4 (tindak
@@ -26,9 +28,9 @@ skrip + 23 test Playwright), `npm run check:audio`, `npm run build` (687,17 kB /
 `scripts/out/verify.txt` tanpa `<<` (7 `catatan:`); `npm audit` kini melaporkan 1 kerentanan
 moderat `minimatch` (bawaan dependensi, belum diperbaiki). Ringkasan lanjutan ada di `AGENTS.md`.
 
-**Rencana berikutnya:** lanjutkan Tahap 2 (font, gambar responsif, header keamanan/CSP setelah
-bundle terpisah, aksesibilitas lanjutan, PWA opsional) → Tahap 3 (Opsi 4 → lafal Indonesia → kuis
-v2 → narasi → `/untuk-guru` ditunda sampai ada kebutuhan nyata guru) → Tahap 4 (Pengukuran,
+**Rencana berikutnya:** lanjutkan Tahap 2 (gambar responsif, header keamanan/CSP setelah bundle
+terpisah, aksesibilitas lanjutan, PWA opsional) → Tahap 3 (Opsi 4 → lafal Indonesia → kuis v2 →
+narasi → `/untuk-guru` ditunda sampai ada kebutuhan nyata guru) → Tahap 4 (Pengukuran,
 kompatibilitas & perawatan, termasuk Firefox/WebKit), lalu hosting subpath opsional. Rincian
 Opsi 7 di bagian "Opsi 7 — Infrastruktur audio aman" di bawah.
 
@@ -541,8 +543,14 @@ opsional. Angka yang dipakai: 112 dinosaurus + 5 hewan prasejarah lain = 117 ent
     ketat, build, `npm audit` 0; smoke test `dist/` statis untuk `/`, `/dino/triceratops`, `/kuis`,
     `/kredit`, audio detail, dan `404.html` lolos. Pemindahan data per entri ke JSON terpisah
     belum dievaluasi/dilakukan.
-- [ ] **Font.** Muat Nunito WOFF2 dengan `font-display: swap` + preload, atau hapus "Nunito" dari
+- [x] **Font.** Muat Nunito WOFF2 dengan `font-display: swap` + preload, atau hapus "Nunito" dari
   token dan gunakan tumpukan font sistem secara jujur.
+  - **Status (2027-01-02):** Selesai dikerjakan dan sudah di-commit. Tidak ada berkas/`@font-face`
+    Nunito di repo, sehingga "Nunito" hanya fallback ke tumpukan sistem dan tidak pernah dimuat.
+    `--font-sans` di `src/index.css` kini `ui-rounded, "Segoe UI", system-ui, -apple-system,
+    "Helvetica Neue", Arial, sans-serif` (tanpa webfont tambahan, tanpa perubahan visual berarti,
+    dan lebih ramah CSP/offline). CSS build tetap 29,87 kB / 6,16 kB gzip; pemeriksaan lint,
+    typecheck, 15 test skrip, 27 Playwright, dan build lolos.
 - [ ] **Gambar responsif.** Buat varian 480/800 px, pakai `srcset`/`sizes`, `width`/`height`
   eksplisit, dan `loading="lazy"` kecuali hero; AVIF opsional setelah diukur manfaatnya.
 - [ ] **Header keamanan setelah bundle dipecah.** Terapkan CSP, `X-Content-Type-Options`,

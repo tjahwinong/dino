@@ -76,6 +76,11 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > audio dari cache tidak tertahan "Memeriksa audio…". Muat awal Beranda turun dari 153,09 kB gzip
 > menjadi ± 143,2 kB gzip (dua permintaan JS + CSS); `dist/index.html` 0,96 kB. Test: 15 skrip
 > (+1 di `seo.test.mjs`) + 27 Playwright; lint, typecheck, `check:audio` ketat, build, audit 0.
+>
+> **2027-01-02 (Tahap 2 butir 2):** token `--font-sans` tidak lagi menyebut "Nunito" yang tidak
+> pernah dimuat; aplikasi memakai tumpukan font sistem (`ui-rounded`, `Segoe UI`, `system-ui`,
+> dst.) tanpa webfont tambahan. CSS build 29,87 kB / 6,16 kB gzip; lint, typecheck, 15 test skrip,
+> 27 Playwright, dan build lolos. Sudah di-commit.
 
 ## Ringkasan
 
