@@ -19,9 +19,9 @@ skrip + 23 test Playwright), `npm run check:audio`, `npm run build` (687,17 kB /
 `scripts/out/verify.txt` tanpa `<<` (7 `catatan:`); `npm audit` kini melaporkan 1 kerentanan
 moderat `minimatch` (bawaan dependensi, belum diperbaiki). Ringkasan lanjutan ada di `AGENTS.md`.
 
-**Rencana berikutnya:** Opsi 4 (8 gambar utama placeholder), usulan peningkatan di bagian
-"Usulan peningkatan", lalu Firefox/WebKit dan hosting subpath. Rincian Opsi 7 di bagian
-"Opsi 7 — Infrastruktur audio aman" di bawah.
+**Rencana berikutnya:** Tahap 2 (Fondasi teknis) → Tahap 3 (Konten & nilai edukasi, termasuk
+Opsi 4) → Tahap 4 (Pengukuran, kompatibilitas & perawatan), lalu hosting subpath opsional. Rincian
+Opsi 7 di bagian "Opsi 7 — Infrastruktur audio aman" di bawah.
 
 ## Fase 1 — Harus diperbaiki (wajib lebih dulu)
 
@@ -295,16 +295,14 @@ Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
   tidak ada rekaman asli yang diklaim. 117 placeholder audio kosong lama dihapus; halaman Kredit
   menampilkan tabel kredit audio per sumber; test katalog audio bersama ditambahkan. Rincian di
   `AGENTS.md`.
-- [ ] **Opsi 4 — 8 gambar utama placeholder** (`cetiosaurus`, `shunosaurus`, `archaeopteryx`,
-  `anchiornis`, `minmi`, `leaellynasaura`, `tawa`, `saturnalia`): cari pengganti yang layak atau
-  pertahankan placeholder jujur.
 - [x] **Opsi 6 — 5 rekonstruksi bertanda kurang akurat/usang** (dikerjakan 2026-12-29):
   `sinosauropteryx` diganti dengan karya Conty (CC BY 3.0), `saturnalia` dengan karya
   CaetaMS (CC BY-SA 4.0); `lufengosaurus`, `minmi`, dan `chasmosaurus` dipertahankan dengan
   `catatan` yang diperjelas sesuai alasan flag. Dua WebP diganti dan test Playwright pengganti
   ditambahkan (total 19 test). Rincian di `AGENTS.md` dan bagian "Tindak lanjut di luar rencana —
   2026-12-29".
-- [ ] Pengujian Firefox/WebKit dan hosting subpath.
+- [ ] Hosting subpath (opsional; rilis saat ini memakai root subdomain). Pengujian Firefox/WebKit
+  dipindahkan ke Tahap 4.
 - **Selesai di luar rencana: Opsi B — foto fosil dan rekonstruksi artistik** (commit `7af1af7`).
   Skema manifest versi 2 diperluas (`image` + `rekonstruksi`, bidang `jenis`), 113 gambar
   rekonstruksi dikonversi ke WebP di `public/assets/dinosaurs/rekonstruksi/`, Detail/Kredit
@@ -458,8 +456,9 @@ keputusan diambil. Empat sitasi terverifikasi tetap menjadi acuan: `yoshida2023`
 
 Disaring dari tinjauan 2026-12-29; dokumen sumber sudah dihapus setelah isinya dipilah ke sini.
 Saran yang tidak akurat atau tidak sesuai kondisi repo tidak dimasukkan; starter-kit lama sudah
-dihapus. Urutan pengerjaan: kebenaran & keamanan → fitur → pengukuran. Angka yang dipakai: 112
-dinosaurus + 5 hewan prasejarah lain = 117 entri.
+dihapus. Urutan pengerjaan berikutnya: Tahap 2 (fondasi teknis) → Tahap 3 (konten & nilai
+edukasi, termasuk Opsi 4) → Tahap 4 (pengukuran, kompatibilitas & perawatan) → hosting subpath
+opsional. Angka yang dipakai: 112 dinosaurus + 5 hewan prasejarah lain = 117 entri.
 
 ### [x] Tahap 1 — Quick wins (dampak tinggi, risiko rendah)
 
@@ -502,7 +501,9 @@ dinosaurus + 5 hewan prasejarah lain = 117 entri.
   panel `bg-cream-50` + aksen `text-sun-700`; header mobile 64 px dengan drawer aksesibel; copy
   cerita “dibaca” dan footer mencantumkan tanggal konten. Test: 14 skrip (3 baru di
   `scripts/seo.test.mjs`) + 27 Playwright (4 baru); lint, typecheck, `check:audio`, `npm test`,
-  dan `npm run build` (699,03 kB / 153,09 kB gzip) lolos; `npm audit` masih 2 moderat `minimatch`.
+  dan `npm run build` (699,03 kB / 153,09 kB gzip) lolos; `npm audit` kini 0 kerentanan setelah
+  `npm audit fix` (minimatch 11.0.31, `@isaacs/nonrecursive-glob-match` 1.1.14; perubahan
+  `package-lock.json` sudah di-commit).
 
 ### Tahap 2 — Fondasi teknis
 
@@ -526,8 +527,11 @@ dinosaurus + 5 hewan prasejarah lain = 117 entri.
 - [ ] **(Opsional) PWA/offline.** Manifest + service worker dengan strategi pembaruan yang jelas
   untuk gambar/data, setelah kebutuhan penggunaan di kelas tanpa internet dikonfirmasi.
 
-### Tahap 3 — Nilai edukasi
+### Tahap 3 — Konten & nilai edukasi
 
+- [ ] **Opsi 4 — 8 gambar utama placeholder** (`cetiosaurus`, `shunosaurus`, `archaeopteryx`,
+  `anchiornis`, `minmi`, `leaellynasaura`, `tawa`, `saturnalia`): cari pengganti yang layak atau
+  pertahankan placeholder jujur.
 - [ ] **Narasi cerita.** Mulai dengan Web Speech API (`speechSynthesis`, `lang="id-ID"`) untuk
   tombol "Bacakan cerita"; bila kualitas suara perangkat kurang, buat MP3 per entri dengan transkrip
   dan lisensi jelas. Naskah cerita sudah diperpanjang menjadi 4–6 kalimat (58–93 kata) dengan label
@@ -542,16 +546,18 @@ dinosaurus + 5 hewan prasejarah lain = 117 entri.
 - [ ] **Kuis v2.** Perbesar bank soal (target ≥ 100 soal terverifikasi), ulasan jawaban + ulangi
   yang salah, riwayat lokal, level, dan badge cetak. Pertahankan tanpa timer dan tanpa leaderboard.
 - [ ] **Kelengkapan konten secara jujur.** Tinjau 60 entri tanpa `ragu` dan isi hanya bila ada
-  ketidakpastian nyata yang bersumber (jangan memaksa 117/117); cari pengganti untuk 8 foto fosil
-  yang belum ada. Empat entri yang gambar utamanya rekonstruksi tidak dianggap kosong. Pertimbangkan
-  kartu memakai rekonstruksi secara konsisten, plus glosarium, halaman Tentang, dan changelog.
+  ketidakpastian nyata yang bersumber (jangan memaksa 117/117). Empat entri yang gambar utamanya
+  rekonstruksi tidak dianggap kosong. Pertimbangkan kartu memakai rekonstruksi secara konsisten,
+  plus glosarium, halaman Tentang, dan changelog.
 
-### Tahap 4 — Pengukuran & perawatan
+### Tahap 4 — Pengukuran, kompatibilitas & perawatan
 
 - [ ] **Metrik & CI.** Ukur baseline lalu target: LCP p75 < 2 detik, CLS < 0,1, JS awal turun
   setelah split, aksesibilitas Lighthouse ≥ 95, halaman terindeks, dan kartu berbagi untuk semua
   URL. Tambah Lighthouse CI dan smoke test Playwright untuk seluruh 117 rute (tanpa console error,
   gambar tidak rusak, judul unik).
+- [ ] **Kompatibilitas lintas browser.** Jalankan seluruh test Playwright di Firefox dan WebKit
+  setelah Tahap 2, lalu perbaiki perbedaan perilaku yang ditemukan.
 - [ ] **Pemeriksa aset yang benar.** Sesuaikan dengan `src/data/*.ts` + `src/data/manifest.json`;
   periksa file benar-benar ada, atribusi gambar/audio lengkap, dan lisensi tampil di halaman Kredit.
   Hitung status tersedia hanya setelah semua validasi lolos.

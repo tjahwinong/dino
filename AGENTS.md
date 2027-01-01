@@ -37,11 +37,13 @@ dokumentasi proyek adalah **Indonesia**.
     menambah 4 test (router/redirect hash, meta+JSON-LD, header mobile, hero/copy/footer; total
     **27 Playwright**).
   - Pemeriksaan terakhir: lint, typecheck, `test:scripts` 14 test, `npm test` (14 skrip + 27
-    Playwright), `check:audio` ketat, build **699,03 kB / 153,09 kB gzip**; `npm audit` masih
-    melaporkan 2 kerentanan moderat `minimatch` (bawaan dependensi, belum diperbaiki). Semua
-    perubahan Tahap 1 sudah di-commit `d178878`.
-- **Rencana berikutnya:** Opsi 4 (8 gambar utama placeholder), Tahap 2 di `docs/PLAN.md`,
-  Firefox/WebKit, dan hosting subpath.
+    Playwright), `check:audio` ketat, build **699,03 kB / 153,09 kB gzip**; `npm audit` kini
+    0 kerentanan setelah `npm audit fix` (minimatch 11.0.31, `@isaacs/nonrecursive-glob-match`
+    1.1.14; perubahan `package-lock.json` sudah di-commit). Semua perubahan Tahap 1
+    sudah di-commit `d178878`.
+- **Rencana berikutnya (urutan di `docs/PLAN.md`):** Tahap 2 (Fondasi teknis) → Tahap 3 (Konten &
+  nilai edukasi, termasuk Opsi 4) → Tahap 4 (Pengukuran, kompatibilitas & perawatan, termasuk
+  Firefox/WebKit) → hosting subpath opsional.
 - **Status sebelumnya (2026-12-31): Opsi 7 bagian 7.1–7.5 + metadata 10 audio di-commit
   `7b40f5e`.** Field audio opsional (`fallbackUrl`, `durasi`, `alasan`, `sitasi`, `slot`, `varian`),
   `resolveAudio()` deterministik lewat `getAssets()`, normalisasi katalog di
@@ -355,9 +357,10 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
    kredit audio di pemutar selesai di commit `9ed930b`, footer dedikasi di commit `35f66ce`, dan
    cerita fiksi Revisi 2 di-commit `08ede4a`. Opsi 7 bagian 7.1–7.5 dan metadata 10 audio lama
    di-commit `7b40f5e`. **Tahap 1 “Quick wins” sudah dikerjakan 2026-12-31 dan di-commit
-   `d178878`** (lihat `PLAN.md`). Setelah itu: Opsi 4 (8 gambar utama placeholder), Tahap 2 di
-   `PLAN.md`, lalu Firefox/WebKit dan hosting subpath (lihat "Di luar rencana ini" pada `PLAN.md`).
-   Berkas HTML per rute kini datar (`dist/<rute>.html`) agar URL tanpa garis miring akhir tidak
+   `d178878`** (lihat `PLAN.md`). Setelah itu: Tahap 2 (Fondasi teknis), Tahap 3 (Konten & nilai
+   edukasi, termasuk Opsi 4), Tahap 4 (Pengukuran, kompatibilitas & perawatan, termasuk
+   Firefox/WebKit), lalu hosting subpath opsional. Berkas HTML per rute kini datar
+   (`dist/<rute>.html`) agar URL tanpa garis miring akhir tidak
    dialihkan 308 oleh Cloudflare Pages; `vite preview` masih memakai fallback SPA untuk path tanpa
    ekstensi (bukan perilaku produksi), jadi verifikasi head statis lewat `dist/<rute>.html` atau
    hosting sebenarnya.

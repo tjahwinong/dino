@@ -65,7 +65,8 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > inject head; hero kontras memadai; header mobile 64 px dengan drawer aksesibel; copy dan footer
 > diselaraskan. Keputusan produksi: `https://dino.kaderjenengan.xyz` (Cloudflare Pages dari GitHub,
 > root subdomain), belum ada kanal kontak publik. Test: 14 skrip + 27 Playwright; build
-> 699,03 kB / 153,09 kB gzip; `npm audit` masih 2 moderat `minimatch`.
+> 699,03 kB / 153,09 kB gzip; `npm audit` kini 0 kerentanan setelah `npm audit fix` (minimatch
+> 11.0.31, `@isaacs/nonrecursive-glob-match` 1.1.14; `package-lock.json` sudah di-commit).
 
 ## Ringkasan
 
