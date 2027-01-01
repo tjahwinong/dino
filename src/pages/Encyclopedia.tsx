@@ -1,20 +1,10 @@
 import { useMemo, useState } from "react";
 import { allEntries } from "../data/catalog";
-import type { Kelompok, Makanan, Periode, Wilayah } from "../data/types";
+import type { Kelompok, Periode } from "../data/types";
 import { DinoCard } from "../components/DinoCard";
 import { Empty, btnPrimary, btnSecondary } from "../components/Bits";
 import { KELOMPOK_DINO, MAKANAN, PERIODE_INFO, PERIODE_UTAMA, WILAYAH, norm } from "../lib/info";
-
-export interface Filters {
-  q: string;
-  periode: "" | Periode;
-  makan: "" | Makanan;
-  wilayah: "" | Wilayah;
-  kelompok: "" | Kelompok;
-  sort: "nama-az" | "nama-za" | "tua" | "muda";
-  kategori: "dinosaurus" | "lain";
-}
-export const defaultFilters: Filters = { q: "", periode: "", makan: "", wilayah: "", kelompok: "", sort: "nama-az", kategori: "dinosaurus" };
+import { defaultFilters, type Filters } from "../lib/filters";
 
 const PAGE = 24;
 

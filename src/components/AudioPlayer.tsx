@@ -56,6 +56,28 @@ export function AudioPlayer({ dino }: { dino: Dino }) {
   }, []);
 
   useEffect(() => {
+    const a = ref.current;
+    if (!a) return;
+    const cek = () => {
+      const d = a.duration;
+      if (Number.isFinite(d) && d > 0) {
+        setDur(d);
+        setStatus("ok");
+      } else if (a.error) {
+        setStatus("none");
+      }
+    };
+    const gagal = () => setStatus("none");
+    cek();
+    a.addEventListener("loadedmetadata", cek);
+    a.addEventListener("error", gagal);
+    return () => {
+      a.removeEventListener("loadedmetadata", cek);
+      a.removeEventListener("error", gagal);
+    };
+  }, [dino.id]);
+
+  useEffect(() => {
     if (ref.current) ref.current.volume = volume;
   }, [volume, status]);
 
@@ -79,14 +101,6 @@ export function AudioPlayer({ dino }: { dino: Dino }) {
         ref={ref}
         {...(audio.fallbackUrl ? {} : { src: audio.url })}
         preload="metadata"
-        onLoadedMetadata={(e) => {
-          const d = e.currentTarget.duration;
-          if (Number.isFinite(d) && d > 0) {
-            setDur(d);
-            setStatus("ok");
-          } else setStatus("none");
-        }}
-        onError={() => setStatus("none")}
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
         onEnded={() => setPlaying(false)}

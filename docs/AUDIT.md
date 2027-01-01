@@ -67,10 +67,20 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > root subdomain), belum ada kanal kontak publik. Test: 14 skrip + 27 Playwright; build
 > 699,03 kB / 153,09 kB gzip; `npm audit` kini 0 kerentanan setelah `npm audit fix` (minimatch
 > 11.0.31, `@isaacs/nonrecursive-glob-match` 1.1.14; `package-lock.json` sudah di-commit).
+>
+> **2027-01-02:** Tahap 2 butir 1 `PLAN.md` selesai dikerjakan dan sudah di-commit.
+> `vite-plugin-singlefile` dilepas; JS/CSS ber-hash di `dist/static/` (`assetsDir: "static"` +
+> chunk `vendor`), rute selain Beranda dimuat `React.lazy` + `Suspense`, `src/lib/filters.ts`
+> dipisah dari halaman, `public/_headers` mengatur cache Cloudflare Pages (`/static/*` immutable,
+> `/assets/*` must-revalidate), dan `AudioPlayer` memakai cek `readyState` + listener native agar
+> audio dari cache tidak tertahan "Memeriksa audio…". Muat awal Beranda turun dari 153,09 kB gzip
+> menjadi ± 143,2 kB gzip (dua permintaan JS + CSS); `dist/index.html` 0,96 kB. Test: 15 skrip
+> (+1 di `seo.test.mjs`) + 27 Playwright; lint, typecheck, `check:audio` ketat, build, audit 0.
 
 ## Ringkasan
 
-Aplikasi web statis React (React 19 + TypeScript + Vite 7 + Tailwind CSS 4, build single-file).
+Aplikasi web statis React (React 19 + TypeScript + Vite 7 + Tailwind CSS 4, aset ber-hash dipisah
+per rute di `dist/static/`).
 Isi: ensiklopedia 117 entri (112 dinosaurus + 5 hewan prasejarah lain), beranda, filter/pencarian,
 detail, garis waktu, kuis 10 soal, favorit di `localStorage`, dan halaman kredit. Tanpa server,
 tanpa akun, tanpa pelacakan.

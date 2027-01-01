@@ -15,7 +15,7 @@ npm run typecheck      # tsc --noEmit
 npm run check:audio    # QA katalog + manifest audio (mode ketat)
 npm run test:scripts   # test parser, build-manifest, cerita, check-audio & meta/SEO (node --test)
 npm test               # test skrip + Playwright; butuh `npx playwright install chromium` sekali
-npm run build          # OG/sitemap/robots -> vite build -> HTML statis per rute + 404
+npm run build          # OG/sitemap/robots -> vite build (static/ ber-hash) -> HTML statis per rute + 404
 npm run build:og       # paksa buat ulang 122 kartu OG + apple-touch-icon (butuh Chromium)
 npm run preview        # menyajikan hasil build
 ```
@@ -26,6 +26,11 @@ klien. `npm run build` menjalankan `build-og --jika-perlu` dan `build-seo` sebel
 lalu `inject-head` menulis `<head>` statis + `<noscript>` untuk 123 rute nyata sebagai berkas
 `dist/<rute>.html` (mis. `dist/dino/triceratops.html`, cocok dengan URL tanpa garis miring akhir di
 Cloudflare Pages) serta `dist/404.html`.
+Bundle tidak lagi di-inline: JS/CSS ber-hash hasil Vite ada di `dist/static/` (dengan `vendor`
+terpisah), sedangkan rute selain Beranda dimuat `React.lazy`. Berkas statis non-hash (gambar,
+audio, OG) tetap di `public/assets/` → `dist/assets/`. `public/_headers` (disalin ke
+`dist/_headers`) mengatur cache di Cloudflare Pages: `/static/*` `immutable`, `/assets/*`
+`must-revalidate`; aturan ini tidak berlaku di `npm run dev` atau `npm run preview`.
 `public/assets/og/` berisi 122 kartu JPEG 1200×630 (117 detail + 5 halaman statis) yang ikut
 di-commit; generator OG membutuhkan Chromium Playwright bila ada kartu yang hilang. Sitemap berisi
 122 URL (tanpa `/favorit`/`404`) dengan `lastmod` 2026-12-31.
@@ -58,7 +63,9 @@ pesan jelas bila `convert` tidak ditemukan.
 - `src/data/manifest.json` — **manifest aset terpusat** (jalur, alt text, transkrip, sumber, lisensi, atribusi, status, jenis; `rekonstruksi` untuk gambar rekonstruksi artistik di `public/assets/dinosaurs/rekonstruksi/<id>.webp`)
 - `src/pages/*` — Beranda, Ensiklopedia, Detail, Garis Waktu, Kuis, Favorit, Kredit, Halaman tidak ditemukan
 - `src/lib/router.tsx` — router History API + pengalihan tautan hash lama
+- `src/lib/filters.ts` — tipe `Filters` dan `defaultFilters` bersama untuk Beranda, Ensiklopedia, Garis Waktu, dan App
 - `src/lib/site.ts` + `src/lib/meta.ts` — konfigurasi situs dan sumber tunggal meta/JSON-LD per halaman
+- `public/_headers` — aturan cache Cloudflare Pages untuk `/static/*` dan `/assets/*`
 - `src/components/Seo.tsx` — menerapkan meta yang sama saat navigasi SPA
 - `scripts/build-og.mjs` — generator kartu OG 1200×630 + apple-touch-icon
 - `scripts/build-seo.mjs` — generator `public/sitemap.xml` + `public/robots.txt`

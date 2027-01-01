@@ -5,8 +5,7 @@ import { DinoImage } from "../components/DinoImage";
 import { SectionTitle, btnPrimary, btnSecondary } from "../components/Bits";
 import { MAKANAN_INFO, PERIODE_INFO, PERIODE_UTAMA, shuffle } from "../lib/info";
 import { Link } from "../lib/router";
-import type { Filters } from "./Encyclopedia";
-import { defaultFilters } from "./Encyclopedia";
+import { defaultFilters, type Filters } from "../lib/filters";
 
 const FEATURED = ["tyrannosaurus-rex", "triceratops", "stegosaurus", "velociraptor", "spinosaurus", "parasaurolophus", "patagotitan", "ankylosaurus"];
 

@@ -3,9 +3,41 @@
 Dokumen ini untuk melanjutkan pekerjaan di sesi baru. Bahasa aplikasi, data, komentar, dan
 dokumentasi proyek adalah **Indonesia**.
 
-## Status per 2026-12-31
+## Status per 2027-01-02
 
-- **Status terbaru (2026-12-31): Tahap 1 “Quick wins” dari `docs/PLAN.md` selesai dikerjakan dan
+- **Status terbaru (2027-01-02): Tahap 2 butir 1 “Pisahkan bundle & atur cache” selesai dikerjakan
+  dan sudah di-commit.** Ringkasnya:
+  - `vite-plugin-singlefile` dilepas; `vite.config.ts` memakai `build.assetsDir: "static"` sehingga
+    aset ber-hash ada di `dist/static/` dan tidak bentrok dengan `public/assets/` (gambar/audio/OG
+    non-hash). Chunk `vendor` dipisah; Beranda eager, sedangkan Ensiklopedia, Detail, Garis Waktu,
+    Kuis, Favorit, dan Kredit dimuat `React.lazy` + `Suspense` (fallback `role="status"`).
+  - `Filters`/`defaultFilters` dipindah ke `src/lib/filters.ts` agar `App.tsx` tidak menarik modul
+    Ensiklopedia secara eager.
+  - `public/_headers` (ikut tersalin ke `dist/_headers`) mengatur cache Cloudflare Pages:
+    `/static/*` → `public, max-age=31536000, immutable`; `/assets/*` → `public, max-age=0,
+    must-revalidate`. `scripts/seo.test.mjs` menjaga aturan ini (total 15 test skrip). `_headers`
+    tidak berlaku di `vite preview`/dev server, hanya di Cloudflare Pages.
+  - `AudioPlayer` kini memeriksa `readyState`/`duration` saat mount dan memakai listener native
+    `loadedmetadata`/`error`; ini memperbaiki status yang tertahan "Memeriksa audio…" saat audio
+    datang dari cache setelah rute dilazy-load.
+  - `dist/html` per rute tetap datar (`dist/<rute>.html`) dan `inject-head` menyalin `index.html`
+    yang kini hanya 0,96 kB dengan tag `<script>`/`<link>` ke `/static/...`. Jangan menaruh aset
+    ber-hash di `assetsDir` bernama `assets` karena akan bertabrakan dengan `public/assets/`.
+  - Ukuran: sebelum `dist/index.html` 699,03 kB / 153,09 kB gzip. Sesudah: `index.html` 0,96 kB;
+    `static/index-*.js` 434,19 kB / 76,76 kB gzip; `static/vendor-*.js` 192,35 kB / 60,29 kB gzip;
+    `static/index-*.css` 29,88 kB / 6,16 kB gzip; muat awal Beranda ± 656 kB mentah / 143,2 kB
+    gzip (turun ± 10 kB gzip), chunk rute lain 1,41–13,91 kB dan di-cache `immutable`.
+  - Pemeriksaan lolos: lint, typecheck, `test:scripts` 15 test, `npm test` (15 skrip + 27
+    Playwright), `check:audio` ketat, `npm run build`, `npm audit` 0; smoke test manual `dist/`
+    statis (`/`, `/dino/triceratops`, `/kuis`, `/kredit`, audio detail, `404.html`) lolos.
+  - Catatan: `docs/PLAN.md` Tahap 2 butir 1 sudah dicentang; butir Tahap 2 lain (font, gambar
+    responsif, header keamanan/CSP, aksesibilitas lanjutan, PWA opsional) belum dikerjakan.
+    Pemindahan data per entri ke JSON terpisah belum dievaluasi.
+- **Rencana berikutnya (urutan di `docs/PLAN.md`):** Tahap 2 lanjutan (font → gambar responsif →
+  CSP/header keamanan → aksesibilitas lanjutan → PWA opsional) → Tahap 3 (Opsi 4 → lafal Indonesia →
+  kuis v2 → narasi; `/untuk-guru` ditunda sampai ada kebutuhan nyata guru) → Tahap 4 (Pengukuran,
+  kompatibilitas & perawatan, termasuk Firefox/WebKit) → hosting subpath opsional.
+- **Status sebelumnya (2026-12-31): Tahap 1 “Quick wins” dari `docs/PLAN.md` selesai dikerjakan dan
   sudah di-commit `d178878`** (setelah commit `7b40f5e` yang menyelesaikan Opsi 7). Ringkasnya:
   - Keputusan produksi: URL `https://dino.kaderjenengan.xyz`, hosting **Cloudflare Pages dari
     GitHub** di root subdomain (bukan subpath); belum ada kanal kontak publik, jadi halaman Kredit
@@ -41,9 +73,6 @@ dokumentasi proyek adalah **Indonesia**.
     0 kerentanan setelah `npm audit fix` (minimatch 11.0.31, `@isaacs/nonrecursive-glob-match`
     1.1.14; perubahan `package-lock.json` sudah di-commit). Semua perubahan Tahap 1
     sudah di-commit `d178878`.
-- **Rencana berikutnya (urutan di `docs/PLAN.md`):** Tahap 2 (Fondasi teknis) → Tahap 3 (Konten &
-  nilai edukasi, termasuk Opsi 4) → Tahap 4 (Pengukuran, kompatibilitas & perawatan, termasuk
-  Firefox/WebKit) → hosting subpath opsional.
 - **Status sebelumnya (2026-12-31): Opsi 7 bagian 7.1–7.5 + metadata 10 audio di-commit
   `7b40f5e`.** Field audio opsional (`fallbackUrl`, `durasi`, `alasan`, `sitasi`, `slot`, `varian`),
   `resolveAudio()` deterministik lewat `getAssets()`, normalisasi katalog di
@@ -270,7 +299,7 @@ npm run typecheck
 npm run check:audio      # QA katalog + manifest audio (mode ketat)
 npm run test:scripts     # test parser, build-manifest, cerita, check-audio & meta/SEO (node --test)
 npm test                 # test skrip + Playwright; butuh `npx playwright install chromium` sekali
-npm run build            # OG/sitemap/robots -> vite build -> HTML statis per rute + 404
+npm run build            # OG/sitemap/robots -> vite build (static/ ber-hash) -> HTML statis per rute + 404
 npm run build:og         # paksa buat ulang 122 kartu OG + apple-touch-icon (butuh Chromium)
 npm run preview          # menyajikan hasil build
 node scripts/build-manifest.mjs
@@ -322,6 +351,15 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
   `src/lib/meta.ts` + `src/lib/site.ts`; canonical memakai URL `https://dino.kaderjenengan.xyz`
   (Cloudflare Pages, root subdomain). Belum ada kanal kontak publik; halaman Kredit memakai teks
   umum tanpa tautan kontak.
+- Tahap 2 butir 1 (sudah di-commit 2027-01-02): jangan memasang kembali
+  `vite-plugin-singlefile`; aset hasil Vite harus tetap di `dist/static/` (`assetsDir: "static"`)
+  agar tidak bertabrakan dengan `public/assets/` yang berisi gambar/audio/OG. `public/_headers`
+  adalah konfigurasi Cloudflare Pages (tidak aktif di dev/`vite preview`); `/static/*` boleh
+  `immutable`, `/assets/*` tidak. Jangan mengubah nama berkas di `public/assets/` menjadi
+  ber-hash tanpa memperbarui manifest dan aturan cache. Rute lazy ada di `src/App.tsx`;
+  `src/lib/filters.ts` harus tetap terpisah dari halaman agar App tidak eager menarik
+  Ensiklopedia. Smoke test `dist/` statis tidak otomatis di `npm test` (Playwright memakai dev
+  server); ulangi bila mengubah konfigurasi build/inject-head.
 - Field manifest yang tidak dipakai UI sudah dihapus pada Fase 3 (`id`, `nama`, `verifikasi`,
   `modified`, `credit`, `description`) dan Fase 4 (`image.modification`, `image.needsReplacement`,
   `audio.path`, `audio.needsReplacement`). Jangan menuliskannya lagi di `build-manifest.mjs`; field
@@ -357,13 +395,14 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
    kredit audio di pemutar selesai di commit `9ed930b`, footer dedikasi di commit `35f66ce`, dan
    cerita fiksi Revisi 2 di-commit `08ede4a`. Opsi 7 bagian 7.1–7.5 dan metadata 10 audio lama
    di-commit `7b40f5e`. **Tahap 1 “Quick wins” sudah dikerjakan 2026-12-31 dan di-commit
-   `d178878`** (lihat `PLAN.md`). Setelah itu: Tahap 2 (Fondasi teknis), Tahap 3 (Konten & nilai
-   edukasi, termasuk Opsi 4), Tahap 4 (Pengukuran, kompatibilitas & perawatan, termasuk
-   Firefox/WebKit), lalu hosting subpath opsional. Berkas HTML per rute kini datar
-   (`dist/<rute>.html`) agar URL tanpa garis miring akhir tidak
-   dialihkan 308 oleh Cloudflare Pages; `vite preview` masih memakai fallback SPA untuk path tanpa
-   ekstensi (bukan perilaku produksi), jadi verifikasi head statis lewat `dist/<rute>.html` atau
-   hosting sebenarnya.
+   `d178878`** (lihat `PLAN.md`). **Tahap 2 butir 1 (pisahkan bundle & atur cache) selesai
+   2027-01-02 dan sudah di-commit** (lihat `PLAN.md` dan bagian status di atas). Setelah itu:
+   lanjutkan Tahap 2 (font, gambar responsif, CSP/header keamanan, aksesibilitas lanjutan, PWA
+   opsional), Tahap 3 (Opsi 4 → lafal → kuis v2 → narasi; `/untuk-guru` ditunda), Tahap 4, lalu
+   hosting subpath opsional. Berkas HTML per rute kini datar (`dist/<rute>.html`) agar URL tanpa
+   garis miring akhir tidak dialihkan 308 oleh Cloudflare Pages; `vite preview` masih memakai
+   fallback SPA untuk path tanpa ekstensi (bukan perilaku produksi), jadi verifikasi head statis
+   lewat `dist/<rute>.html` atau hosting sebenarnya.
 2. Perbarui checkbox dan baris status di `docs/PLAN.md` serta status di `docs/AUDIT.md` bila
    mengerjakan hal baru.
 3. Jalankan pemeriksaan: `npm run lint`, `npm run typecheck`, `npm run test:scripts`, `npm test`,

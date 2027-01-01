@@ -4,7 +4,14 @@ Acuan: `AUDIT.md` (temuan 1–11) dan audit kedua (12 temuan, Fase 4). Urutan pe
 prioritas: benar → aman → teruji → cepat → ramping. Setiap fase diakhiri dengan pemeriksaan dan satu
 commit terpisah (bila diminta).
 
-**Status (2026-12-31):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
+**Status (2027-01-02):** Tahap 1 selesai dikerjakan dan di-commit `d178878`; pembaruan status
+dokumentasi + `npm audit fix` di-commit `53cf89f`. **Tahap 2 butir 1 (pisahkan bundle dan atur
+cache) selesai dikerjakan dan sudah di-commit:** `vite-plugin-singlefile` dilepas, aset ber-hash
+keluar di `dist/static/` (`assetsDir: "static"` agar tidak bentrok dengan `public/assets/`), rute
+selain Beranda dimuat `React.lazy`, `public/_headers` mengatur cache Cloudflare Pages, dan race
+`loadedmetadata` di `AudioPlayer` diperbaiki. Rincian di bawah dan di `AGENTS.md`.
+
+**Status sebelumnya (2026-12-31):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
 selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di commit `5284315`; Fase 4 (tindak
 lanjut audit kedua, 12 temuan) selesai di commit `7837218`; Opsi B (foto fosil + rekonstruksi
 artistik) selesai di commit `7af1af7`. Opsi 1 (verifikasi fakta/gambar) dan Opsi 3 (audio CC0)
@@ -19,8 +26,10 @@ skrip + 23 test Playwright), `npm run check:audio`, `npm run build` (687,17 kB /
 `scripts/out/verify.txt` tanpa `<<` (7 `catatan:`); `npm audit` kini melaporkan 1 kerentanan
 moderat `minimatch` (bawaan dependensi, belum diperbaiki). Ringkasan lanjutan ada di `AGENTS.md`.
 
-**Rencana berikutnya:** Tahap 2 (Fondasi teknis) → Tahap 3 (Konten & nilai edukasi, termasuk
-Opsi 4) → Tahap 4 (Pengukuran, kompatibilitas & perawatan), lalu hosting subpath opsional. Rincian
+**Rencana berikutnya:** lanjutkan Tahap 2 (font, gambar responsif, header keamanan/CSP setelah
+bundle terpisah, aksesibilitas lanjutan, PWA opsional) → Tahap 3 (Opsi 4 → lafal Indonesia → kuis
+v2 → narasi → `/untuk-guru` ditunda sampai ada kebutuhan nyata guru) → Tahap 4 (Pengukuran,
+kompatibilitas & perawatan, termasuk Firefox/WebKit), lalu hosting subpath opsional. Rincian
 Opsi 7 di bagian "Opsi 7 — Infrastruktur audio aman" di bawah.
 
 ## Fase 1 — Harus diperbaiki (wajib lebih dulu)
@@ -507,11 +516,31 @@ opsional. Angka yang dipakai: 112 dinosaurus + 5 hewan prasejarah lain = 117 ent
 
 ### Tahap 2 — Fondasi teknis
 
-- [ ] **Pisahkan bundle & atur cache dengan benar.** Matikan `vite-plugin-singlefile`, keluarkan
+- [x] **Pisahkan bundle & atur cache dengan benar.** Matikan `vite-plugin-singlefile`, keluarkan
   CSS/JS ber-hash, dan code-splitting per rute. `Cache-Control: immutable` hanya untuk aset
   ber-hash; gambar/audio publik yang nama berkasnya bisa dipakai ulang harus memakai cache yang
   bisa direvalidasi. Evaluasi pemindahan data per entri ke JSON terpisah setelah mengukur hasil
   code-splitting.
+  - **Status (2027-01-02):** Selesai dikerjakan dan sudah di-commit. `vite-plugin-singlefile` dilepas
+    dan `vite.config.ts` memakai `build.assetsDir: "static"` (aset ber-hash di `dist/static/`,
+    terpisah dari `public/assets/` untuk gambar/audio/OG) serta chunk `vendor` terpisah. Beranda
+    tetap eager; Ensiklopedia, Detail, Garis Waktu, Kuis, Favorit, dan Kredit memakai
+    `React.lazy` + `Suspense`. `defaultFilters`/`Filters` dipindah ke `src/lib/filters.ts` agar
+    App tidak menarik modul Ensiklopedia secara eager. `public/_headers` (disalin ke `dist/_headers`)
+    memberi `immutable` hanya untuk `/static/*` dan `must-revalidate` untuk `/assets/*`; test
+    `scripts/seo.test.mjs` menjaga aturan itu (total 15 test skrip). `AudioPlayer` kini memeriksa
+    `readyState`/`duration` dan mendengarkan `loadedmetadata`/`error` secara native sehingga audio
+    dari cache tidak tertahan di status "Memeriksa audio…".
+  - **Ukuran (2027-01-02):** sebelum `dist/index.html` 699,03 kB / 153,09 kB gzip (semua inline).
+    Sesudah: `dist/index.html` 0,96 kB, `static/index-*.js` 434,19 kB / 76,76 kB gzip,
+    `static/vendor-*.js` 192,35 kB / 60,29 kB gzip, `static/index-*.css` 29,88 kB / 6,16 kB gzip
+    → muat awal Beranda ± 656 kB mentah / 143,2 kB gzip, turun ± 10 kB gzip; chunk rute lain
+    (Detail 13,91 kB, Kuis 9,96 kB, Kredit 9,43 kB, Ensiklopedia 5,63 kB, Garis Waktu 4,64 kB,
+    Favorit 1,41 kB) dimuat sesuai kebutuhan dan ber-hash untuk cache jangka panjang. Pemeriksaan:
+    lint, typecheck, `test:scripts` 15 test, `npm test` (15 skrip + 27 Playwright), `check:audio`
+    ketat, build, `npm audit` 0; smoke test `dist/` statis untuk `/`, `/dino/triceratops`, `/kuis`,
+    `/kredit`, audio detail, dan `404.html` lolos. Pemindahan data per entri ke JSON terpisah
+    belum dievaluasi/dilakukan.
 - [ ] **Font.** Muat Nunito WOFF2 dengan `font-display: swap` + preload, atau hapus "Nunito" dari
   token dan gunakan tumpukan font sistem secara jujur.
 - [ ] **Gambar responsif.** Buat varian 480/800 px, pakai `srcset`/`sizes`, `width`/`height`
@@ -529,17 +558,21 @@ opsional. Angka yang dipakai: 112 dinosaurus + 5 hewan prasejarah lain = 117 ent
 
 ### Tahap 3 — Konten & nilai edukasi
 
+Urutan yang disepakati 2027-01-02: Opsi 4 → lafal Indonesia → kuis v2 → narasi → `/untuk-guru`
+(ditunda sampai ada kebutuhan nyata dari guru).
+
 - [ ] **Opsi 4 — 8 gambar utama placeholder** (`cetiosaurus`, `shunosaurus`, `archaeopteryx`,
   `anchiornis`, `minmi`, `leaellynasaura`, `tawa`, `saturnalia`): cari pengganti yang layak atau
   pertahankan placeholder jujur.
+- [ ] **Lafal gaya Indonesia.** Tambah `lafalId` dan `lafalEn` di data, tampilkan versi Indonesia
+  sebagai utama, dan pertahankan versi Inggris sebagai alternatif.
 - [ ] **Narasi cerita.** Mulai dengan Web Speech API (`speechSynthesis`, `lang="id-ID"`) untuk
   tombol "Bacakan cerita"; bila kualitas suara perangkat kurang, buat MP3 per entri dengan transkrip
   dan lisensi jelas. Naskah cerita sudah diperpanjang menjadi 4–6 kalimat (58–93 kata) dengan label
   imajinasi pada 2026-12-29; bagian Web Speech API/MP3 belum dikerjakan.
-- [ ] **Lafal gaya Indonesia.** Tambah `lafalId` dan `lafalEn` di data, tampilkan versi Indonesia
-  sebagai utama, dan pertahankan versi Inggris sebagai alternatif.
-- [ ] **Halaman `/untuk-guru`.** Sediakan lembar kerja cetak, kuis cetak + kunci, panduan kelas,
-  mode proyektor, dan QR per halaman; masukkan ke navigasi/sitemap hanya setelah halamannya siap.
+- [ ] **Halaman `/untuk-guru`** (ditunda; jangan didahulukan). Sediakan lembar kerja cetak, kuis
+  cetak + kunci, panduan kelas, mode proyektor, dan QR per halaman; masukkan ke navigasi/sitemap
+  hanya setelah halamannya siap dan ada kebutuhan nyata dari guru.
 - [ ] **Navigasi jelajah.** Prev/next mengikuti urutan filter aktif, dinosaurus terkait, peta
   penemuan fosil, pencarian sinonim/nama Indonesia dengan toleransi salah ketik, serta pemulihan
   filter dan posisi scroll saat kembali dari detail.

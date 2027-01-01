@@ -1,17 +1,19 @@
-import { useState } from "react";
+import { lazy, Suspense, useState } from "react";
 import { Layout } from "./components/Layout";
 import { Seo } from "./components/Seo";
 import { FavoritesProvider } from "./lib/favorites";
+import { defaultFilters, type Filters } from "./lib/filters";
 import { metaUntukRute } from "./lib/meta";
 import { useRoute } from "./lib/router";
-import { Credits } from "./pages/Credits";
-import { Detail } from "./pages/Detail";
-import { Encyclopedia, defaultFilters, type Filters } from "./pages/Encyclopedia";
-import { Favorites } from "./pages/Favorites";
 import { Home } from "./pages/Home";
 import { NotFound } from "./pages/NotFound";
-import { Quiz } from "./pages/Quiz";
-import { Timeline } from "./pages/Timeline";
+
+const Encyclopedia = lazy(() => import("./pages/Encyclopedia").then((m) => ({ default: m.Encyclopedia })));
+const Detail = lazy(() => import("./pages/Detail").then((m) => ({ default: m.Detail })));
+const Timeline = lazy(() => import("./pages/Timeline").then((m) => ({ default: m.Timeline })));
+const Quiz = lazy(() => import("./pages/Quiz").then((m) => ({ default: m.Quiz })));
+const Favorites = lazy(() => import("./pages/Favorites").then((m) => ({ default: m.Favorites })));
+const Credits = lazy(() => import("./pages/Credits").then((m) => ({ default: m.Credits })));
 
 function Router() {
   const route = useRoute();
@@ -46,7 +48,7 @@ function Router() {
   return (
     <Layout route={route} resetFilters={() => setFilters(defaultFilters)}>
       <Seo meta={meta} />
-      {page}
+      <Suspense fallback={<p role="status" className="mx-auto max-w-xl px-4 py-16 text-center font-bold text-earth-700">Memuat…</p>}>{page}</Suspense>
     </Layout>
   );
 }

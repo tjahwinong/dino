@@ -35,6 +35,20 @@ test("meta: JSON-LD sesuai jenis halaman dan hanya /kuis memakai Quiz", () => {
   assert.match(meta.metaUntukRute(["dino", "triceratops"]).title, /^Triceratops \(.+\) — Jelajah Dino$/);
 });
 
+test("cache: _headers membedakan aset ber-hash dan aset publik", () => {
+  const headers = readFileSync(path.join(process.cwd(), "public", "_headers"), "utf8");
+  const blok = new Map(
+    headers
+      .split(/\n\s*\n/)
+      .map((b) => b.split(/\r?\n/).map((l) => l.trim()).filter(Boolean))
+      .filter((l) => l.length > 0)
+      .map((l) => [l[0], l.slice(1).join("\n")])
+  );
+  assert.match(blok.get("/static/*") ?? "", /Cache-Control: public, max-age=31536000, immutable/);
+  assert.match(blok.get("/assets/*") ?? "", /Cache-Control: public, max-age=0, must-revalidate/);
+  assert.ok(!/immutable/.test(blok.get("/assets/*") ?? ""));
+});
+
 test("meta: sitemap dan robots memuat rute yang ada saja", () => {
   const sitemap = meta.ruteSitemap();
   assert.equal(sitemap.length, 122);

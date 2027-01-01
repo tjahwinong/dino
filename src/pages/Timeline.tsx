@@ -5,7 +5,7 @@ import { DinoCard } from "../components/DinoCard";
 import { btnPrimary } from "../components/Bits";
 import { PERIODE_INFO, PERIODE_UTAMA } from "../lib/info";
 import { Link } from "../lib/router";
-import { defaultFilters, type Filters } from "./Encyclopedia";
+import { defaultFilters, type Filters } from "../lib/filters";
 
 const PAGE = 12;
 const TOTAL = PERIODE_INFO.trias.mulai - PERIODE_INFO.kapur.akhir; // 186 juta tahun
