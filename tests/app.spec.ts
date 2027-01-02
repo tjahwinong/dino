@@ -518,6 +518,31 @@ test("header mobile: tinggi maksimal 64 px, menu dapat diakses, dan fokus terkel
   await expect(page.locator("#menu-mobile")).toHaveCount(0);
 });
 
+test("gambar responsif: srcset, sizes, dimensi eksplisit, dan lazy kecuali hero", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto("/");
+
+  const hero = page.locator("#isi section").first().locator("img").first();
+  await expect(hero).toHaveAttribute("loading", "eager");
+  await expect(hero).toHaveAttribute("width", "800");
+  await expect(hero).toHaveAttribute("height", "530");
+  await expect(hero).toHaveAttribute("srcset", /^assets\/dinosaurs\/tyrannosaurus-rex-480\.webp 480w, assets\/dinosaurs\/tyrannosaurus-rex\.webp 800w$/);
+  await expect(hero).toHaveAttribute("sizes", /./);
+  await expect.poll(() => hero.evaluate((img: HTMLImageElement) => img.currentSrc)).toContain("tyrannosaurus-rex-480.webp");
+
+  const card = page.locator("#isi section").nth(1).locator("img").first();
+  await expect(card).toHaveAttribute("loading", "lazy");
+  await expect(card).toHaveAttribute("srcset", /-480\.webp 480w, assets\/dinosaurs\/.+\.webp 800w$/);
+  await expect(card).toHaveAttribute("sizes", /./);
+  expect(await card.getAttribute("width")).toMatch(/^\d+$/);
+  expect(await card.getAttribute("height")).toMatch(/^\d+$/);
+
+  await page.goto("/dino/triceratops");
+  const gambar = page.locator("#isi figure img");
+  await expect(gambar.first()).toHaveAttribute("loading", "eager");
+  await expect(gambar.nth(1)).toHaveAttribute("loading", "lazy");
+});
+
 test("hero, copy, dan footer: kontras memadai, cerita dibaca, dan tanggal pembaruan tampil", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByText(/Baca fakta ilmiahnya, baca cerita imajinatifnya/)).toBeVisible();

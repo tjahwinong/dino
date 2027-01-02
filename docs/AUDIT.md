@@ -80,7 +80,13 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > **2027-01-02 (Tahap 2 butir 2):** token `--font-sans` tidak lagi menyebut "Nunito" yang tidak
 > pernah dimuat; aplikasi memakai tumpukan font sistem (`ui-rounded`, `Segoe UI`, `system-ui`,
 > dst.) tanpa webfont tambahan. CSS build 29,87 kB / 6,16 kB gzip; lint, typecheck, 15 test skrip,
-> 27 Playwright, dan build lolos. Sudah di-commit.
+> 27 Playwright, dan build lolos. Sudah di-commit `102188d`.
+>
+> **2027-01-02 (Tahap 2 butir 3):** varian gambar responsif 480 px untuk 220 gambar (total 4.154
+> kB vs 9.830 kB berkas asli), metadata `width`/`height`/`src480` di manifest, `srcset`/`sizes`/
+> `loading="lazy"` (kecuali hero) di `DinoImage`, plus script `build:responsive` dan test
+> `responsif.test.mjs`/Playwright baru (16 test skrip + 28 Playwright). Bootstrap JS 79,02 kB gzip
+> (+2,26 kB). AVIF diukur (-33% pada sampel 480 px) tetapi belum dipakai. Sudah di-commit.
 
 ## Ringkasan
 

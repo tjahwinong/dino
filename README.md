@@ -13,10 +13,11 @@ npm run dev            # pengembangan
 npm run lint           # ESLint
 npm run typecheck      # tsc --noEmit
 npm run check:audio    # QA katalog + manifest audio (mode ketat)
-npm run test:scripts   # test parser, build-manifest, cerita, check-audio & meta/SEO (node --test)
+npm run test:scripts   # test parser, build-manifest, cerita, check-audio, meta/SEO & responsif (node --test)
 npm test               # test skrip + Playwright; butuh `npx playwright install chromium` sekali
 npm run build          # OG/sitemap/robots -> vite build (static/ ber-hash) -> HTML statis per rute + 404
 npm run build:og       # paksa buat ulang 122 kartu OG + apple-touch-icon (butuh Chromium)
+npm run build:responsive # buat/perbarui varian gambar 480 px (butuh ffmpeg dengan libwebp)
 npm run preview        # menyajikan hasil build
 ```
 
@@ -51,6 +52,13 @@ Semua audio saat ini adalah **efek suara rekaan** berlisensi CC0 dari Freesound 
 hewan purba), dipetakan ke entri lewat `scripts/audio-catalog.json` dan diberi label jelas di
 pemutar serta halaman kredit.
 
+Gambar berlebar >480 px punya varian WebP 480 px di samping berkas asli (`<id>-480.webp`, termasuk
+`rekonstruksi/`). `DinoImage` memakai `srcset`/`sizes` dengan lebar asli sebagai sumber besar,
+`width`/`height` dari manifest, dan `loading="lazy"` kecuali hero/gambar utama. Setelah mengganti
+atau menambah gambar, jalankan `npm run build:responsive` (ffmpeg `libwebp`) lalu
+`node scripts/build-manifest.mjs`; `scripts/responsif.test.mjs` memeriksa dimensi dan keberadaan
+varian.
+
 Skrip riset aset (`node scripts/fetch-assets.mjs`) butuh koneksi jaringan dan perintah `convert` dari
 [ImageMagick](https://imagemagick.org/) di `PATH` untuk mengonversi gambar ke WebP. Di Windows, pastikan
 ImageMagick terpasang karena `convert.exe` bawaan sistem bukan alat yang dipakai. Skrip akan berhenti dengan
@@ -74,7 +82,8 @@ pesan jelas bila `convert` tidak ditemukan.
 - `scripts/fetch-assets.mjs` — riset gambar (Wikimedia Commons) + verifikasi (PBDB, NHM, Wikipedia)
 - `scripts/audio-catalog.json` — katalog efek suara rekaan CC0 bersama (kelompok + override per ID, `alasan`, `sitasi`)
 - `scripts/check-audio.mjs` — QA katalog + manifest audio (`npm run check:audio`, mode ketat)
-- `scripts/build-manifest.mjs` — membuat manifest (metadata manual untuk berkas yang sudah ada dipertahankan), placeholder kosong, dan `docs/ASET_YANG_PERLU_DIGANTI.md`
+- `scripts/build-manifest.mjs` — membuat manifest (metadata manual untuk berkas yang sudah ada dipertahankan), placeholder kosong, dimensi/varian gambar, dan `docs/ASET_YANG_PERLU_DIGANTI.md`
+- `scripts/build-responsive-images.mjs` — pembuat varian gambar 480 px (`npm run build:responsive`, butuh ffmpeg `libwebp`); `scripts/lib/webp.mjs` membaca dimensi WebP
 - `docs/` — laporan audit, rencana perbaikan, daftar aset yang perlu diganti, naskah cerita fiksi + catatan fact-check (`peningkatan/`), dan registri sitasi audio (`peningkatan/sitasi.json`)
 - `AGENTS.md` — ringkasan status terkini, perintah pemeriksaan, dan hal penting untuk melanjutkan sesi
 
@@ -89,7 +98,8 @@ pesan jelas bila `convert` tidak ditemukan.
 ## Mengganti gambar atau audio
 
 1. Untuk gambar, letakkan berkas dengan nama persis `public/assets/dinosaurs/<id>.webp` (foto
-   fosil/utama) atau `public/assets/dinosaurs/rekonstruksi/<id>.webp` (rekonstruksi artistik).
+   fosil/utama) atau `public/assets/dinosaurs/rekonstruksi/<id>.webp` (rekonstruksi artistik),
+   lalu jalankan `npm run build:responsive` agar varian 480 px ikut diperbarui.
    Untuk audio, tambahkan efek suara di `public/assets/audio/<slug>.mp3` dan daftarkan di
    `scripts/audio-catalog.json` (`suara`), lalu petakan lewat `kelompok` atau override `khusus`
    per ID. Override manual per-ID (`public/assets/audio/<id>.mp3`, > 1000 byte) juga didukung.

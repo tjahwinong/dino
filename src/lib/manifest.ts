@@ -14,6 +14,9 @@ export interface ImageAsset {
   status: "tersedia" | "placeholder";
   source: ImageSource | null;
   jenis: "fosil" | "rekonstruksi" | "lain"; // "lain" = tidak ditampilkan sebagai bukti fosil
+  width?: number; // dimensi asli berkas (px), diisi build-manifest untuk mencegah pergeseran tata letak
+  height?: number;
+  src480?: string; // varian 480 px untuk srcset bila tersedia
   catatan?: string; // mis. peringatan rekonstruksi kurang akurat/usang
 }
 export interface AudioSource {

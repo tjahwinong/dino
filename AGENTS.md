@@ -5,8 +5,20 @@ dokumentasi proyek adalah **Indonesia**.
 
 ## Status per 2027-01-02
 
-- **Status terbaru (2027-01-02): Tahap 2 butir 2 “Font” selesai dikerjakan dan sudah di-commit.**
-  Tidak ada berkas atau `@font-face` Nunito di repo, jadi "Nunito" selama ini hanya fallback ke
+- **Status terbaru (2027-01-02): Tahap 2 butir 3 “Gambar responsif” selesai dikerjakan dan sudah
+  di-commit.** 220 varian WebP 480 px dibuat di samping berkas asli (`<id>-480.webp`, termasuk
+  `rekonstruksi/`), total 4.154 kB vs 9.830 kB berkas asli (rata-rata 18,9 vs 44,3 kB). Dua gambar
+  berlebar <=480 px tidak diberi varian. `build-manifest.mjs` kini menulis `width`/`height` asli
+  (lewat `scripts/lib/webp.mjs`) dan `src480` hanya bila varian ada dan lebarnya tepat 480;
+  `DinoImage` memakai `srcset`/`sizes`, `width`/`height`, `loading="lazy"` kecuali hero (di Detail
+  gambar rekonstruksi lazy bila foto fosil sudah tampil). Bootstrap JS `static/index-*.js` naik
+  dari 76,76 ke 79,02 kB gzip karena metadata manifest; PNG/WebP lama tetap. AVIF sudah diukur
+  pada 6 sampel (480 px AVIF libsvtav1 crf 35 preset 6: 74,3 kB vs 110,6 kB WebP, -33%) tetapi
+  belum dipakai karena butuh varian AVIF penuh + 480 untuk semua gambar (~440 berkas, ~9 MB) —
+  tinjau lagi di Tahap 4. Test: 16 skrip (+1 `responsif.test.mjs`) + 28 Playwright (+1); lint,
+  typecheck, `npm test`, build lolos.
+- **Status sebelumnya (2027-01-02): Tahap 2 butir 2 “Font” selesai dikerjakan dan sudah di-commit
+  `102188d`.** Tidak ada berkas atau `@font-face` Nunito di repo, jadi "Nunito" selama ini hanya fallback ke
   font sistem dan tidak pernah diunduh. Token `--font-sans` di `src/index.css` kini
   `ui-rounded, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif` tanpa
   webfont tambahan (lebih jujur, ramah CSP/offline, tanpa perubahan visual berarti). CSS build
@@ -37,13 +49,13 @@ dokumentasi proyek adalah **Indonesia**.
   - Pemeriksaan lolos: lint, typecheck, `test:scripts` 15 test, `npm test` (15 skrip + 27
     Playwright), `check:audio` ketat, `npm run build`, `npm audit` 0; smoke test manual `dist/`
     statis (`/`, `/dino/triceratops`, `/kuis`, `/kredit`, audio detail, `404.html`) lolos.
-  - Catatan: `docs/PLAN.md` Tahap 2 butir 1 sudah dicentang; butir Tahap 2 lain (gambar responsif,
-    header keamanan/CSP, aksesibilitas lanjutan, PWA opsional) belum dikerjakan. Pemindahan data
-    per entri ke JSON terpisah belum dievaluasi.
-- **Rencana berikutnya (urutan di `docs/PLAN.md`):** Tahap 2 lanjutan (gambar responsif →
-  CSP/header keamanan → aksesibilitas lanjutan → PWA opsional) → Tahap 3 (Opsi 4 → lafal Indonesia →
-  kuis v2 → narasi; `/untuk-guru` ditunda sampai ada kebutuhan nyata guru) → Tahap 4 (Pengukuran,
-  kompatibilitas & perawatan, termasuk Firefox/WebKit) → hosting subpath opsional.
+  - Catatan: `docs/PLAN.md` Tahap 2 butir 1 sudah dicentang; butir Tahap 2 lain (header
+    keamanan/CSP, aksesibilitas lanjutan, PWA opsional) belum dikerjakan. Pemindahan data per entri
+    ke JSON terpisah belum dievaluasi.
+- **Rencana berikutnya (urutan di `docs/PLAN.md`):** Tahap 2 lanjutan (CSP/header keamanan →
+  aksesibilitas lanjutan → PWA opsional) → Tahap 3 (Opsi 4 → lafal Indonesia → kuis v2 → narasi;
+  `/untuk-guru` ditunda sampai ada kebutuhan nyata guru) → Tahap 4 (Pengukuran, kompatibilitas &
+  perawatan, termasuk Firefox/WebKit) → hosting subpath opsional.
 - **Status sebelumnya (2026-12-31): Tahap 1 “Quick wins” dari `docs/PLAN.md` selesai dikerjakan dan
   sudah di-commit `d178878`** (setelah commit `7b40f5e` yang menyelesaikan Opsi 7). Ringkasnya:
   - Keputusan produksi: URL `https://dino.kaderjenengan.xyz`, hosting **Cloudflare Pages dari
@@ -308,6 +320,7 @@ npm run test:scripts     # test parser, build-manifest, cerita, check-audio & me
 npm test                 # test skrip + Playwright; butuh `npx playwright install chromium` sekali
 npm run build            # OG/sitemap/robots -> vite build (static/ ber-hash) -> HTML statis per rute + 404
 npm run build:og         # paksa buat ulang 122 kartu OG + apple-touch-icon (butuh Chromium)
+npm run build:responsive # buat/perbarui varian gambar 480 px (butuh ffmpeg dengan libwebp)
 npm run preview          # menyajikan hasil build
 node scripts/build-manifest.mjs
 node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + ImageMagick
@@ -316,6 +329,9 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
 - `npm test` menjalankan `test:scripts` lalu dev server Vite di port `4173` untuk Playwright (lihat
   `playwright.config.ts`).
 - Node yang dipakai saat pengembangan: v24.11.1 (butuh `fetch` dan ESM).
+- `npm run build:responsive` membuat `<id>-480.webp` untuk gambar berlebar >480 px memakai ffmpeg
+  `libwebp` (q78, lebar 480). Berkas varian ikut di-commit; jalankan hanya setelah mengganti atau
+  menambah gambar, lalu jalankan `node scripts/build-manifest.mjs`.
 - `fetch-assets.mjs` membutuhkan perintah `convert` ImageMagick dan sekarang mengeceknya di awal.
   Di lingkungan Windows ini, `convert` di PATH justru menunjuk `C:\WINDOWS\system32\convert.exe`
   (alat sistem Windows, bukan ImageMagick), jadi `fetch-assets.mjs` akan berhenti dengan pesan
@@ -358,7 +374,13 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
   `src/lib/meta.ts` + `src/lib/site.ts`; canonical memakai URL `https://dino.kaderjenengan.xyz`
   (Cloudflare Pages, root subdomain). Belum ada kanal kontak publik; halaman Kredit memakai teks
   umum tanpa tautan kontak.
-- Tahap 2 butir 2 (sudah di-commit 2027-01-02): `--font-sans` sengaja memakai tumpukan font
+- Tahap 2 butir 3 (sudah di-commit 2027-01-02): setiap gambar tersedia punya varian 480 px
+  (`<id>-480.webp`) yang dibuat `node scripts/build-responsive-images.mjs` (butuh ffmpeg
+  `libwebp`). Setelah mengganti/menambah gambar, jalankan skrip itu lalu
+  `node scripts/build-manifest.mjs`; `scripts/responsif.test.mjs` menjaga dimensi dan keberadaan
+  varian. `DinoImage` membentuk `srcset` hanya jika `src480` ada di manifest; jangan mengisi
+  `src480` manual tanpa berkas nyata.
+- Tahap 2 butir 2 (sudah di-commit `102188d` 2027-01-02): `--font-sans` sengaja memakai tumpukan font
   sistem tanpa webfont; jangan menaruh kembali "Nunito" atau nama font lain di token tanpa berkas
   WOFF2 + `@font-face` (`font-display: swap`) yang benar.
 - Tahap 2 butir 1 (sudah di-commit `57213e1`): jangan memasang kembali
@@ -407,10 +429,11 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
    di-commit `7b40f5e`. **Tahap 1 “Quick wins” sudah dikerjakan 2026-12-31 dan di-commit
    `d178878`** (lihat `PLAN.md`). **Tahap 2 butir 1 (pisahkan bundle & atur cache) selesai
    2027-01-02 dan sudah di-commit `57213e1`** (lihat `PLAN.md` dan bagian status di atas).
-   **Tahap 2 butir 2 (font) selesai 2027-01-02 dan sudah di-commit.** Setelah itu: lanjutkan
-   Tahap 2 (gambar responsif, CSP/header keamanan, aksesibilitas lanjutan, PWA opsional), Tahap 3
-   (Opsi 4 → lafal → kuis v2 → narasi; `/untuk-guru` ditunda), Tahap 4, lalu hosting subpath
-   opsional. Berkas HTML per rute kini datar (`dist/<rute>.html`) agar URL tanpa
+   **Tahap 2 butir 2 (font) selesai 2027-01-02 dan sudah di-commit `102188d`. Tahap 2 butir 3
+   (gambar responsif) selesai 2027-01-02 dan sudah di-commit.** Setelah itu: lanjutkan Tahap 2
+   (CSP/header keamanan, aksesibilitas lanjutan, PWA opsional), Tahap 3 (Opsi 4 → lafal → kuis v2
+   → narasi; `/untuk-guru` ditunda), Tahap 4, lalu hosting subpath opsional. Berkas HTML per rute
+   kini datar (`dist/<rute>.html`) agar URL tanpa
    garis miring akhir tidak dialihkan 308 oleh Cloudflare Pages; `vite preview` masih memakai
    fallback SPA untuk path tanpa ekstensi (bukan perilaku produksi), jadi verifikasi head statis
    lewat `dist/<rute>.html` atau hosting sebenarnya.

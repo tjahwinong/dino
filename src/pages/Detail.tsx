@@ -86,13 +86,20 @@ export function Detail({ id }: { id: string }) {
         <div className="space-y-6">
           {g.fosil && (
             <figure className="overflow-hidden rounded-3xl border-4 border-white bg-white shadow-lg">
-              <DinoImage dino={d} asset={g.fosil} eager fit="contain" className="aspect-[4/3] w-full" />
+              <DinoImage dino={d} asset={g.fosil} eager fit="contain" sizes="(min-width: 1024px) 560px, calc(100vw - 2rem)" className="aspect-[4/3] w-full" />
               <KreditGambar dino={d} asset={g.fosil} label="Foto fosil / kerangka" />
             </figure>
           )}
           {g.rekonstruksi && (
             <figure className="overflow-hidden rounded-3xl border-4 border-white bg-white shadow-lg">
-              <DinoImage dino={d} asset={g.rekonstruksi} eager fit="contain" className="aspect-[4/3] w-full" />
+              <DinoImage
+                dino={d}
+                asset={g.rekonstruksi}
+                eager={!g.fosil}
+                fit="contain"
+                sizes="(min-width: 1024px) 560px, calc(100vw - 2rem)"
+                className="aspect-[4/3] w-full"
+              />
               <KreditGambar dino={d} asset={g.rekonstruksi} label="Rekonstruksi artistik" />
             </figure>
           )}

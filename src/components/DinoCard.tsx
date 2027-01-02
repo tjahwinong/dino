@@ -8,7 +8,12 @@ export function DinoCard({ dino, showMya = false }: { dino: Dino; showMya?: bool
   return (
     <article className="group relative flex flex-col overflow-hidden rounded-3xl border-2 border-earth-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
       <Link to={`/dino/${dino.id}`} className="flex flex-1 flex-col" aria-label={`Lihat detail ${dino.nama}`}>
-        <DinoImage dino={dino} compact className="aspect-[4/3] w-full" />
+        <DinoImage
+          dino={dino}
+          compact
+          sizes="(min-width: 1280px) 360px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+          className="aspect-[4/3] w-full"
+        />
         <div className="flex flex-1 flex-col gap-2 p-4">
           <div>
             <h3 className="text-xl font-bold leading-tight text-forest-900">{dino.nama}</h3>

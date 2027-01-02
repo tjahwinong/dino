@@ -3,6 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { parseEntries } from "./lib/parse-data.mjs";
+import { ukuranWebp } from "./lib/webp.mjs";
 
 if (!fs.existsSync("scripts/out/found.json")) {
   console.error("scripts/out/found.json tidak ditemukan. Jalankan `node scripts/fetch-assets.mjs` dulu.");
@@ -121,6 +122,18 @@ const JENIS_VALID = new Set(["fosil", "rekonstruksi", "lain"]);
 const FOSSIL_RE = /skelet|fossil|mount|museum|specimen|cast|skull|holotype/i;
 fs.mkdirSync(REK_DIR, { recursive: true });
 
+const TARGET_480 = 480;
+function urlVarian480(url) {
+  return url.replace(/\.webp$/i, `-${TARGET_480}.webp`);
+}
+function varian480Tersedia(pathBerkas, url) {
+  const berkas = pathBerkas.replace(/\.webp$/i, `-${TARGET_480}.webp`);
+  if (!fs.existsSync(berkas) || fs.statSync(berkas).size === 0) return null;
+  const ukuran = ukuranWebp(fs.readFileSync(berkas));
+  if (!ukuran || ukuran.width !== TARGET_480) return null;
+  return urlVarian480(url);
+}
+
 function jenisGambar(im, prevImage, keepImg) {
   if (keepImg) {
     if (prevImage?.jenis && JENIS_VALID.has(prevImage.jenis)) return prevImage.jenis;
@@ -141,6 +154,9 @@ for (const d of list) {
   const imgPath = `public/assets/dinosaurs/${d.id}.webp`;
   const audPath = `public/assets/audio/${d.id}.mp3`;
   const imgOk = fs.existsSync(imgPath) && fs.statSync(imgPath).size >= MIN_IMG;
+  const imgSize = imgOk ? ukuranWebp(fs.readFileSync(imgPath)) : null;
+  const imgUrl = `assets/dinosaurs/${d.id}.webp`;
+  const img480 = imgSize && imgSize.width > TARGET_480 ? varian480Tersedia(imgPath, imgUrl) : null;
   if (!fs.existsSync(imgPath)) fs.writeFileSync(imgPath, "");
 
   const im = imgOk ? f.image : null;
@@ -181,6 +197,8 @@ for (const d of list) {
     const rekPath = `${REK_DIR}/${d.id}.webp`;
     const rekUrl = `${REK_URL}/${d.id}.webp`;
     const rekOk = fs.existsSync(rekPath) && fs.statSync(rekPath).size >= MIN_IMG;
+    const rekSize = rekOk ? ukuranWebp(fs.readFileSync(rekPath)) : null;
+    const rek480 = rekSize && rekSize.width > TARGET_480 ? varian480Tersedia(rekPath, rekUrl) : null;
     if (!fs.existsSync(rekPath)) fs.writeFileSync(rekPath, "");
     const prevRek = prev?.rekonstruksi;
     const keepRek = rekOk && prevRek?.status === "tersedia" && prevRek.source;
@@ -188,6 +206,8 @@ for (const d of list) {
     if (keepRek) rekAlt = prevRek.alt || `Rekonstruksi artistik ${d.nama}`;
     rekonstruksi = {
       path: rekPath, url: rekUrl, alt: rekAlt,
+      ...(rekSize ? { width: rekSize.width, height: rekSize.height } : {}),
+      ...(rek480 ? { src480: rek480 } : {}),
       status: rekOk ? "tersedia" : "placeholder",
       source: keepRek ? prevRek.source : null,
       ...(keepRek && prevRek.catatan ? { catatan: prevRek.catatan } : {}),
@@ -204,7 +224,9 @@ for (const d of list) {
 
   items[d.id] = {
     image: {
-      path: imgPath, url: `assets/dinosaurs/${d.id}.webp`, alt, jenis,
+      path: imgPath, url: imgUrl, alt, jenis,
+      ...(imgSize ? { width: imgSize.width, height: imgSize.height } : {}),
+      ...(img480 ? { src480: img480 } : {}),
       status: imgOk ? "tersedia" : "placeholder",
       source: keepImg ? prevImage.source : im ? { file: im.file, pageUrl: im.pageUrl, author: im.author, license: im.license, licenseUrl: im.licenseUrl } : null,
     },

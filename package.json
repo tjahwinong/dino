@@ -7,12 +7,13 @@
     "dev": "vite",
     "build": "node scripts/build-og.mjs --jika-perlu && node scripts/build-seo.mjs && vite build && node scripts/inject-head.mjs",
     "build:og": "node scripts/build-og.mjs --paksa",
+    "build:responsive": "node scripts/build-responsive-images.mjs",
     "preview": "vite preview",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "check:audio": "node scripts/check-audio.mjs --strict",
     "test": "npm run test:scripts && playwright test",
-    "test:scripts": "node --test scripts/parse-data.test.mjs scripts/build-manifest.test.mjs scripts/cerita.test.mjs scripts/check-audio.test.mjs scripts/seo.test.mjs"
+    "test:scripts": "node --test scripts/parse-data.test.mjs scripts/build-manifest.test.mjs scripts/cerita.test.mjs scripts/check-audio.test.mjs scripts/seo.test.mjs scripts/responsif.test.mjs"
   },
   "dependencies": {
     "react": "19.2.6",

@@ -68,7 +68,7 @@ export function Home({ setFilters }: { setFilters: (f: Filters) => void }) {
           {heroDino && (
             <div className="animate-floaty mx-auto w-full max-w-md">
               <div className="rotate-2 rounded-[2rem] border-4 border-cream-50 bg-cream-50 p-2 shadow-xl">
-                <DinoImage dino={heroDino} eager fit="cover" className="aspect-[4/3] w-full rounded-[1.5rem]" />
+                <DinoImage dino={heroDino} eager fit="cover" sizes="(min-width: 640px) 432px, calc(100vw - 3rem)" className="aspect-[4/3] w-full rounded-[1.5rem]" />
                 <p className="px-2 pb-1 pt-2 text-center font-serif text-lg font-bold text-forest-900">{heroDino.nama}</p>
               </div>
             </div>

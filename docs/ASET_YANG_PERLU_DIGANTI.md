@@ -1,6 +1,6 @@
 # Aset yang perlu diganti
 
-Dibuat otomatis oleh `scripts/build-manifest.mjs` pada 2026-12-30.
+Dibuat otomatis oleh `scripts/build-manifest.mjs` pada 2027-01-01.
 
 - Gambar utama/fosil tersedia: **109 dari 117** entri
 - Gambar utama/fosil belum ditemukan (berkas kosong sudah dibuat): **8**

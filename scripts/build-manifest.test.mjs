@@ -8,6 +8,18 @@ import { fileURLToPath } from "node:url";
 
 const SCRIPT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "build-manifest.mjs");
 
+function webpPalsu(width, height) {
+  const buffer = Buffer.alloc(1600, 0);
+  buffer.write("RIFF", 0, "ascii");
+  buffer.writeUInt32LE(buffer.length - 8, 4);
+  buffer.write("WEBP", 8, "ascii");
+  buffer.write("VP8X", 12, "ascii");
+  buffer.writeUInt32LE(10, 16);
+  buffer.writeUIntLE(width - 1, 24, 3);
+  buffer.writeUIntLE(height - 1, 27, 3);
+  return buffer;
+}
+
 test("build-manifest mempertahankan aset manual, memakai data found, dan membuat placeholder", () => {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "jelajah-dino-manifest-"));
   try {
@@ -86,9 +98,10 @@ export const triasDinos = [
       },
     };
     fs.writeFileSync(path.join(tmp, "src/data/manifest.json"), JSON.stringify(oldManifest));
-    fs.writeFileSync(path.join(tmp, "public/assets/dinosaurs/manual.webp"), Buffer.alloc(1600, 1));
+    fs.writeFileSync(path.join(tmp, "public/assets/dinosaurs/manual.webp"), webpPalsu(800, 600));
+    fs.writeFileSync(path.join(tmp, "public/assets/dinosaurs/manual-480.webp"), webpPalsu(480, 360));
     fs.writeFileSync(path.join(tmp, "public/assets/audio/manual.mp3"), Buffer.alloc(1200, 1));
-    fs.writeFileSync(path.join(tmp, "public/assets/dinosaurs/skrip.webp"), Buffer.alloc(1600, 1));
+    fs.writeFileSync(path.join(tmp, "public/assets/dinosaurs/skrip.webp"), webpPalsu(533, 800));
 
     execFileSync(process.execPath, [SCRIPT], { cwd: tmp, stdio: "pipe" });
     const manifest = JSON.parse(fs.readFileSync(path.join(tmp, "src/data/manifest.json"), "utf8"));
@@ -96,6 +109,9 @@ export const triasDinos = [
     const manual = manifest.items.manual;
     assert.equal(manual.image.status, "tersedia");
     assert.equal(manual.image.alt, "Teks alt manual");
+    assert.equal(manual.image.width, 800);
+    assert.equal(manual.image.height, 600);
+    assert.equal(manual.image.src480, "assets/dinosaurs/manual-480.webp");
     assert.equal(manual.image.source.author, "Pembuat Manual");
     assert.equal(manual.audio.status, "tersedia");
     assert.equal(manual.audio.transcript, "Transkrip manual");
@@ -104,6 +120,9 @@ export const triasDinos = [
 
     const skrip = manifest.items.skrip;
     assert.equal(skrip.image.status, "tersedia");
+    assert.equal(skrip.image.width, 533);
+    assert.equal(skrip.image.height, 800);
+    assert.equal(skrip.image.src480, undefined);
     assert.equal(skrip.image.source.author, "Pembuat Skrip");
     assert.match(skrip.image.alt, /foto kerangka atau fosil/);
     assert.ok(skrip.sumber.some((s) => s.url.includes("wikipedia")));

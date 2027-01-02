@@ -11,6 +11,7 @@ interface Props {
   fit?: "cover" | "contain";
   eager?: boolean;
   compact?: boolean;
+  sizes?: string;
 }
 
 /**
@@ -18,10 +19,11 @@ interface Props {
  * browser memicu onError dan komponen menampilkan placeholder visual yang jelas
  * berlabel "Gambar belum tersedia" (bukan gambar palsu).
  */
-export function DinoImage({ dino, asset, className = "", fit = "cover", eager = false, compact = false }: Props) {
+export function DinoImage({ dino, asset, className = "", fit = "cover", eager = false, compact = false, sizes }: Props) {
   const aset = asset ?? pilihAsetUtama(getAssets(dino.id, dino.nama));
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
+  const srcSet = aset.src480 && aset.width ? `${aset.src480} 480w, ${aset.url} ${aset.width}w` : undefined;
 
   if (failed) {
     return (
@@ -42,6 +44,10 @@ export function DinoImage({ dino, asset, className = "", fit = "cover", eager = 
       {!loaded && <div aria-hidden="true" className="absolute inset-0 animate-pulse bg-cream-200/70" />}
       <img
         src={aset.url}
+        srcSet={srcSet}
+        sizes={srcSet ? sizes : undefined}
+        width={aset.width}
+        height={aset.height}
         alt={aset.alt}
         loading={eager ? "eager" : "lazy"}
         decoding="async"
