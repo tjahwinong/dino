@@ -84,6 +84,7 @@ export const triasDinos = [
             alt: "Teks alt manual",
             status: "tersedia",
             source: { file: "File:Manual.jpg", pageUrl: "https://commons.example/manual", author: "Pembuat Manual", license: "CC BY 4.0", licenseUrl: "https://lic.example/manual" },
+            catatan: "Catatan gambar manual",
           },
           audio: {
             path: "public/assets/audio/manual.mp3",
@@ -113,6 +114,7 @@ export const triasDinos = [
     assert.equal(manual.image.height, 600);
     assert.equal(manual.image.src480, "assets/dinosaurs/manual-480.webp");
     assert.equal(manual.image.source.author, "Pembuat Manual");
+    assert.equal(manual.image.catatan, "Catatan gambar manual");
     assert.equal(manual.audio.status, "tersedia");
     assert.equal(manual.audio.transcript, "Transkrip manual");
     assert.equal(manual.audio.label, "Rekonstruksi manual");

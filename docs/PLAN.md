@@ -13,7 +13,10 @@ di-commit `102188d`: token `--font-sans` tidak lagi menyebut "Nunito" yang tidak
 aplikasi memakai tumpukan font sistem (`ui-rounded`, `Segoe UI`, `system-ui`, dst.) tanpa webfont
 tambahan. **Tahap 2 butir 3 (gambar responsif) selesai dikerjakan dan sudah di-commit:** 220
 varian WebP 480 px di samping berkas asli, `width`/`height` + `src480` di manifest,
-`srcset`/`sizes`/`loading="lazy"` di `DinoImage`. Rincian di bawah dan di `AGENTS.md`.
+`srcset`/`sizes`/`loading="lazy"` di `DinoImage`. **Tahap 3 Opsi 4 selesai dikerjakan 2027-01-02
+dan sudah di-commit:** enam gambar utama placeholder diganti foto fosil/kerangka (gambar utama
+tersedia 115/117; `tawa` dan `saturnalia` tetap placeholder jujur), dengan `image.catatan` untuk
+foto yang hanya sebagian fosil. Rincian di bawah dan di `AGENTS.md`.
 
 **Status sebelumnya (2026-12-31):** Fase 1 (temuan 1–3) selesai di commit `7d68785`; Fase 2 (temuan 4–9)
 selesai di commit `6435b5a`; Fase 3 (temuan 10–11) selesai di commit `5284315`; Fase 4 (tindak
@@ -30,11 +33,17 @@ skrip + 23 test Playwright), `npm run check:audio`, `npm run build` (687,17 kB /
 `scripts/out/verify.txt` tanpa `<<` (7 `catatan:`); `npm audit` kini melaporkan 1 kerentanan
 moderat `minimatch` (bawaan dependensi, belum diperbaiki). Ringkasan lanjutan ada di `AGENTS.md`.
 
-**Rencana berikutnya:** lanjutkan Tahap 2 (header keamanan/CSP setelah bundle terpisah,
-aksesibilitas lanjutan, PWA opsional) → Tahap 3 (Opsi 4 → lafal Indonesia → kuis v2 → narasi →
-`/untuk-guru` ditunda sampai ada kebutuhan nyata guru) → Tahap 4 (Pengukuran, kompatibilitas &
+**Rencana berikutnya:** Lanjut Tahap 3 (lafal gaya Indonesia → kuis v2 → narasi; Opsi 4 sudah
+selesai 2027-01-02 dan `/untuk-guru` ditunda) → sisa Tahap 2 (header keamanan/CSP, aksesibilitas
+lanjutan; PWA opsional menunggu kebutuhan nyata) → Tahap 4 (Pengukuran, kompatibilitas &
 perawatan, termasuk Firefox/WebKit), lalu hosting subpath opsional. Rincian Opsi 7 di bagian
 "Opsi 7 — Infrastruktur audio aman" di bawah.
+
+**Keputusan 2027-01-02:** audiens utama tetap anak; orang tua/guru mengikuti alur yang ada dan
+`/untuk-guru` tetap ditunda. Tahap 3 dikerjakan lebih dulu, sedangkan header keamanan/CSP dan
+aksesibilitas lanjutan menyusul setelahnya (risiko keamanan rendah selama situs statis tanpa
+akun, input pengguna yang dipercaya, atau skrip pihak ketiga). Pengukuran Tahap 4 dimulai di
+desktop; pengukuran mobile menyusul.
 
 ## Fase 1 — Harus diperbaiki (wajib lebih dulu)
 
@@ -369,14 +378,14 @@ Audit kedua menemukan 12 hal; semuanya sudah dikerjakan dan di-commit.
   `catatan-fact-check.md`.
 - **Pemeriksaan:** lint, typecheck, `test:scripts` 7 test, `npm test` (7 skrip + 20 Playwright),
   build 665,00 kB / 147,59 kB gzip (+46,11 kB / +12,79 kB gzip dari build footer), `npm audit` 0.
-  Perubahan cerita/test/dokumen belum di-commit.
+  Perubahan cerita/test/dokumen di-commit `08ede4a`.
 
 ## Opsi 7 — Infrastruktur audio aman (dikerjakan 2026-12-31: 7.1–7.5 selesai)
 
 **Keputusan:** kerjakan fondasi yang kompatibel mundur lebih dulu. Tidak ada produksi suara baru,
 tidak mengganti 10 MP3 CC0 yang ada, dan tidak memetakan ulang 117 entri. Baris kredit audio di
-pemutar sudah selesai di commit `9ed930b`. **7.1–7.5 sudah diimplementasikan dan belum di-commit**;
-metadata 10 audio lama sudah dilengkapi 2026-12-31.
+pemutar sudah selesai di commit `9ed930b`. **7.1–7.5 sudah diimplementasikan dan di-commit
+`7b40f5e`**; metadata 10 audio lama sudah dilengkapi 2026-12-31.
 
 **Berkas yang disentuh:** `src/lib/manifest.ts`, `scripts/build-manifest.mjs`,
 `scripts/audio-catalog.json` (normalisasi + metadata `alasan`/`sitasi`; pemetaan lama
@@ -469,9 +478,10 @@ keputusan diambil. Empat sitasi terverifikasi tetap menjadi acuan: `yoshida2023`
 
 Disaring dari tinjauan 2026-12-29; dokumen sumber sudah dihapus setelah isinya dipilah ke sini.
 Saran yang tidak akurat atau tidak sesuai kondisi repo tidak dimasukkan; starter-kit lama sudah
-dihapus. Urutan pengerjaan berikutnya: Tahap 2 (fondasi teknis) → Tahap 3 (konten & nilai
-edukasi, termasuk Opsi 4) → Tahap 4 (pengukuran, kompatibilitas & perawatan) → hosting subpath
-opsional. Angka yang dipakai: 112 dinosaurus + 5 hewan prasejarah lain = 117 entri.
+dihapus. Urutan setelah keputusan 2027-01-02: sisa Tahap 3 (lafal Indonesia → kuis v2 → narasi;
+Opsi 4 sudah selesai) → sisa Tahap 2 (CSP/header keamanan, aksesibilitas lanjutan) → Tahap 4
+(pengukuran, kompatibilitas & perawatan) → hosting subpath opsional. Angka yang dipakai:
+112 dinosaurus + 5 hewan prasejarah lain = 117 entri.
 
 ### [x] Tahap 1 — Quick wins (dampak tinggi, risiko rendah)
 
@@ -586,11 +596,29 @@ opsional. Angka yang dipakai: 112 dinosaurus + 5 hewan prasejarah lain = 117 ent
 ### Tahap 3 — Konten & nilai edukasi
 
 Urutan yang disepakati 2027-01-02: Opsi 4 → lafal Indonesia → kuis v2 → narasi → `/untuk-guru`
-(ditunda sampai ada kebutuhan nyata dari guru).
+(ditunda sampai ada kebutuhan nyata dari guru). Tahap 3 dikerjakan sebelum sisa Tahap 2 (header
+keamanan/CSP, aksesibilitas lanjutan); audiens utama tetap anak.
 
-- [ ] **Opsi 4 — 8 gambar utama placeholder** (`cetiosaurus`, `shunosaurus`, `archaeopteryx`,
+- [x] **Opsi 4 — 8 gambar utama placeholder** (`cetiosaurus`, `shunosaurus`, `archaeopteryx`,
   `anchiornis`, `minmi`, `leaellynasaura`, `tawa`, `saturnalia`): cari pengganti yang layak atau
   pertahankan placeholder jujur.
+  - **Status (2027-01-02):** Selesai dikerjakan dan sudah di-commit. Enam foto fosil/kerangka
+    pengganti ditambahkan dari Wikimedia Commons: `cetiosaurus` (`File:Cetiosaurus mount.jpg`,
+    Paul Stainthorp, CC BY-SA 2.0), `shunosaurus` (`File:Shunosaurus - Finnish Museum of Natural
+    History.jpg`, Daderot, CC0), `archaeopteryx` (`File:Archaeopteryx lithographica (Eichstätter
+    Specimen).jpg`, H. Raab, CC BY-SA 3.0), `anchiornis` (`File:Anchiornis huxleyi YFGP-T5199.jpg`,
+    Lindgren dkk., CC BY 4.0), `minmi` (`File:Minmi left foot.jpg`, Poropat dkk., CC BY-SA 4.0), dan
+    `leaellynasaura` (tengkorak holotipe P 185991, Benjamin Healley/Museums Victoria, CC BY 4.0).
+    `tawa` dan `saturnalia` tetap placeholder jujur karena Commons tidak menyediakan foto
+    fosil/kerangka untuk keduanya (hanya rekonstruksi/gambar kerangka); keduanya tetap menampilkan
+    rekonstruksi. `minmi` dan `leaellynasaura` diberi `image.catatan` yang menjelaskan bahwa foto
+    hanya menampilkan sebagian fosil; `build-manifest.mjs` kini mempertahankan `image.catatan`
+    (test `build-manifest.test.mjs` diperbarui). Enam varian 480 px dibuat; total varian menjadi 226;
+    gambar utama tersedia **115/117** (sisa 2 di `docs/ASET_YANG_PERLU_DIGANTI.md`); manifest
+    341.044 byte (+3.168 byte); bootstrap JS 455,31 kB / 79,70 kB gzip (+0,68 kB gzip). Test:
+    16 skrip + **29 Playwright** (2 test placeholder dialihkan ke `tawa`, 1 test baru untuk kredit
+    dan catatan foto pengganti); lint, typecheck, `check:audio`, `npm test`, build, `npm audit` 0
+    lolos.
 - [ ] **Lafal gaya Indonesia.** Tambah `lafalId` dan `lafalEn` di data, tampilkan versi Indonesia
   sebagai utama, dan pertahankan versi Inggris sebagai alternatif.
 - [ ] **Narasi cerita.** Mulai dengan Web Speech API (`speechSynthesis`, `lang="id-ID"`) untuk
@@ -615,7 +643,8 @@ Urutan yang disepakati 2027-01-02: Opsi 4 → lafal Indonesia → kuis v2 → na
 - [ ] **Metrik & CI.** Ukur baseline lalu target: LCP p75 < 2 detik, CLS < 0,1, JS awal turun
   setelah split, aksesibilitas Lighthouse ≥ 95, halaman terindeks, dan kartu berbagi untuk semua
   URL. Tambah Lighthouse CI dan smoke test Playwright untuk seluruh 117 rute (tanpa console error,
-  gambar tidak rusak, judul unik).
+  gambar tidak rusak, judul unik). Pengukuran awal dilakukan di desktop; pengukuran mobile/LCP p75
+  lapangan menyusul.
 - [ ] **Kompatibilitas lintas browser.** Jalankan seluruh test Playwright di Firefox dan WebKit
   setelah Tahap 2, lalu perbaiki perbedaan perilaku yang ditemukan.
 - [ ] **Pemeriksa aset yang benar.** Sesuaikan dengan `src/data/*.ts` + `src/data/manifest.json`;

@@ -1,6 +1,6 @@
 {
  "versi": 2,
- "dibuat": "2027-01-01",
+ "dibuat": "2027-01-02",
  "catatan": "Manifest aset terpusat. Ganti berkas di public/assets/dinosaurs/<id>.webp dengan nama yang sama, lalu perbarui entri ini (status, jenis, sumber, lisensi, atribusi). Audio memakai efek suara rekaan bersama dari scripts/audio-catalog.json di public/assets/audio/<slug>.mp3; jangan mengklaimnya sebagai rekaman asli.",
  "umum": [
   {
@@ -669,10 +669,19 @@
    "image": {
     "path": "public/assets/dinosaurs/cetiosaurus.webp",
     "url": "assets/dinosaurs/cetiosaurus.webp",
-    "alt": "Gambar Cetiosaurus (belum ada gambar yang tersedia)",
+    "alt": "Kerangka Cetiosaurus oxoniensis \"Rutland Dinosaur\" yang dipamerkan di New Walk Museum, Leicester.",
     "jenis": "fosil",
-    "status": "placeholder",
-    "source": null
+    "width": 800,
+    "height": 1126,
+    "src480": "assets/dinosaurs/cetiosaurus-480.webp",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Cetiosaurus mount.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Cetiosaurus_mount.jpg",
+     "author": "Paul Stainthorp",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
    },
    "rekonstruksi": {
     "path": "public/assets/dinosaurs/rekonstruksi/cetiosaurus.webp",
@@ -730,10 +739,19 @@
    "image": {
     "path": "public/assets/dinosaurs/shunosaurus.webp",
     "url": "assets/dinosaurs/shunosaurus.webp",
-    "alt": "Gambar Shunosaurus (belum ada gambar yang tersedia)",
+    "alt": "Rangka Shunosaurus lii yang dipamerkan di Museum Sejarah Alam Finlandia, Helsinki.",
     "jenis": "fosil",
-    "status": "placeholder",
-    "source": null
+    "width": 800,
+    "height": 784,
+    "src480": "assets/dinosaurs/shunosaurus-480.webp",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Shunosaurus - Finnish Museum of Natural History.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Shunosaurus_-_Finnish_Museum_of_Natural_History.jpg",
+     "author": "Daderot",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
    },
    "rekonstruksi": {
     "path": "public/assets/dinosaurs/rekonstruksi/shunosaurus.webp",
@@ -2115,10 +2133,19 @@
    "image": {
     "path": "public/assets/dinosaurs/archaeopteryx.webp",
     "url": "assets/dinosaurs/archaeopteryx.webp",
-    "alt": "Gambar Archaeopteryx (belum ada gambar yang tersedia)",
+    "alt": "Fosil asli Archaeopteryx lithographica (spesimen Eichstätt), bukan cetakan, dengan jejak bulu di sayap dan ekor.",
     "jenis": "fosil",
-    "status": "placeholder",
-    "source": null
+    "width": 800,
+    "height": 600,
+    "src480": "assets/dinosaurs/archaeopteryx-480.webp",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Archaeopteryx lithographica (Eichstätter Specimen).jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_(Eichst%C3%A4tter_Specimen).jpg",
+     "author": "H. Raab (User:Vesta)",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
    },
    "rekonstruksi": {
     "path": "public/assets/dinosaurs/rekonstruksi/archaeopteryx.webp",
@@ -2175,10 +2202,19 @@
    "image": {
     "path": "public/assets/dinosaurs/anchiornis.webp",
     "url": "assets/dinosaurs/anchiornis.webp",
-    "alt": "Gambar Anchiornis (belum ada gambar yang tersedia)",
+    "alt": "Fosil Anchiornis huxleyi (spesimen YFGP-T5199) yang memperlihatkan kerangka dan jejak bulu.",
     "jenis": "fosil",
-    "status": "placeholder",
-    "source": null
+    "width": 800,
+    "height": 576,
+    "src480": "assets/dinosaurs/anchiornis-480.webp",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Anchiornis huxleyi YFGP-T5199.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Anchiornis_huxleyi_YFGP-T5199.jpg",
+     "author": "Johan Lindgren, Peter Sjövall, Ryan M. Carney, Aude Cincotta, Per Uvdal, Steven W. Hutcheson, Ola Gustafsson, Ulysse Lefèvre, François Escuillié, Jimmy Heimdal, Anders Engdahl, Johan A. Gren, Benjamin P. Kear, Kazumasa Wakamatsu, Johan Yans & Pascal Godefroit",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
    },
    "rekonstruksi": {
     "path": "public/assets/dinosaurs/rekonstruksi/anchiornis.webp",
@@ -5007,10 +5043,20 @@
    "image": {
     "path": "public/assets/dinosaurs/minmi.webp",
     "url": "assets/dinosaurs/minmi.webp",
-    "alt": "Gambar Minmi (belum ada gambar yang tersedia)",
+    "alt": "Fosil tulang kaki kiri Minmi paravertebra (holotipe QM F10329) tampak dari bawah, dengan skala 2 cm.",
     "jenis": "fosil",
-    "status": "placeholder",
-    "source": null
+    "width": 800,
+    "height": 552,
+    "src480": "assets/dinosaurs/minmi-480.webp",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Minmi left foot.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Minmi_left_foot.jpg",
+     "author": "Stephen F. Poropat, Phil R. Bell, Lachlan J. Hart, Steven W. Salisbury & Benjamin P. Kear",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "catatan": "Foto hanya menampilkan tulang kaki kiri holotipe; Minmi dikenal dari sisa-sisa fosil yang terfragmentasi."
    },
    "rekonstruksi": {
     "path": "public/assets/dinosaurs/rekonstruksi/minmi.webp",
@@ -5139,10 +5185,20 @@
    "image": {
     "path": "public/assets/dinosaurs/leaellynasaura.webp",
     "url": "assets/dinosaurs/leaellynasaura.webp",
-    "alt": "Gambar Leaellynasaura (belum ada gambar yang tersedia)",
+    "alt": "Fosil tengkorak holotipe Leaellynasaura amicagraphica (P 185991) dari Museums Victoria.",
     "jenis": "fosil",
-    "status": "placeholder",
-    "source": null
+    "width": 800,
+    "height": 600,
+    "src480": "assets/dinosaurs/leaellynasaura-480.webp",
+    "status": "tersedia",
+    "source": {
+     "file": "File:Leaellynasaura-amicagraphica-dinosaur-skull-holotype-p-185991-1330043-large.jpg",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Leaellynasaura-amicagraphica-dinosaur-skull-holotype-p-185991-1330043-large.jpg",
+     "author": "Benjamin Healley, Museums Victoria",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "catatan": "Foto hanya menampilkan tengkorak holotipe, bukan kerangka utuh."
    },
    "rekonstruksi": {
     "path": "public/assets/dinosaurs/rekonstruksi/leaellynasaura.webp",

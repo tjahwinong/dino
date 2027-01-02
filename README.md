@@ -57,7 +57,9 @@ Gambar berlebar >480 px punya varian WebP 480 px di samping berkas asli (`<id>-4
 `width`/`height` dari manifest, dan `loading="lazy"` kecuali hero/gambar utama. Setelah mengganti
 atau menambah gambar, jalankan `npm run build:responsive` (ffmpeg `libwebp`) lalu
 `node scripts/build-manifest.mjs`; `scripts/responsif.test.mjs` memeriksa dimensi dan keberadaan
-varian.
+varian. Per 2027-01-02, 115 dari 117 gambar utama tersedia; `tawa` dan `saturnalia` masih berupa
+placeholder jujur karena belum ada foto fosil layak di Commons (keduanya tetap menampilkan
+rekonstruksi).
 
 Skrip riset aset (`node scripts/fetch-assets.mjs`) butuh koneksi jaringan dan perintah `convert` dari
 [ImageMagick](https://imagemagick.org/) di `PATH` untuk mengonversi gambar ke WebP. Di Windows, pastikan
@@ -69,7 +71,7 @@ pesan jelas bila `convert` tidak ditemukan.
 - `src/data/types.ts` — tipe data
 - `src/data/dinos-*.ts` — katalog dinosaurus per periode; `non-dinosaurus.ts` — hewan prasejarah lain (kategori terpisah)
 - `src/data/catalog.ts` — menggabungkan katalog dan membuang ID duplikat
-- `src/data/manifest.json` — **manifest aset terpusat** (jalur, alt text, transkrip, sumber, lisensi, atribusi, status, jenis; `rekonstruksi` untuk gambar rekonstruksi artistik di `public/assets/dinosaurs/rekonstruksi/<id>.webp`)
+- `src/data/manifest.json` — **manifest aset terpusat** (jalur, alt text, transkrip, sumber, lisensi, atribusi, status, jenis, `catatan` opsional untuk foto yang hanya sebagian fosil; `rekonstruksi` untuk gambar rekonstruksi artistik di `public/assets/dinosaurs/rekonstruksi/<id>.webp`)
 - `src/pages/*` — Beranda, Ensiklopedia, Detail, Garis Waktu, Kuis, Favorit, Kredit, Halaman tidak ditemukan
 - `src/lib/router.tsx` — router History API + pengalihan tautan hash lama
 - `src/lib/filters.ts` — tipe `Filters` dan `defaultFilters` bersama untuk Beranda, Ensiklopedia, Garis Waktu, dan App
@@ -104,8 +106,9 @@ pesan jelas bila `convert` tidak ditemukan.
    `scripts/audio-catalog.json` (`suara`), lalu petakan lewat `kelompok` atau override `khusus`
    per ID. Override manual per-ID (`public/assets/audio/<id>.mp3`, > 1000 byte) juga didukung.
 2. Perbarui entri `id` itu di `src/data/manifest.json`: ubah `status` menjadi `"tersedia"`, lalu isi `source`
-   (pembuat, halaman sumber, lisensi, tautan lisensi), `alt` (teks alternatif), dan `jenis`; untuk rekonstruksi isi entri
-   `rekonstruksi` (path, url, alt, status, source). Untuk audio isi `transcript` dan `label`
+   (pembuat, halaman sumber, lisensi, tautan lisensi), `alt` (teks alternatif), dan `jenis`; bila foto
+   hanya menampilkan sebagian fosil, isi `catatan` agar keterbatasannya terlihat di halaman Detail dan
+   Kredit. Untuk rekonstruksi isi entri `rekonstruksi` (path, url, alt, status, source). Untuk audio isi `transcript` dan `label`
    (mis. "Efek suara rekaan — bukan rekaman asli hewan purba."), serta `source`; bila memakai katalog,
    cukup jalankan ulang `node scripts/build-manifest.mjs`. Metadata manual untuk berkas yang valid
    (status `tersedia` dan `source` terisi) dipertahankan. Aplikasi memeriksa berkas saat dimuat:

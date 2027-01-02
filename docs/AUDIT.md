@@ -32,9 +32,9 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 >
 > **2026-12-29 (lanjutan):** kredit sumber audio per pemutar ditambahkan di commit `9ed930b`
 > (`Suara: … · platform · lisensi`; tautan penulis, platform, dan lisensi). Rencana berikutnya yang
-> dipilih adalah **Opsi 7 — infrastruktur audio aman** (belum dikerjakan; rincian di `PLAN.md`).
-> Pada tahap itu `docs/peningkatan/` hanya berisi `sitasi.json`; artefak perencanaan lain sudah
-> dihapus.
+> dipilih adalah **Opsi 7 — infrastruktur audio aman** (kemudian selesai di-commit `7b40f5e`;
+> rincian di `PLAN.md`). Pada tahap itu `docs/peningkatan/` hanya berisi `sitasi.json`; artefak
+> perencanaan lain sudah dihapus.
 >
 > **2026-12-29 (lanjutan):** footer dedikasi ditambahkan di commit `35f66ce`. Naskah cerita fiksi
 > Revisi 2 diterapkan ke 117 entri (`cerita-baru.md` disinkronkan, `scripts/cerita.test.mjs`
@@ -43,7 +43,7 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > lint, typecheck, 7 test skrip, 20 test Playwright, build 665,00 kB / 147,59 kB gzip, audit 0.
 > `docs/peningkatan/` kini berisi `sitasi.json`, `cerita-baru.md`, dan `catatan-fact-check.md`.
 >
-> **2026-12-31:** Opsi 7 bagian 7.1–7.4 selesai dikerjakan dan belum di-commit. Skema audio
+> **2026-12-31:** Opsi 7 bagian 7.1–7.4 selesai dikerjakan (kemudian di-commit `7b40f5e`). Skema audio
 > mendapat field opsional (`fallbackUrl`, `durasi`, `alasan`, `sitasi`, `slot`, `varian`),
 > `build-manifest.mjs` menormalisasi katalog (`file`/`url`, `fallback`, `kelompok` string/array,
 > `khusus` menang) serta memvalidasi sitasi dan `pola_terlarang`, `resolveAudio()` memilih varian
@@ -54,8 +54,8 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > dan manifest audio (field wajib, berkas, `source`, lisensi, id sitasi, `pola_terlarang`,
 > pemetaan `kelompok`/`khusus`); `npm run check:audio` berjalan dengan `--strict`. Test: 11 test
 > skrip + 23 Playwright (termasuk 117 halaman audio lama tanpa error konsol); build 687,17 kB /
-> 149,39 kB gzip; `manifest.json` 315.856 byte (+24.440 byte dari metadata); `npm audit` kini
-> melaporkan 1 kerentanan moderat `minimatch` (bawaan dependensi, belum diperbaiki). Rincian di
+> 149,39 kB gzip; `manifest.json` 315.856 byte (+24.440 byte dari metadata); `npm audit` saat itu
+> melaporkan 1 kerentanan moderat `minimatch` (kemudian 0 setelah `npm audit fix`). Rincian di
 > `AGENTS.md` dan `PLAN.md`.
 >
 > **2026-12-31 (lanjutan):** Opsi 7 di-commit `7b40f5e`; **Tahap 1 “Quick wins”** dari `PLAN.md`
@@ -87,6 +87,16 @@ Ruang lingkup: seluruh repositori (aplikasi `src/`, data, aset, skrip `scripts/`
 > `loading="lazy"` (kecuali hero) di `DinoImage`, plus script `build:responsive` dan test
 > `responsif.test.mjs`/Playwright baru (16 test skrip + 28 Playwright). Bootstrap JS 79,02 kB gzip
 > (+2,26 kB). AVIF diukur (-33% pada sampel 480 px) tetapi belum dipakai. Sudah di-commit.
+>
+> **2027-01-02 (Tahap 3 Opsi 4, sudah di-commit):** enam gambar utama placeholder diganti foto
+> fosil/kerangka berlisensi terbuka dari Wikimedia Commons (`cetiosaurus`, `shunosaurus`,
+> `archaeopteryx`, `anchiornis`, `minmi`, `leaellynasaura`), masing-masing dengan varian 480 px;
+> `minmi` (tulang kaki holotipe) dan `leaellynasaura` (tengkorak holotipe) memakai `image.catatan`
+> agar keterbatasan foto tetap terlihat. `build-manifest.mjs` kini mempertahankan `image.catatan`.
+> Gambar utama tersedia 115/117; `tawa` dan `saturnalia` tetap placeholder jujur karena Commons
+> tidak menyediakan foto fosil (hanya rekonstruksi/gambar kerangka). Test: 16 skrip + 29 Playwright;
+> manifest 341.044 byte; bootstrap JS 455,31 kB / 79,70 kB gzip; build, lint, typecheck,
+> `check:audio`, dan `npm audit` 0 lolos. Detail di `AGENTS.md` dan `PLAN.md`.
 
 ## Ringkasan
 

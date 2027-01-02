@@ -116,7 +116,7 @@ test("detail: tautan sebelumnya/berikutnya tetap dalam kategori yang sama", asyn
 });
 
 test("detail: entri tanpa foto fosil tetap menampilkan rekonstruksi", async ({ page }) => {
-  await page.goto("/dino/cetiosaurus");
+  await page.goto("/dino/tawa");
   await expect(page.getByText("Rekonstruksi artistik")).toBeVisible();
   await expect(page.getByText("Foto fosil / kerangka")).toHaveCount(0);
   await expect(page.getByText("Gambar belum tersedia", { exact: true })).toHaveCount(0);
@@ -124,11 +124,30 @@ test("detail: entri tanpa foto fosil tetap menampilkan rekonstruksi", async ({ p
 
 test("kartu ensiklopedia menampilkan rekonstruksi bila foto fosil belum tersedia", async ({ page }) => {
   await page.goto("/ensiklopedia");
-  await page.locator("#cari").fill("Cetiosaurus");
+  await page.locator("#cari").fill("Tawa");
   await expect(page.getByRole("status")).toContainText("Menampilkan 1 dari");
-  const card = page.locator("article").filter({ has: page.getByRole("link", { name: /Lihat detail Cetiosaurus/ }) });
+  const card = page.locator("article").filter({ has: page.getByRole("link", { name: /Lihat detail Tawa/ }) });
   await expect(card.locator("img")).toBeVisible();
   await expect(card.getByText("Gambar belum tersedia", { exact: true })).toHaveCount(0);
+});
+
+test("detail: pengganti foto fosil utama tampil dengan kredit dan catatan", async ({ page }) => {
+  await page.goto("/dino/cetiosaurus");
+  await expect(page.getByText("Foto fosil / kerangka")).toBeVisible();
+  await expect(page.locator("figcaption").filter({ hasText: "Paul Stainthorp" })).toBeVisible();
+  await page.goto("/dino/shunosaurus");
+  await expect(page.locator("figcaption").filter({ hasText: "Daderot" })).toBeVisible();
+  await page.goto("/dino/archaeopteryx");
+  await expect(page.locator("figcaption").filter({ hasText: "H. Raab" })).toBeVisible();
+  await page.goto("/dino/anchiornis");
+  await expect(page.locator("figcaption").filter({ hasText: "Johan Lindgren" })).toBeVisible();
+  await page.goto("/dino/minmi");
+  await expect(page.getByText("Foto fosil / kerangka")).toBeVisible();
+  await expect(page.getByText(/hanya menampilkan tulang kaki kiri holotipe/)).toBeVisible();
+  await page.goto("/dino/leaellynasaura");
+  await expect(page.getByText("Foto fosil / kerangka")).toBeVisible();
+  await expect(page.locator("figcaption").filter({ hasText: "Benjamin Healley" })).toBeVisible();
+  await expect(page.getByText(/hanya menampilkan tengkorak holotipe/)).toBeVisible();
 });
 
 test("favorit tersimpan di localStorage dan bertahan setelah reload", async ({ page }) => {

@@ -5,7 +5,23 @@ dokumentasi proyek adalah **Indonesia**.
 
 ## Status per 2027-01-02
 
-- **Status terbaru (2027-01-02): Tahap 2 butir 3 “Gambar responsif” selesai dikerjakan dan sudah
+- **Status terbaru (2027-01-02): Tahap 3 Opsi 4 “8 gambar utama placeholder” selesai dikerjakan
+  dan sudah di-commit.** Enam foto fosil/kerangka pengganti ditambahkan: `cetiosaurus` (kerangka
+  “Rutland Dinosaur” di New Walk Museum, Paul Stainthorp, CC BY-SA 2.0, 800x1126), `shunosaurus`
+  (rangka di Museum Sejarah Alam Finlandia, Daderot, CC0, 800x784), `archaeopteryx` (fosil asli
+  spesimen Eichstätt, H. Raab, CC BY-SA 3.0, 800x600), `anchiornis` (fosil YFGP-T5199, Lindgren
+  dkk., CC BY 4.0, 800x576), `minmi` (tulang kaki kiri holotipe QM F10329, Poropat dkk., CC BY-SA
+  4.0, 800x552), dan `leaellynasaura` (tengkorak holotipe P 185991, Benjamin Healley/Museums
+  Victoria, CC BY 4.0, 800x600). `minmi` dan `leaellynasaura` memakai `image.catatan` yang
+  menjelaskan foto hanya sebagian fosil; `build-manifest.mjs` kini mempertahankan `image.catatan`
+  dan test-nya diperbarui. Enam varian 480 px dibuat (total varian 226); gambar utama tersedia
+  **115/117**. `tawa` dan `saturnalia` tetap placeholder jujur karena Commons hanya punya
+  rekonstruksi/gambar kerangka (tanpa foto fosil); keduanya tetap menampilkan rekonstruksi dan
+  tercatat di `docs/ASET_YANG_PERLU_DIGANTI.md`. Manifest 341.044 byte (+3.168 byte); bootstrap JS
+  455,31 kB / 79,70 kB gzip (+0,68 kB gzip). Lint, typecheck, `check:audio`, 16 test skrip,
+  `npm test` (**29 Playwright**, 2 test placeholder dialihkan ke `tawa`, 1 test baru untuk kredit
+  dan catatan), build, `npm audit` 0 lolos.
+- **Status sebelumnya (2027-01-02): Tahap 2 butir 3 “Gambar responsif” selesai dikerjakan dan sudah
   di-commit.** 220 varian WebP 480 px dibuat di samping berkas asli (`<id>-480.webp`, termasuk
   `rekonstruksi/`), total 4.154 kB vs 9.830 kB berkas asli (rata-rata 18,9 vs 44,3 kB). Dua gambar
   berlebar <=480 px tidak diberi varian. `build-manifest.mjs` kini menulis `width`/`height` asli
@@ -52,10 +68,14 @@ dokumentasi proyek adalah **Indonesia**.
   - Catatan: `docs/PLAN.md` Tahap 2 butir 1 sudah dicentang; butir Tahap 2 lain (header
     keamanan/CSP, aksesibilitas lanjutan, PWA opsional) belum dikerjakan. Pemindahan data per entri
     ke JSON terpisah belum dievaluasi.
-- **Rencana berikutnya (urutan di `docs/PLAN.md`):** Tahap 2 lanjutan (CSP/header keamanan →
-  aksesibilitas lanjutan → PWA opsional) → Tahap 3 (Opsi 4 → lafal Indonesia → kuis v2 → narasi;
-  `/untuk-guru` ditunda sampai ada kebutuhan nyata guru) → Tahap 4 (Pengukuran, kompatibilitas &
-  perawatan, termasuk Firefox/WebKit) → hosting subpath opsional.
+- **Rencana berikutnya (urutan di `docs/PLAN.md`):** Tahap 3 berikutnya adalah lafal gaya
+  Indonesia → kuis v2 → narasi (`/untuk-guru` ditunda) → sisa Tahap 2 (CSP/header keamanan,
+  aksesibilitas lanjutan; PWA opsional menunggu kebutuhan nyata) → Tahap 4 (Pengukuran,
+  kompatibilitas & perawatan, termasuk Firefox/WebKit; pengukuran awal di desktop) → hosting
+  subpath opsional.
+- **Keputusan 2027-01-02:** audiens utama tetap anak (orang tua/guru mengikuti); keamanan/CSP
+  boleh menyusul setelah Tahap 3 selama tetap situs statis tanpa akun, input pengguna tidak
+  dipercaya, atau skrip pihak ketiga; `/untuk-guru` tetap ditunda.
 - **Status sebelumnya (2026-12-31): Tahap 1 “Quick wins” dari `docs/PLAN.md` selesai dikerjakan dan
   sudah di-commit `d178878`** (setelah commit `7b40f5e` yang menyelesaikan Opsi 7). Ringkasnya:
   - Keputusan produksi: URL `https://dino.kaderjenengan.xyz`, hosting **Cloudflare Pages dari
@@ -380,6 +400,14 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
   `node scripts/build-manifest.mjs`; `scripts/responsif.test.mjs` menjaga dimensi dan keberadaan
   varian. `DinoImage` membentuk `srcset` hanya jika `src480` ada di manifest; jangan mengisi
   `src480` manual tanpa berkas nyata.
+- Tahap 3 Opsi 4 (dikerjakan 2027-01-02, sudah di-commit): jangan mengembalikan placeholder untuk
+  `cetiosaurus`, `shunosaurus`, `archaeopteryx`, `anchiornis`, `minmi`, atau `leaellynasaura`.
+  `minmi` dan `leaellynasaura` sengaja memakai `image.catatan` karena fotonya hanya sebagian fosil;
+  `build-manifest.mjs` mempertahankan `catatan` itu dan test-nya ada di
+  `scripts/build-manifest.test.mjs`. `tawa` dan `saturnalia` tetap placeholder jujur (belum ada foto
+  fosil layak di Commons); jangan mengisinya dengan rekonstruksi/gambar kerangka yang sudah ada
+  sebagai `image` ber-`jenis: "fosil"`. Semua gambar pengganti sudah punya varian 480 px; vendor
+  ffmpeg `libwebp` q78 dengan lebar maksimal 800 px seperti gambar lain.
 - Tahap 2 butir 2 (sudah di-commit `102188d` 2027-01-02): `--font-sans` sengaja memakai tumpukan font
   sistem tanpa webfont; jangan menaruh kembali "Nunito" atau nama font lain di token tanpa berkas
   WOFF2 + `@font-face` (`font-display: swap`) yang benar.
@@ -430,9 +458,12 @@ node scripts/fetch-assets.mjs   # hanya bila perlu riset aset; butuh jaringan + 
    `d178878`** (lihat `PLAN.md`). **Tahap 2 butir 1 (pisahkan bundle & atur cache) selesai
    2027-01-02 dan sudah di-commit `57213e1`** (lihat `PLAN.md` dan bagian status di atas).
    **Tahap 2 butir 2 (font) selesai 2027-01-02 dan sudah di-commit `102188d`. Tahap 2 butir 3
-   (gambar responsif) selesai 2027-01-02 dan sudah di-commit.** Setelah itu: lanjutkan Tahap 2
-   (CSP/header keamanan, aksesibilitas lanjutan, PWA opsional), Tahap 3 (Opsi 4 → lafal → kuis v2
-   → narasi; `/untuk-guru` ditunda), Tahap 4, lalu hosting subpath opsional. Berkas HTML per rute
+   (gambar responsif) selesai 2027-01-02 dan sudah di-commit. Tahap 3 Opsi 4 (6 gambar utama
+   placeholder diganti foto fosil; `tawa`/`saturnalia` tetap placeholder jujur) selesai
+   dikerjakan 2027-01-02 dan sudah di-commit.** Setelah itu: lanjut Tahap 3 (lafal → kuis v2 →
+   narasi; `/untuk-guru` ditunda), lalu sisa Tahap 2 (CSP/header keamanan, aksesibilitas
+   lanjutan; PWA opsional menunggu kebutuhan nyata), Tahap 4 (pengukuran awal di desktop), lalu
+   hosting subpath opsional. Berkas HTML per rute
    kini datar (`dist/<rute>.html`) agar URL tanpa
    garis miring akhir tidak dialihkan 308 oleh Cloudflare Pages; `vite preview` masih memakai
    fallback SPA untuk path tanpa ekstensi (bukan perilaku produksi), jadi verifikasi head statis

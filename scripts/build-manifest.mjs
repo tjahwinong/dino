@@ -229,6 +229,7 @@ for (const d of list) {
       ...(img480 ? { src480: img480 } : {}),
       status: imgOk ? "tersedia" : "placeholder",
       source: keepImg ? prevImage.source : im ? { file: im.file, pageUrl: im.pageUrl, author: im.author, license: im.license, licenseUrl: im.licenseUrl } : null,
+      ...(keepImg && prevImage.catatan ? { catatan: prevImage.catatan } : {}),
     },
     rekonstruksi,
     audio: audio ?? {
